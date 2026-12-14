@@ -475,7 +475,9 @@ function loadExistingAiSummaries(
   const existingSummaries = loadExistingAiSummaries();
   const processedItems: TrendItem[] = allRaw.map((raw) => {
     const id = `${raw.owner}/${raw.repo}`;
-    const aiData = aiSummaries.get(id) || existingSummaries.get(id) || generateFallbackSummary(raw);
+    const freshAi = aiSummaries.get(id);
+    const isFreshFallback = !freshAi || isFallbackSummaryItem({ id, ...raw, ...freshAi });
+    const aiData = (!isFreshFallback ? freshAi : existingSummaries.get(id)) || freshAi || generateFallbackSummary(raw);
     return {
       id,
       ...raw,
