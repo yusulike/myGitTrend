@@ -9,9 +9,9 @@ import { SearchScopeTabs } from './components/SearchScopeTabs';
 import { FilterBar } from './components/FilterBar';
 import { RepoList } from './components/RepoList';
 import { GlobalRepoList } from './components/GlobalRepoList';
-import { BookmarkDrawer } from './components/BookmarkDrawer';
+import { BookmarkDrawer, BookmarkItem } from './components/BookmarkDrawer';
 import { TechReportModal } from './components/TechReportModal';
-import { FilterState, createDefaultFilterState, TrendItem } from './types/trend';
+import { FilterState, createDefaultFilterState, TrendItem, GlobalSearchIndexItem } from './types/trend';
 import { AlertCircle, RefreshCw, Sparkles, Flame, Zap, Sun, Trophy, ExternalLink } from 'lucide-react';
 import { DateSelector } from './components/DateSelector';
 
@@ -174,11 +174,55 @@ export default function App() {
     return result;
   }, [globalIndex, filter]);
 
-  // Bookmarked items list
-  const bookmarkedItems = useMemo(() => {
-    if (!data?.items) return [];
-    return data.items.filter((item) => bookmarks.includes(item.id));
-  }, [data, bookmarks]);
+  // Bookmarked items list (resolve from current snapshot, global archive index, or fallback)
+  const bookmarkedItems = useMemo<BookmarkItem[]>(() => {
+    const currentById = new Map<string, TrendItem>();
+    if (data?.items) {
+      for (const item of data.items) {
+        if (!currentById.has(item.id)) {
+          currentById.set(item.id, item);
+        }
+      }
+    }
+
+    const globalById = new Map<string, GlobalSearchIndexItem>();
+    if (globalIndex) {
+      for (const item of globalIndex) {
+        if (!globalById.has(item.id)) {
+          globalById.set(item.id, item);
+        }
+      }
+    }
+
+    return bookmarks.map((id) => {
+      const current = currentById.get(id);
+      if (current) {
+        return {
+          id: current.id,
+          url: current.url,
+          summaryKo: current.summaryKo,
+          language: current.language,
+          stars: current.stars,
+        };
+      }
+
+      const archived = globalById.get(id);
+      if (archived) {
+        return {
+          id: archived.id,
+          url: archived.url,
+          summaryKo: archived.summaryKo,
+          language: archived.language,
+          stars: archived.stars,
+        };
+      }
+
+      return {
+        id,
+        url: `https://github.com/${id}`,
+      };
+    });
+  }, [data, globalIndex, bookmarks]);
 
   // Handle clicking on a tag from any repo card
   const handleTagClick = (tag: string) => {

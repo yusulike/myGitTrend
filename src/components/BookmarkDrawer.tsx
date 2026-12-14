@@ -1,11 +1,18 @@
 import { useEffect } from 'react';
-import { TrendItem } from '../types/trend';
 import { X, Bookmark, Trash2, ExternalLink, Star } from 'lucide-react';
+
+export interface BookmarkItem {
+  id: string;
+  url: string;
+  summaryKo?: string;
+  language?: string;
+  stars?: number;
+}
 
 interface BookmarkDrawerProps {
   isOpen: boolean;
   onClose: () => void;
-  items: TrendItem[];
+  items: BookmarkItem[];
   onToggleBookmark: (id: string) => void;
   onClearAll: () => void;
 }
@@ -97,18 +104,24 @@ export function BookmarkDrawer({
                       <ExternalLink className="w-3 h-3 text-slate-400 dark:text-[#8b949e] opacity-0 group-hover:opacity-100 transition-opacity" />
                     </a>
                     <p className="text-xs font-medium text-slate-600 dark:text-[#c9d1d9] mt-1 line-clamp-2">
-                      {item.summaryKo}
+                      {item.summaryKo || '현재 트렌드 목록에 없는 저장된 레포지토리입니다.'}
                     </p>
-                    <div className="flex items-center gap-2 mt-2 text-[11px] text-slate-500 dark:text-[#8b949e]">
-                      <span className="font-semibold text-slate-700 dark:text-[#f0f6fc]">
-                        {item.language}
-                      </span>
-                      <span>•</span>
-                      <span className="flex items-center gap-0.5 font-medium text-slate-600 dark:text-[#c9d1d9]">
-                        <Star className="w-3 h-3 text-amber-500 dark:text-amber-400 fill-amber-500 dark:fill-amber-400" />
-                        {item.stars.toLocaleString()}
-                      </span>
-                    </div>
+                    {(item.language || typeof item.stars === 'number') && (
+                      <div className="flex items-center gap-2 mt-2 text-[11px] text-slate-500 dark:text-[#8b949e]">
+                        {item.language && (
+                          <span className="font-semibold text-slate-700 dark:text-[#f0f6fc]">
+                            {item.language}
+                          </span>
+                        )}
+                        {item.language && typeof item.stars === 'number' && <span>•</span>}
+                        {typeof item.stars === 'number' && (
+                          <span className="flex items-center gap-0.5 font-medium text-slate-600 dark:text-[#c9d1d9]">
+                            <Star className="w-3 h-3 text-amber-500 dark:text-amber-400 fill-amber-500 dark:fill-amber-400" />
+                            {item.stars.toLocaleString()}
+                          </span>
+                        )}
+                      </div>
+                    )}
                   </div>
 
                   <button
