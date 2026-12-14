@@ -413,10 +413,69 @@ export async function runCollection(): Promise<TrendSnapshot> {
     }
   }
 
-  // 3. Attach AI summaries to all items
+function isFallbackSummaryItem(item: TrendItem): boolean {
+  if (!item.summaryKo) return true;
+  const id = item.id || `${item.owner}/${item.repo}`;
+  if (item.summaryKo.startsWith(`${id} - `)) return true;
+  if (
+    Array.isArray(item.keyFeaturesKo) &&
+    item.keyFeaturesKo.length > 0 &&
+    item.keyFeaturesKo[0].startsWith('주 프로그래밍 언어:')
+  ) {
+    return true;
+  }
+  return false;
+}
+
+function loadExistingAiSummaries(
+  dataDir = path.resolve(process.cwd(), 'public/data')
+): Map<string, Pick<TrendItem, 'summaryKo' | 'keyFeaturesKo' | 'tags' | 'report'>> {
+  const existing = new Map<string, Pick<TrendItem, 'summaryKo' | 'keyFeaturesKo' | 'tags' | 'report'>>();
+  const candidateFiles: string[] = [];
+
+  const latestPath = path.join(dataDir, 'latest.json');
+  if (fs.existsSync(latestPath)) {
+    candidateFiles.push(latestPath);
+  }
+
+  const archivesDir = path.join(dataDir, 'archives');
+  if (fs.existsSync(archivesDir)) {
+    const archiveFiles = fs
+      .readdirSync(archivesDir)
+      .filter((f) => f.endsWith('.json'))
+      .sort()
+      .reverse()
+      .slice(0, 14)
+      .map((f) => path.join(archivesDir, f));
+    candidateFiles.push(...archiveFiles);
+  }
+
+  for (const filePath of candidateFiles) {
+    try {
+      const snap: TrendSnapshot = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+      for (const item of snap.items || []) {
+        const id = item.id || `${item.owner}/${item.repo}`;
+        if (existing.has(id) || isFallbackSummaryItem(item)) continue;
+        existing.set(id, {
+          summaryKo: item.summaryKo,
+          keyFeaturesKo: item.keyFeaturesKo,
+          tags: item.tags,
+          ...(item.report ? { report: item.report } : {}),
+        });
+      }
+    } catch {
+      // Ignore unreadable archive files
+    }
+  }
+
+  return existing;
+}
+
+  // 3. Attach AI summaries to all items (preserve existing Korean translation if Gemini omitted an item)
+  const existingSummaries = loadExistingAiSummaries();
   const processedItems: TrendItem[] = allRaw.map((raw) => {
     const id = `${raw.owner}/${raw.repo}`;
-    const aiData = aiSummaries.get(id) || generateFallbackSummary(raw);
+    const aiData = aiSummaries.get(id) || existingSummaries.get(id) || generateFallbackSummary(raw);
     return {
       id,
       ...raw,
