@@ -6,9 +6,9 @@
     "url": "https://github.com/pingdotgg/t3code",
     "description": "The best way to control Claude Code, Codex and more from any computer or phone",
     "language": "TypeScript",
-    "stars": 100360,
-    "forks": 16922,
-    "summaryKo": "다양한 코딩 에이전트를 통합 관리하는 중앙 제어 플랫폼으로, 데스크톱과 모바일 간의 끊김 없는 워크플로우를 제공합니다.",
+    "stars": 100364,
+    "forks": 16923,
+    "summaryKo": "다양한 코딩 에이전트를 통합 관리하고 모바일과 데스크톱을 넘나들며 워크플로우를 제어할 수 있는 오픈소스 컨트롤 플레인입니다.",
     "tags": [
       "LLM-Agent",
       "Control-Plane",
@@ -154,13 +154,14 @@
     "url": "https://github.com/heygen-com/hyperframes",
     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "language": "TypeScript",
-    "stars": 103633,
+    "stars": 103641,
     "forks": 9839,
-    "summaryKo": "HTML 기반의 선언적 비디오 편집 프레임워크로, 복잡한 영상 렌더링 과정을 코드로 자동화하여 생산성을 극대화합니다.",
+    "summaryKo": "복잡한 비디오 편집 툴 대신 개발자 친화적인 코드로 영상을 프로그래밍하고 렌더링할 수 있게 해주는 오픈소스 AI 비디오 편집기입니다.",
     "tags": [
-      "AI-Video",
+      "AI-Video-Editor",
       "TypeScript",
-      "Automation"
+      "LLM-Agent",
+      "Node.js"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -226,11 +227,11 @@
     "language": "TypeScript",
     "stars": 24663,
     "forks": 2875,
-    "summaryKo": "Cursor 에이전트의 기능을 확장하고 팀 단위 워크플로우를 자동화하는 공식 플러그인 생태계입니다.",
+    "summaryKo": "Cursor 에디터의 기능을 확장하고 팀 단위의 자동화 워크플로우를 구축하기 위한 공식 플러그인 및 사양 저장소입니다.",
     "tags": [
-      "Cursor",
-      "Agent-Plugins",
-      "DevOps"
+      "IDE-Extension",
+      "Agent-Workflow",
+      "Dev-Tools"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -290,13 +291,13 @@
     "url": "https://github.com/anthropics/skills",
     "description": "Public repository for Agent Skills",
     "language": "Python",
-    "stars": 208014,
+    "stars": 208016,
     "forks": 24367,
-    "summaryKo": "Claude 에이전트가 특정 도메인 작업을 반복 가능하고 정교하게 수행하도록 돕는 스킬(Skills) 라이브러리입니다.",
+    "summaryKo": "Claude가 특정 작업을 반복적이고 전문적으로 수행할 수 있도록 돕는 지침과 스크립트 기반의 에이전트 스킬 라이브러리입니다.",
     "tags": [
-      "Claude",
-      "Agent-Skills",
-      "Automation"
+      "LLM-Agent",
+      "Automation",
+      "Anthropic"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -485,13 +486,13 @@
     "url": "https://github.com/obra/superpowers",
     "description": "An agentic skills framework & software development methodology that works.",
     "language": "Shell",
-    "stars": 337754,
+    "stars": 337755,
     "forks": 30162,
-    "summaryKo": "코딩 에이전트가 단순히 코드를 작성하는 것을 넘어, 명확한 스펙 정의부터 검증까지 수행하도록 돕는 방법론 및 스킬 프레임워크입니다.",
+    "summaryKo": "코딩 에이전트가 단순히 코드를 작성하는 것을 넘어, 명확한 스펙 정의부터 구현까지 체계적으로 수행하도록 돕는 개발 방법론 및 스킬 프레임워크입니다.",
     "tags": [
       "Agentic-Workflow",
-      "Methodology",
-      "Dev-Tools"
+      "Software-Engineering",
+      "Methodology"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -607,11 +608,11 @@
     "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
     "language": "Python",
     "stars": 73491,
-    "forks": 6773,
-    "summaryKo": "모든 CLI 기반 소프트웨어를 AI 에이전트가 직접 제어할 수 있도록 변환하여, 기존의 모든 터미널 도구를 에이전트 네이티브 환경으로 통합하는 플랫폼입니다.",
+    "forks": 6774,
+    "summaryKo": "모든 CLI 도구를 AI 에이전트가 이해하고 실행할 수 있는 '에이전트 네이티브' 인터페이스로 변환하여, 기존 소프트웨어 생태계와 AI의 간극을 메웁니다.",
     "tags": [
       "CLI",
-      "Agent-Native",
+      "LLM-Agent",
       "Automation"
     ],
     "appearedDates": [
@@ -1135,11 +1136,11 @@
     "language": "TypeScript",
     "stars": 18085,
     "forks": 1831,
-    "summaryKo": "Google Stitch MCP 서버와 연동하여 다양한 코딩 에이전트(Cursor, Copilot 등)에서 표준화된 에이전트 스킬을 즉시 활용할 수 있게 하는 라이브러리입니다.",
+    "summaryKo": "Google Stitch MCP 서버와 연동하여 다양한 코딩 에이전트가 표준화된 방식으로 외부 도구를 호출할 수 있게 돕는 에이전트 스킬 라이브러리입니다.",
     "tags": [
-      "Agent-Skills",
       "MCP",
-      "Developer-Tooling"
+      "LLM-Agent",
+      "Developer-Tools"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -1185,11 +1186,11 @@
     "language": "Python",
     "stars": 84395,
     "forks": 7641,
-    "summaryKo": "Reddit, X, YouTube 등 15개 이상의 소셜 플랫폼 데이터를 실시간으로 분석하여, 편집자가 아닌 실제 사용자 반응 기반의 최신 트렌드를 검색하는 에이전트 스킬입니다.",
+    "summaryKo": "Reddit, X, HN 등 15개 이상의 소셜 플랫폼 데이터를 실시간으로 분석하여, 편집자가 아닌 실제 사용자 반응 기반의 정보를 제공하는 에이전트 검색 엔진입니다.",
     "tags": [
       "LLM-Agent",
-      "Social-Search",
-      "Real-time-Data"
+      "Search-Engine",
+      "Data-Mining"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -1234,11 +1235,11 @@
     "language": "Python",
     "stars": 38358,
     "forks": 3580,
-    "summaryKo": "Claude Code 환경에서 즉시 사용 가능한 85개의 전문 스킬 번들을 제공하여, 복잡한 취약점 분석과 레드팀 업무를 자동화하는 고성능 보안 에이전트 도구입니다.",
+    "summaryKo": "Claude Code 환경에서 즉시 사용 가능한 85개의 보안 스킬 번들을 제공하여, 복잡한 설정 없이도 전문적인 레드팀 업무를 수행할 수 있게 합니다.",
     "tags": [
       "LLM-Agent",
-      "CyberSecurity",
-      "MCP"
+      "Bug-Bounty",
+      "Security-Automation"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -1426,13 +1427,13 @@
     "url": "https://github.com/kajisho5/ffmpeg-skill",
     "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
     "language": "Python",
-    "stars": 16685,
+    "stars": 16686,
     "forks": 1279,
-    "summaryKo": "코딩 에이전트가 로컬 환경에서 FFmpeg을 직접 제어하여 영상 편집을 자동화할 수 있게 해주는 MCP 기반 도구 세트입니다.",
+    "summaryKo": "코딩 에이전트가 로컬 환경에서 FFmpeg를 직접 제어하여 영상 편집 작업을 자동화할 수 있게 해주는 MCP 기반의 도구 세트입니다.",
     "tags": [
       "MCP",
-      "FFmpeg",
-      "Automation"
+      "Video-Automation",
+      "Local-First"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -1565,13 +1566,14 @@
     "url": "https://github.com/mksglu/context-mode",
     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "language": "JavaScript",
-    "stars": 40119,
-    "forks": 2760,
-    "summaryKo": "코딩 에이전트의 컨텍스트 윈도우를 점유하는 불필요한 도구 출력값을 격리하여, 토큰 효율성을 99% 개선하는 로컬 플러그인입니다.",
+    "stars": 40122,
+    "forks": 2761,
+    "summaryKo": "코딩 에이전트 사용 시 불필요한 대형 툴 출력 결과가 컨텍스트 윈도우를 낭비하는 문제를 해결하여, 토큰 비용을 99% 절감하고 로컬에서 안전하게 관리해주는 플러그인입니다.",
     "tags": [
       "LLM-Agent",
-      "Context-Optimization",
-      "SQLite"
+      "Context-Management",
+      "SQLite",
+      "Zero-Telemetry"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -1658,11 +1660,11 @@
     "language": "Python",
     "stars": 76939,
     "forks": 10036,
-    "summaryKo": "단 3달러의 비용과 2시간의 학습으로 64M 규모의 초소형 LLM을 밑바닥부터 직접 훈련할 수 있는 교육용 프로젝트입니다.",
+    "summaryKo": "단 3달러의 비용과 2시간의 학습으로 64M 규모의 초소형 LLM을 밑바닥부터 직접 훈련해볼 수 있는 교육용 오픈소스 프로젝트입니다.",
     "tags": [
-      "LLM",
-      "Training",
-      "Lightweight"
+      "LLM-Training",
+      "Deep-Learning",
+      "Education"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -1826,7 +1828,7 @@
     "url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "language": "TypeScript",
-    "stars": 182524,
+    "stars": 182529,
     "forks": 11769,
     "summaryKo": "개인 구독 기반의 다양한 AI 봇(Claude Code, Grok 등)을 데스크톱과 모바일 환경에서 통합 관리할 수 있는 런타임 플랫폼입니다. 복잡한 설정 없이 로컬과 원격 환경을 넘나드는 에이전트 운영 환경을 제공합니다.",
     "tags": [
@@ -2725,11 +2727,11 @@
     "language": "Python",
     "stars": 47109,
     "forks": 9817,
-    "summaryKo": "학습(Training) 과정 없이 로컬 하드웨어에서 LLM의 검열을 제거하고, 모델의 아첨(Sycophancy)이나 불필요한 답변을 억제하여 모델의 성능을 최적화하는 도구입니다.",
+    "summaryKo": "학습(Training) 과정 없이 로컬 하드웨어에서 LLM의 검열을 제거하고, 모델의 아첨(Sycophancy) 성향을 억제하는 경량화된 모델 수정 도구입니다.",
     "tags": [
-      "LLM-Optimization",
-      "Local-LLM",
-      "Model-Alignment"
+      "LLM",
+      "Model-Optimization",
+      "Local-AI"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -3045,7 +3047,7 @@
     "url": "https://github.com/thesysdev/openui",
     "description": "The Open Standard for Generative UI",
     "language": "TypeScript",
-    "stars": 23646,
+    "stars": 23647,
     "forks": 1640,
     "summaryKo": "생성형 UI(Generative UI)를 위한 오픈 표준을 제시하여, 프레임워크에 구애받지 않고 AI가 생성한 UI를 즉시 렌더링할 수 있게 합니다. UI 개발의 생산성을 극대화하는 표준화된 접근 방식을 제공합니다.",
     "tags": [
@@ -3263,14 +3265,14 @@
     "url": "https://github.com/LadybirdBrowser/ladybird",
     "description": "Truly independent web browser",
     "language": "Rust",
-    "stars": 71701,
+    "stars": 71702,
     "forks": 3467,
-    "summaryKo": "기존 브라우저 엔진의 복잡성과 레거시 의존성에서 벗어나, 웹 표준을 처음부터 다시 구현하여 진정한 독립성과 투명성을 확보한 차세대 웹 브라우저입니다.",
+    "summaryKo": "기존 크로미움이나 웹킷에 의존하지 않고, 웹 표준을 처음부터 다시 구현하는 독립적인 고성능 웹 브라우저 엔진입니다. 멀티 프로세스 아키텍처를 통해 보안성과 안정성을 극대화한 차세대 브라우저 프로젝트입니다.",
     "tags": [
-      "Web-Engine",
       "Rust",
-      "Open-Source",
-      "High-Performance"
+      "Web-Engine",
+      "Browser-Architecture",
+      "Open-Source"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -3355,13 +3357,13 @@
     "url": "https://github.com/andrewyng/openworker",
     "description": "No description provided.",
     "language": "Python",
-    "stars": 23551,
+    "stars": 23552,
     "forks": 3390,
-    "summaryKo": "AI 에이전트 개발을 위한 SDK와 데스크톱 앱을 통합하여, 복잡한 워크플로우를 자동화하고 로컬/클라우드 모델을 유연하게 활용할 수 있는 환경을 제공합니다.",
+    "summaryKo": "AI 에이전트 개발을 위한 SDK와 데스크톱 앱을 통합하여, 복잡한 워크플로우를 자동화하고 로컬/클라우드 모델을 자유롭게 선택할 수 있는 환경을 제공합니다.",
     "tags": [
       "LLM-Agent",
       "Desktop-App",
-      "Automation"
+      "AI-Automation"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -3655,12 +3657,12 @@
     "url": "https://github.com/BitterSecurity/Decepticon",
     "description": "Autonomous Hacking Agent for Red Team",
     "language": "Python",
-    "stars": 13508,
-    "forks": 2411,
-    "summaryKo": "레드팀 활동을 자동화하여 보안 취약점을 탐색하고 보고하는 자율형 해킹 에이전트로, 기존의 정적인 스캐닝 도구의 한계를 넘어선 지능형 공격 시뮬레이션을 제공합니다.",
+    "stars": 13515,
+    "forks": 2414,
+    "summaryKo": "레드팀 업무를 자동화하는 자율 해킹 에이전트로, 단순 스캔을 넘어 취약점 분석과 보고서 작성까지 수행하여 보안 테스트 효율을 극대화합니다.",
     "tags": [
-      "Security-Automation",
-      "Red-Teaming",
+      "Cyber-Security",
+      "Red-Team",
       "Autonomous-Agent"
     ],
     "appearedDates": [
@@ -3743,7 +3745,7 @@
     "url": "https://github.com/Niko1221/Strata",
     "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
     "language": "C++",
-    "stars": 63339,
+    "stars": 63342,
     "forks": 7098,
     "summaryKo": "소비자용 하드웨어에서 고성능 AI 모델을 즉시 실행할 수 있게 돕는 범용 추론 엔진입니다. 하드웨어 제조사(Intel, AMD, Nvidia, Apple)에 관계없이 원클릭 설치를 지원합니다.",
     "tags": [
@@ -3914,13 +3916,13 @@
     "url": "https://github.com/jesdga95/basalt",
     "description": "Local inference engine optimized for NVIDIA Blackwell",
     "language": "C++",
-    "stars": 7048,
+    "stars": 7049,
     "forks": 1170,
-    "summaryKo": "NVIDIA Blackwell 아키텍처에 최적화된 로컬 추론 엔진으로, VRAM을 초과하는 대규모 모델을 시스템 RAM과 결합하여 효율적으로 구동합니다.",
+    "summaryKo": "NVIDIA Blackwell 아키텍처에 최적화된 로컬 추론 엔진으로, 차세대 GPU의 성능을 극대화하여 대규모 모델을 초고속으로 구동합니다.",
     "tags": [
-      "LLM-Inference",
+      "LLM",
       "NVIDIA-Blackwell",
-      "High-Performance"
+      "Inference-Optimization"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -3999,13 +4001,13 @@
     "url": "https://github.com/magnitudedev/magnitude",
     "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "language": "Rust",
-    "stars": 19483,
+    "stars": 19486,
     "forks": 1628,
-    "summaryKo": "GPU, RAM, SSD를 통합 활용하여 일반 소비자용 하드웨어에서도 대규모 AI 모델을 구동할 수 있게 함으로써, 고가의 서버 인프라 없이도 고성능 추론을 가능하게 합니다.",
+    "summaryKo": "GPU, RAM, SSD를 통합 활용하는 분산 추론 엔진으로, 고가의 서버 없이도 일반 PC에서 대규모 LLM을 구동할 수 있게 합니다.",
     "tags": [
-      "LLM-Inference",
-      "High-Performance",
-      "Edge-AI"
+      "LLM",
+      "Inference-Engine",
+      "High-Performance"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -4378,7 +4380,7 @@
     "language": "Python",
     "stars": 24723,
     "forks": 2461,
-    "summaryKo": "다양한 메신저 플랫폼과 AI 모델을 통합하여 커뮤니티 관리 및 업무 자동화를 수행하는 범용 AI 에이전트 프레임워크입니다.",
+    "summaryKo": "다양한 메신저 플랫폼과 AI 모델을 연결하는 통합 에이전트 프레임워크로, 커뮤니티 관리와 반복 업무 자동화를 즉시 구현합니다.",
     "tags": [
       "LLM-Agent",
       "Automation",
@@ -4505,13 +4507,13 @@
     "url": "https://github.com/RinDig/icm-architect",
     "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
     "language": "Python",
-    "stars": 12289,
+    "stars": 12290,
     "forks": 1050,
-    "summaryKo": "복잡한 오케스트레이션 코드 대신 폴더 구조 자체를 에이전트의 아키텍처로 활용하는 ICM(Interpretable Context Methodology)을 통해 에이전트의 의사결정을 투명하게 관리합니다.",
+    "summaryKo": "폴더 구조를 에이전트 아키텍처로 활용하는 ICM(Interpretable Context Methodology)을 통해, 복잡한 오케스트레이션 코드 없이도 에이전트의 상태를 직관적으로 관리합니다.",
     "tags": [
-      "Agent-Architecture",
-      "Workflow-Automation",
-      "Context-Management"
+      "AI-Agent",
+      "Architecture",
+      "Workflow-Automation"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -4780,11 +4782,11 @@
     "language": "Python",
     "stars": 73178,
     "forks": 9165,
-    "summaryKo": "에이전트가 과거의 상호작용을 학습하고 기억하여 시간이 지날수록 더 정교한 의사결정을 내리게 만드는 지능형 메모리 레이어입니다.",
+    "summaryKo": "AI 에이전트가 과거의 상호작용과 데이터를 통해 지속적으로 학습하고 기억을 최적화하여, 시간이 지날수록 더 정교한 의사결정을 내리도록 돕는 메모리 계층 솔루션입니다.",
     "tags": [
-      "LLM-Agent",
-      "Memory-Management",
-      "AI-Learning"
+      "Agent-Memory",
+      "Vector-DB",
+      "LLM-Optimization"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -4827,9 +4829,9 @@
     "url": "https://github.com/BaaRai/ARTEX",
     "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "language": "Go",
-    "stars": 41328,
-    "forks": 15003,
-    "summaryKo": "기존의 블랙박스형 AI 보안 도구와 달리, 모든 침투 테스트 과정을 HTTP 트래픽과 자산 데이터로 증명하여 신뢰성을 확보한 자가 호스팅형 자율 침투 테스트 플랫폼입니다.",
+    "stars": 41332,
+    "forks": 15004,
+    "summaryKo": "기존의 블랙박스형 AI 보안 도구와 달리, 모든 침투 테스트 과정을 HTTP 트래픽과 자산 데이터로 증명하는 투명한 자율형 보안 에이전트입니다.",
     "tags": [
       "LLM-Agent",
       "CyberSecurity",
@@ -5024,9 +5026,9 @@
     "url": "https://github.com/arjun988/blender-skills",
     "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
     "language": "TypeScript",
-    "stars": 7743,
+    "stars": 7744,
     "forks": 665,
-    "summaryKo": "Blender 작업 시 단순 튜토리얼 검색에 의존하던 비효율을 제거하고, AI 에이전트가 직접 3D 파이프라인을 제어하게 함으로써 기술 아티스트의 생산성을 극대화합니다.",
+    "summaryKo": "AI 에이전트가 단순 튜토리얼 봇을 넘어 실제 3D 기술 아티스트처럼 동작하도록 95개의 전문 블렌더 스킬셋을 제공합니다. MCP(Model Context Protocol)를 통해 Cursor, Claude Code 등과 연동하여 블렌더 파이프라인을 자동화합니다.",
     "tags": [
       "LLM-Agent",
       "Blender-Automation",
@@ -5074,13 +5076,14 @@
     "url": "https://github.com/NousResearch/hermes-agent",
     "description": "The agent that grows with you",
     "language": "Python",
-    "stars": 272154,
+    "stars": 272156,
     "forks": 62503,
-    "summaryKo": "단순한 작업 수행을 넘어, 자체적인 학습 루프를 통해 시간이 지날수록 사용자의 환경과 요구사항에 맞춰 최적화되는 지능형 AI 에이전트입니다.",
+    "summaryKo": "자체 내장된 학습 루프(Learning Loop)를 통해 상호작용 속에서 새로운 스킬을 생성하고 지속해서 진화하는 자가 개선형 AI 에이전트입니다.",
     "tags": [
+      "Python",
       "LLM-Agent",
       "Self-Improving",
-      "Automation"
+      "AI"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -5120,9 +5123,9 @@
     "url": "https://github.com/tt-a1i/archify",
     "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
     "language": "JavaScript",
-    "stars": 110190,
+    "stars": 110193,
     "forks": 7608,
-    "summaryKo": "복잡한 코드베이스나 아이디어를 대화형 다이어그램과 시각적 문서로 즉시 변환하여 팀 간의 기술적 이해도를 극대화합니다.",
+    "summaryKo": "코드베이스나 복잡한 아이디어를 대화형 다이어그램과 시각적 문서로 자동 변환하여, 팀 간의 기술적 이해도를 획기적으로 높여주는 시각화 에이전트입니다.",
     "tags": [
       "Visualization",
       "Architecture",
@@ -5190,13 +5193,14 @@
     "url": "https://github.com/Alishahryar1/free-claude-code",
     "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
     "language": "Python",
-    "stars": 79862,
+    "stars": 79866,
     "forks": 12407,
-    "summaryKo": "다양한 코딩 에이전트와 모델을 무료로 터미널과 브라우저에서 사용할 수 있게 해주는 통합 하네스 솔루션입니다.",
+    "summaryKo": "Claude Code, Codex, VSCode 등 다양한 AI 코딩 하네스를 터미널, 모바일, 웹 브라우저에서 방대한 무료 토큰과 함께 멀티 모델로 활용할 수 있게 해주는 통합 오픈소스 툴킷입니다.",
     "tags": [
       "LLM-Agent",
-      "Free-Tier",
-      "Productivity"
+      "Python",
+      "Developer-Tools",
+      "Multi-Harness"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -5591,13 +5595,13 @@
     "url": "https://github.com/ethanplusai/sellbird",
     "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
     "language": "Python",
-    "stars": 11193,
+    "stars": 11196,
     "forks": 2225,
-    "summaryKo": "사용자의 AI 에이전트 내에서 직접 구동되는 오픈소스 아웃리치 플랫폼으로, 타겟 발굴부터 이메일 발송까지 전 과정을 자동화합니다.",
+    "summaryKo": "사용자의 기존 AI 모델(Claude/ChatGPT)을 활용하여 타겟 발굴부터 이메일 작성, 발송 및 회신 관리까지 자동화하는 오픈소스 아웃리치 플랫폼입니다.",
     "tags": [
+      "Outreach",
       "Automation",
-      "Sales-Tech",
-      "AI-Agent"
+      "Sales-Tech"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -5827,11 +5831,11 @@
     "language": "Python",
     "stars": 1627,
     "forks": 528,
-    "summaryKo": "Salesforce 생태계 내에서 AI 에이전트가 복잡한 비즈니스 로직을 수행할 수 있도록 표준화된 스킬과 플러그인을 제공합니다.",
+    "summaryKo": "Salesforce 생태계 내에서 AI 에이전트가 즉시 활용할 수 있는 표준화된 기술(Skills)과 플러그인 라이브러리를 제공하여 개발 생산성을 극대화합니다.",
     "tags": [
       "Salesforce",
       "Agent-Skills",
-      "Enterprise-AI"
+      "DevOps"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -6166,12 +6170,12 @@
     "url": "https://github.com/xtool-org/xtool",
     "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
     "language": "Swift",
-    "stars": 18168,
-    "forks": 1239,
-    "summaryKo": "Xcode 없이도 Linux, Windows, macOS 환경에서 SwiftPM을 사용하여 iOS 앱을 빌드하고 배포할 수 있는 크로스 플랫폼 도구입니다.",
+    "stars": 18171,
+    "forks": 1240,
+    "summaryKo": "Xcode 없이도 Linux, Windows, macOS 환경에서 SwiftPM을 사용하여 iOS 앱을 빌드하고 배포할 수 있게 해주는 크로스 플랫폼 개발 도구입니다.",
     "tags": [
-      "iOS-Development",
       "Swift",
+      "iOS-Development",
       "Cross-Platform"
     ],
     "appearedDates": [
@@ -6211,14 +6215,14 @@
     "url": "https://github.com/twobirdsfly/Hentai-Park",
     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
     "language": "TypeScript",
-    "stars": 14740,
-    "forks": 1827,
-    "summaryKo": "다양한 서브컬처 및 성인 콘텐츠(이미지, 영상, 게임 등)를 하나의 플랫폼에서 통합 검색, 관리, 구독할 수 있는 고성능 크로스 플랫폼 클라이언트입니다.",
+    "stars": 14745,
+    "forks": 1828,
+    "summaryKo": "분산된 서브컬처 성인 콘텐츠를 플랫폼 제약 없이 한곳에서 통합 검색, 관리, 구독할 수 있는 크로스플랫폼 클라이언트입니다.",
     "tags": [
+      "TypeScript",
       "Cross-Platform",
-      "Content-Aggregation",
-      "Privacy-Control",
-      "TypeScript"
+      "Media-Aggregator",
+      "Mobile-Client"
     ],
     "appearedDates": [
       "2026-12-14",
@@ -6665,9 +6669,9 @@
     "language": "C",
     "stars": 157656,
     "forks": 14466,
-    "summaryKo": "안드로이드 기기를 PC에서 별도의 앱 설치 없이 USB/TCP로 즉시 제어할 수 있게 하여, 기존의 무겁고 느린 미러링 솔루션의 한계를 극복한 고성능 오픈소스 도구입니다.",
+    "summaryKo": "안드로이드 기기를 PC에서 별도의 앱 설치 없이 USB/TCP로 즉시 제어할 수 있게 하여, 모바일 테스트 및 디버깅의 복잡성을 획기적으로 제거합니다.",
     "tags": [
-      "Android-Mirroring",
+      "Android-Development",
       "Low-Latency",
       "Open-Source"
     ],
@@ -6882,12 +6886,12 @@
     "language": "Jupyter Notebook",
     "stars": 78032,
     "forks": 13208,
-    "summaryKo": "openai/openai-cookbook - Examples and guides for using the OpenAI API",
+    "summaryKo": "OpenAI API를 활용하여 실제 프로덕션 수준의 기능을 구현할 수 있도록 검증된 예제 코드와 실무 가이드를 제공하는 레퍼런스 저장소입니다.",
     "tags": [
       "Jupyter Notebook",
-      "AI",
-      "Frontend",
-      "Backend"
+      "OpenAI",
+      "LLM",
+      "API-Guide"
     ],
     "appearedDates": [
       "2026-12-14"
@@ -7052,13 +7056,14 @@
     "url": "https://github.com/KeygraphHQ/shannon",
     "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
     "language": "TypeScript",
-    "stars": 53935,
+    "stars": 53938,
     "forks": 6588,
-    "summaryKo": "기존의 수동적인 보안 점검 방식에서 벗어나, AI가 소스 코드를 직접 분석하고 실제 익스플로잇을 수행하여 취약점을 검증하는 자율형 보안 에이전트입니다.",
+    "summaryKo": "소스 코드를 분석하여 잠재적 공격 경로를 파악하고, 프로덕션 배포 전 실제 익스플로잇을 실행해 취약점을 증명하는 자율형 AI 모의 해킹 도구입니다.",
     "tags": [
-      "LLM-Agent",
-      "Security-Automation",
-      "DevSecOps"
+      "TypeScript",
+      "AI-Agent",
+      "Security",
+      "Pentesting"
     ],
     "appearedDates": [
       "2026-12-14"
@@ -7138,12 +7143,14 @@
     "url": "https://github.com/qbittorrent/qBittorrent",
     "description": "qBittorrent BitTorrent client",
     "language": "C++",
-    "stars": 42545,
+    "stars": 42546,
     "forks": 5129,
-    "summaryKo": "qbittorrent/qBittorrent - qBittorrent BitTorrent client",
+    "summaryKo": "C++과 Qt로 작성되어 리소스 소모가 적으면서도 강력한 기능과 유니코드 지원을 제공하는 고성능 오픈소스 토렌트 클라이언트입니다.",
     "tags": [
       "C++",
-      "DevTools"
+      "Qt",
+      "BitTorrent",
+      "High-Performance"
     ],
     "appearedDates": [
       "2026-12-14"
@@ -7158,13 +7165,14 @@
     "url": "https://github.com/AlexsJones/llmfit",
     "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
     "language": "Rust",
-    "stars": 40655,
+    "stars": 40656,
     "forks": 2892,
-    "summaryKo": "사용자의 하드웨어 사양을 자동으로 분석하여 최적의 LLM 모델과 실행 환경을 추천해주는 고성능 하드웨어 최적화 도구입니다.",
+    "summaryKo": "사용자의 하드웨어 사양을 진단하여 수백 가지의 LLM 모델 및 프로바이더 중 최적의 구동 환경을 단 한 줄의 명령어로 찾아주는 유틸리티입니다.",
     "tags": [
+      "Rust",
       "LLM",
-      "Hardware-Optimization",
-      "Rust"
+      "Hardware-Profiling",
+      "CLI-Tool"
     ],
     "appearedDates": [
       "2026-12-14"
@@ -7312,11 +7320,12 @@
     "language": "Python",
     "stars": 29764,
     "forks": 2170,
-    "summaryKo": "AI 에이전트가 특정 작업을 수행하기 위해 필요한 스크립트와 지침을 표준화하여 배포하는 오픈소스 스킬 카탈로그입니다.",
+    "summaryKo": "AI 에이전트가 특정 작업을 반복 가능하고 모듈화된 방식으로 수행할 수 있도록 지침, 스크립트, 리소스를 패키징한 오픈 표준 '에이전트 스킬' 카탈로그입니다.",
     "tags": [
       "LLM-Agent",
-      "Open-Standard",
-      "Automation"
+      "AI-Standard",
+      "Python",
+      "Workflow-Automation"
     ],
     "appearedDates": [
       "2026-12-14"
@@ -7485,13 +7494,14 @@
     "url": "https://github.com/horizon-rust/horizon",
     "description": "Minecraft 26.3 rewritten in Rust.",
     "language": "Rust",
-    "stars": 12647,
-    "forks": 2469,
-    "summaryKo": "Minecraft 26.3 버전을 Rust로 완전히 재작성하여, 기존 자바 에디션 대비 월등한 성능과 메모리 효율을 제공합니다.",
+    "stars": 12654,
+    "forks": 2468,
+    "summaryKo": "Java 기반의 마인크래프트(Minecraft 26.3)를 메모리 안전성과 압도적인 성능을 갖춘 Rust 언어로 처음부터 다시 작성(Rewrite)한 고성능 클라이언트 프로젝트입니다.",
     "tags": [
       "Rust",
       "Game-Engine",
-      "High-Performance"
+      "High-Performance",
+      "Open-Source"
     ],
     "appearedDates": [
       "2026-12-14"
@@ -7835,11 +7845,12 @@
     "language": "Go",
     "stars": 4810,
     "forks": 650,
-    "summaryKo": "이메일, 채팅, WhatsApp을 단일 바이너리로 통합 관리하는 경량 오픈소스 고객 지원 데스크 솔루션입니다.",
+    "summaryKo": "복잡한 설정이 필요한 기존 고객 지원 솔루션을 대체하여, 단일 바이너리(Single Binary)로 가볍게 배포하고 이메일·실시간 채팅·WhatsApp을 통합 관리할 수 있는 오픈소스 헬프데스크입니다.",
     "tags": [
-      "Self-Hosted",
       "Customer-Support",
-      "Go"
+      "Go",
+      "Self-Hosted",
+      "Single-Binary"
     ],
     "appearedDates": [
       "2026-12-14"
