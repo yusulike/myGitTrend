@@ -40,9 +40,9 @@ export function Header({
 
           <div>
             <div className="flex items-center gap-2">
-              <span className="font-black text-lg tracking-tight text-slate-900 dark:text-[#f0f6fc]">
+              <h1 className="font-black text-lg tracking-tight text-slate-900 dark:text-[#f0f6fc]">
                 <span className="text-slate-400 dark:text-[#8b949e] font-normal">my</span>GitTrend
-              </span>
+              </h1>
               <span className="text-xs font-mono font-bold uppercase tracking-wider px-1.5 py-0.5 rounded-md bg-sky-50 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400 border border-sky-200/60 dark:border-sky-800/60">
                 Radar
               </span>

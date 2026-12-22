@@ -1,4 +1,4 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect, useRef } from 'react';
 import { useTrendData } from './hooks/useTrendData';
 import { useGlobalSearch } from './hooks/useGlobalSearch';
 import { useBookmarks } from './hooks/useBookmarks';
@@ -14,17 +14,87 @@ import { TechReportModal } from './components/TechReportModal';
 import { FilterState, createDefaultFilterState, TrendItem, GlobalSearchIndexItem } from './types/trend';
 import { AlertCircle, RefreshCw, Sparkles, Flame, Zap, Sun, Trophy, ExternalLink } from 'lucide-react';
 import { DateSelector } from './components/DateSelector';
+import { parseRouteFromLocation, buildRouteUrl, updateDocumentMeta } from './utils/routing';
 
 export default function App() {
-  const [selectedDate, setSelectedDate] = useState<string>('');
-  const [filter, setFilter] = useState<FilterState>(createDefaultFilterState());
+  const initialRoute = useMemo(() => parseRouteFromLocation(), []);
+  const [selectedDate, setSelectedDate] = useState<string>(initialRoute.date);
+  const [filter, setFilter] = useState<FilterState>(() => ({
+    ...createDefaultFilterState(),
+    ...(initialRoute.period ? { selectedPeriod: initialRoute.period } : {}),
+    ...(initialRoute.language ? { selectedLanguage: initialRoute.language } : {}),
+  }));
   const [isBookmarkDrawerOpen, setIsBookmarkDrawerOpen] = useState(false);
   const [selectedReportItem, setSelectedReportItem] = useState<TrendItem | null>(null);
+  const pendingRepoIdRef = useRef<string | null>(initialRoute.repoId);
 
   const { data, availableDates, isLoading, error, reload } = useTrendData(selectedDate);
   const { indexData: globalIndex, isLoading: isGlobalLoading } = useGlobalSearch();
   const { bookmarks, isBookmarked, toggleBookmark, clearBookmarks } = useBookmarks();
   const { isDark, toggleDarkMode } = useDarkMode();
+
+  // Resolve initial /repo/{owner}/{repo} URL into TechReportModal once data loads
+  useEffect(() => {
+    const targetId = pendingRepoIdRef.current;
+    if (!targetId || !data?.items) return;
+    const found = data.items.find((item) => item.id.toLowerCase() === targetId.toLowerCase());
+    if (found) {
+      setSelectedReportItem(found);
+      pendingRepoIdRef.current = null;
+    }
+  }, [data]);
+
+  // Sync browser URL and dynamic document metadata with current view state
+  useEffect(() => {
+    const nextUrl = buildRouteUrl({
+      date: selectedDate,
+      repoId: selectedReportItem?.id ?? null,
+      period: filter.selectedPeriod,
+      language: filter.selectedLanguage,
+    });
+
+    if (typeof window !== 'undefined') {
+      const currentFull = `${window.location.pathname}${window.location.search}`;
+      if (currentFull !== nextUrl) {
+        window.history.replaceState(null, '', nextUrl);
+      }
+    }
+
+    const periodKo =
+      filter.selectedPeriod === 'daily'
+        ? '일간'
+        : filter.selectedPeriod === 'weekly'
+        ? '주간'
+        : '월간';
+
+    if (selectedReportItem) {
+      const [owner, repo] = selectedReportItem.id.split('/');
+      updateDocumentMeta({
+        title: `${selectedReportItem.id} 한국어 요약 & AI 기술 분석 | myGitTrend`,
+        description: selectedReportItem.summaryKo || selectedReportItem.description,
+        canonicalPath:
+          owner && repo
+            ? `/repo/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/`
+            : '/',
+      });
+    } else if (selectedDate) {
+      updateDocumentMeta({
+        title: `${selectedDate} GitHub ${periodKo} 트렌드 AI 한국어 요약 | myGitTrend`,
+        description: `${selectedDate} 기준 GitHub ${periodKo} 급상승 오픈소스 프로젝트들을 AI(Gemini)가 한국어로 요약한 아카이브입니다.`,
+        canonicalPath: `/archive/${selectedDate}/`,
+      });
+    } else {
+      updateDocumentMeta({
+        title:
+          filter.selectedPeriod === 'daily'
+            ? 'mgt (myGitTrend) - AI 기반 GitHub 트렌드 한국어 요약'
+            : `GitHub ${periodKo} 트렌드 AI 한국어 요약 | myGitTrend`,
+        description:
+          'GitHub의 일간/주간/월간 급상승 오픈소스 트렌드 프로젝트를 AI(Gemini)가 한국어로 명쾌하게 요약해주는 큐레이션 대시보드',
+        canonicalPath: '/',
+      });
+    }
+  }, [selectedDate, filter.selectedPeriod, filter.selectedLanguage, selectedReportItem]);
 
   // Earliest date recorded in archives (Start Date)
   const archiveStartDate = useMemo(() => {
@@ -331,9 +401,9 @@ export default function App() {
                   <Trophy className="w-3 h-3" />
                 </div>
                 <div className="flex items-baseline gap-2">
-                  <h1 className="text-sm sm:text-base font-extrabold tracking-tight text-slate-900 dark:text-[#f0f6fc]">
+                  <h2 className="text-sm sm:text-base font-extrabold tracking-tight text-slate-900 dark:text-[#f0f6fc]">
                     급상승 리더보드
-                  </h1>
+                  </h2>
                   <span className="text-xs text-slate-500 dark:text-[#8b949e]">
                     {filter.selectedPeriod === 'daily'
                       ? '오늘'
@@ -440,9 +510,12 @@ export default function App() {
                   <span className="text-[11px] font-medium text-slate-400 dark:text-[#8b949e] block">
                     수집 일자
                   </span>
-                  <div className="text-2xl font-black text-slate-900 dark:text-[#f0f6fc] tracking-tight tabular-nums">
+                  <time
+                    dateTime={data.date}
+                    className="block text-2xl font-black text-slate-900 dark:text-[#f0f6fc] tracking-tight tabular-nums"
+                  >
                     {data.date}
-                  </div>
+                  </time>
                 </div>
 
                 {/* Summary Stat Row */}

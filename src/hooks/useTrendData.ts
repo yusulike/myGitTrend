@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
 import { TrendSnapshot } from '../types/trend';
+import { getDataBaseUrl } from '../utils/routing';
 
 export function useTrendData(selectedDate?: string) {
   const [data, setData] = useState<TrendSnapshot | null>(null);
@@ -12,7 +13,7 @@ export function useTrendData(selectedDate?: string) {
     let isMounted = true;
     const fetchDates = async () => {
       try {
-        const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
+        const basePath = getDataBaseUrl();
         const res = await fetch(`${basePath}/data/archive-index.json`);
         if (res.ok) {
           const dates: string[] = await res.json();
@@ -32,7 +33,7 @@ export function useTrendData(selectedDate?: string) {
     setIsLoading(true);
     setError(null);
     try {
-      const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
+      const basePath = getDataBaseUrl();
       const url = date
         ? `${basePath}/data/archives/${date}.json`
         : `${basePath}/data/latest.json`;

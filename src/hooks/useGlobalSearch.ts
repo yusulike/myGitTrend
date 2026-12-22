@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { GlobalSearchIndexItem } from '../types/trend';
+import { getDataBaseUrl } from '../utils/routing';
 
 export function useGlobalSearch() {
   const [indexData, setIndexData] = useState<GlobalSearchIndexItem[]>([]);
@@ -11,7 +12,7 @@ export function useGlobalSearch() {
     const fetchSearchIndex = async () => {
       setIsLoading(true);
       try {
-        const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
+        const basePath = getDataBaseUrl();
         const res = await fetch(`${basePath}/data/search-index.json`);
         if (!res.ok) {
           throw new Error(`Failed to load search index: HTTP ${res.status}`);

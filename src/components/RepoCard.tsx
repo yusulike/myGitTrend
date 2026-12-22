@@ -95,16 +95,18 @@ export function RepoCard({
               </span>
             )}
 
-            <a
-              href={item.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white group-hover:text-sky-600 dark:group-hover:text-sky-400 inline-flex items-center gap-1.5 break-all transition-colors"
-            >
-              <span className="text-slate-400 dark:text-slate-500 font-medium">{item.owner} /</span>
-              <span>{item.repo}</span>
-              <ExternalLink className="w-3.5 h-3.5 text-sky-500 shrink-0" />
-            </a>
+            <h3 className="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white group-hover:text-sky-600 dark:group-hover:text-sky-400 break-all transition-colors">
+              <a
+                href={item.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5"
+              >
+                <span className="text-slate-400 dark:text-slate-500 font-medium">{item.owner} /</span>
+                <span>{item.repo}</span>
+                <ExternalLink className="w-3.5 h-3.5 text-sky-500 shrink-0" />
+              </a>
+            </h3>
           </div>
 
           <div className="flex items-center gap-1.5 shrink-0">
