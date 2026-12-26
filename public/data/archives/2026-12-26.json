@@ -1,9 +1,8 @@
 {
   "date": "2026-12-26",
-  "collectedAt": "2026-12-26T04:34:57.703Z",
+  "collectedAt": "2026-12-26T17:20:00.401Z",
   "languages": [
     "All",
-    "C",
     "C++",
     "Dart",
     "Go",
@@ -23,664 +22,46 @@
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 18353,
-      "forks": 2590,
-      "starsPeriod": 950,
+      "stars": 19241,
+      "forks": 2679,
+      "starsPeriod": 1295,
       "since": "daily",
-      "summaryKo": "기존 뉴스 소비의 정보 과부하 및 파편화 문제를 해결하며, AI를 활용해 개인화된 맞춤형 다국어 뉴스 브리핑을 자동으로 생성하는 스마트 뉴스 레이더입니다.",
+      "summaryKo": "정보 과부하 속에서 사용자가 직접 뉴스를 탐색하는 비효율을 해결하며, AI 기반의 자동 뉴스 요약 및 레이더 시스템을 통해 영·중문 맞춤형 일일 브리핑을 제공합니다.",
       "keyFeaturesKo": [
-        "Astral uv 기반의 초고속 패키지 관리 및 의존성 해결",
-        "영어 및 중국어 등 다국어 맞춤형 일일 브리핑 자동 생성 기능 제공",
-        "자체 웹사이트 연동을 통한 깔끔하고 직관적인 사용자 인터페이스 지원",
-        "최신 트렌드 반영 및 빠른 릴리스 주기로 안정적인 오픈소스 생태계 유지"
+        "AI 에이전트 기반의 실시간 뉴스 수집 및 맞춤형 브리핑 자동 생성",
+        "영어와 중국어 다국어 지원을 통한 글로벌 트렌드 동시 파악",
+        "현대적 Python 패키지 관리 도구(uv)를 활용한 빠른 실행 환경"
       ],
       "tags": [
-        "AI-Agent",
+        "LLM-Agent",
+        "Python",
         "News-Radar",
-        "Python",
         "Automation"
       ],
       "report": {
-        "overview": "AI 기반의 맞춤형 뉴스 레이더 시스템으로, 복잡한 정보 속에서 핵심 뉴스만 추출해 다국어 브리핑을 제공하는 솔루션입니다.",
-        "background": "매일 쏟아지는 방대한 뉴스 속에서 필요한 정보를 선별하고 요약하는 데 소요되는 시간과 피로도를 줄이기 위해 등장했습니다.",
+        "overview": "방대한 웹상의 뉴스 트렌드를 AI가 직접 수집하고 분석하여 사용자 맞춤형 일일 브리핑을 제공하는 지능형 뉴스 레이더 솔루션입니다.",
+        "background": "매일 쏟아지는 방대한 정보 속에서 핵심 인사이트를 얻기 위해 소모되는 시간을 줄이고, 뉴스 소비의 본질인 가치 있는 정보 습득에만 집중할 수 있도록 돕기 위해 개발되었습니다.",
         "architecture": [
-          "LLM 기반의 지능형 뉴스 수집 및 필터링 파이프라인",
-          "Astral uv 툴을 활용한 초고속 파이썬 런타임 및 의존성 관리",
-          "모듈화된 구조로 다국어(영어/중국어) 번역 및 요약 로직 분리"
+          "AI 모델 연동을 통한 지능형 뉴스 필터링 및 요약 파이프라인",
+          "영문 및 중문 등 다국어 동시 처리 및 브리핑 구조화 엔진",
+          "uv 패키지 매니저 기반의 경량화된 고속 의존성 관리 및 실행 모델"
         ],
         "useCases": [
-          "매일 아침 글로벌 트렌드와 뉴스를 빠르게 파악해야 하는 테크 리더",
-          "관심 키워드 기반의 맞춤형 일일 브리핑을 자동화하고 싶은 개발자"
+          "글로벌 기술 트렌드 및 산업 동향을 매일 빠르게 파악해야 하는 테크 큐레이터 및 개발자",
+          "특정 키워드 기반의 맞춤형 뉴스 요약 브리핑을 구축하고자 하는 개인 연구자"
         ],
         "quickStart": {
-          "installCommand": "git clone https://github.com/Thysrael/Horizon.git && cd Horizon && uv pip install -r requirements.txt",
-          "codeSnippet": "from horizon import NewsRadar\n\nradar = NewsRadar(keywords=[\"AI\", \"Python\"])\nradar.generate_daily_briefing(lang=\"en\")",
+          "installCommand": "uv pip install horizon-news",
+          "codeSnippet": "from horizon import NewsRadar\n\nradar = NewsRadar(lang=\"en\")\nradar.generate_daily_briefing()",
           "language": "python"
         },
         "prosCons": {
           "strengths": [
-            "개인화된 맞춤형 뉴스 브리핑으로 정보 검색 시간 대폭 절감",
-            "uv 툴 적용으로 빠르고 쾌적한 설치 및 실행 환경 제공"
+            "정보 탐색에 소모되는 시간을 극적으로 단축",
+            "깔끔한 다국어 브리핑 결과물 제공"
           ],
           "considerations": [
-            "외부 LLM API 키 설정 및 사용량 관리 필요"
-          ]
-        }
-      }
-    },
-    {
-      "id": "ccch1mneyyy/dsh-Go",
-      "owner": "ccch1mneyyy",
-      "repo": "dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "language": "Dart",
-      "stars": 78074,
-      "forks": 3252,
-      "starsPeriod": 2375,
-      "since": "daily",
-      "summaryKo": "모바일 기기에서 딥시크(DeepSeek) 및 클로드 코드(Claude Code) 등 강력한 AI 코딩 에이전트를 직접 구동하고 원격으로 PC를 제어할 수 있는 크로스플랫폼 클라이언트입니다.",
-      "keyFeaturesKo": [
-        "Android, iOS, HarmonyOS, Windows, macOS, Linux 전 플랫폼 지원",
-        "모바일本机(로컬) 실행 및 원격 PC 제어 기능의 유기적 결합",
-        "다양한 AI 코딩 에이전트(DeepSeek Harness, Claude Code 등) 통합 인터페이스",
-        "직관적인 UI와 뛰어난 모바일 사용성 제공"
-      ],
-      "tags": [
-        "LLM-Agent",
-        "Cross-Platform",
-        "Dart",
-        "Mobile-Client"
-      ],
-      "report": {
-        "overview": "다양한 고성능 AI 코딩 에이전트를 모바일과 데스크톱 어디서나 포켓 사이즈로 다룰 수 있게 해주는 혁신적인 멀티플랫폼 클라이언트입니다.",
-        "background": "PC 환경에 국한되던 AI 코딩 에이전트 활용도를 모바일 기기로 확장하여 언제 어디서나 개발 작업을 모니터링하고 제어할 필요성에서 출발했습니다.",
-        "architecture": [
-          "Dart 기반의 고성능 크로스플랫폼 UI 및 렌더링 엔진",
-          "로컬 모바일 에이전트 구동 및 원격 PC 브릿지 통신 프로토콜",
-          "확장 가능한 에이전트 어댑터 패턴 적용"
-        ],
-        "useCases": [
-          "이동 중에도 모바일로 AI 에이전트의 작업 상태를 확인하고 제어하려는 개발자",
-          "다양한 운영체제 간에 일관된 AI 코딩 보조 도구 인터페이스가 필요한 팀"
-        ],
-        "quickStart": {
-          "installCommand": "git clone https://github.com/ccch1mneyyy/dsh-go.git && cd dsh-go && flutter pub get",
-          "codeSnippet": "import 'package:dsh_go/agent.dart';\n\nvoid main() async {\n  final agent = AgentClient(model: 'DeepSeek');\n  await agent.connectRemotePC('ws://localhost:8080');\n}",
-          "language": "dart"
-        },
-        "prosCons": {
-          "strengths": [
-            "모바일을 포함한 모든 주요 OS를 완벽히 지원하는 뛰어난 범용성",
-            "모바일 기기에서 PC의 AI 에이전트를 원격 핸들링하는 강력한 편의성"
-          ],
-          "considerations": [
-            "원격 연결 시 네트워크 보안 및 방화벽 설정 고려 필요"
-          ]
-        }
-      }
-    },
-    {
-      "id": "google-gemini/demolab",
-      "owner": "google-gemini",
-      "repo": "demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "language": "JavaScript",
-      "stars": 10287,
-      "forks": 639,
-      "starsPeriod": 870,
-      "since": "daily",
-      "summaryKo": "프롬프트 비대화 문제를 해결하고 코딩 에이전트에 재사용 가능한 전문 기술을 부여하는 구글 제미나이 팀의 경량 오픈소스 에이전트 스킬 라이브러리입니다.",
-      "keyFeaturesKo": [
-        "멀티 에이전트 심층 리서치 및 2.5D 패럴랙스 웹 구현 등 실무형 스킬 제공",
-        "전체 프롬프트를 비대하게 만들지 않는 경량화된 오픈 기술(Agent Skills) 적용",
-        "Playwright 기반 픽셀 대조 QA 및 Node.js + sharp RGBA 파이프라인 연동",
-        "프론트엔드 디자인부터 복잡한 데이터 검증까지 포괄하는 풍부한 예제 구성"
-      ],
-      "tags": [
-        "LLM-Agent",
-        "Frontend-Design",
-        "JavaScript",
-        "Multi-Agent"
-      ],
-      "report": {
-        "overview": "제미나이 팀이 검증한 창의적이고 전문적인 에이전트 스킬과 프롬프트 스크립트를 모아둔 실무형 데모 및 라이브러리입니다.",
-        "background": "LLM 프롬프트에 모든 맥락을 담으려다 발생하는 컨텍스트 윈도우 낭비와 품질 저하 문제를 해결하기 위해 모듈화된 에이전트 기술이 필요해졌습니다.",
-        "architecture": [
-          "독립적으로 동작하는 병렬 서브에이전트 기반의 심층 리서치 파이프라인",
-          "Node.js 및 sharp 라이브러리를 활용한 고성능 이미지/그래픽 처리",
-          "Playwright 기반의 자동화된 시각적 QA 및 픽셀 검증 메커니즘"
-        ],
-        "useCases": [
-          "고도화된 멀티 에이전트 리서치 시스템을 구축하려는 AI 엔지니어",
-          "몰입감 있는 인터랙티브 웹 UI와 스크롤 애니메이션을 구현하려는 프론트엔드 개발자"
-        ],
-        "quickStart": {
-          "installCommand": "git clone https://github.com/google-gemini/demolab.git && cd demolab && npm install",
-          "codeSnippet": "import { DeepResearchAgent } from './skills/deep-research';\n\nconst agent = new DeepResearchAgent();\nconst report = await agent.run(\"Analyze recent AI hardware trends\");\nconsole.log(report);",
-          "language": "javascript"
-        },
-        "prosCons": {
-          "strengths": [
-            "구글 제미나이 팀의 검증된 고품질 에이전트 스킬과 레시피 즉시 활용 가능",
-            "프롬프트 비대화 없이 필요한 기능만 모듈 방식으로 조립 가능"
-          ],
-          "considerations": [
-            "최신 제미나이 모델 및 관련 API 환경에 대한 이해 필요"
-          ]
-        }
-      }
-    },
-    {
-      "id": "alibaba/open-code-review",
-      "owner": "alibaba",
-      "repo": "open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "stars": 61330,
-      "forks": 4743,
-      "starsPeriod": 469,
-      "since": "daily",
-      "summaryKo": "기존 수동 코드 리뷰의 병목 현상을 해결하며, 결정론적 정적 분석 파이프라인과 LLM 에이전트를 결합해 알리바바 규모에서 검증된 정밀한 라인 단위 코드 리뷰를 수행합니다.",
-      "keyFeaturesKo": [
-        "결정론적 규칙 기반 파이프라인과 LLM 에이전트의 하이브리드 아키텍처",
-        "NPE, 스레드 안전성, XSS, SQL 인젝션 등 다국어 내장 룰셋 제공",
-        "OpenAI 및 Anthropic API와 완벽 호환되는 유연한 연동성",
-        "알리바바의 대규모 실무 환경에서 검증된 강력한 성능과 보안성"
-      ],
-      "tags": [
-        "CI-CD",
-        "Code-Review",
-        "LLM-Agent",
-        "Go"
-      ],
-      "report": {
-        "overview": "알리바바의 대규모 엔터프라이즈 환경에서 검증받은 하이브리드 방식의 고성능·고안전성 오픈소스 코드 리뷰 자동화 툴입니다.",
-        "background": "단순 정적 분석 도구의 오탐(False Positive)과 LLM 단독 사용 시 발생하는 높은 비용 및 부정확성을 동시에 극복하기 위해 탄생했습니다.",
-        "architecture": [
-          "결정론적 린터와 LLM 에이전트를 단계별로 결합한 하이브리드 파이프라인",
-          "코드 변경 사항에 대한 정밀한 라인 단위 코멘트 생성 엔진",
-          "Go 언어 기반의 고속 병렬 처리 및 다양한 LLM 프로바이더 어댑터"
-        ],
-        "useCases": [
-          "CI/CD 파이프라인에 지능형 코드 리뷰를 도입하여 시니어 개발자의 리뷰 부담을 줄이고 싶은 팀",
-          "보안 취약점(SQL 인젝션, XSS 등)과 동시성 버그를 사전에 완벽히 차단하고 싶은 엔터프라이즈 조직"
-        ],
-        "quickStart": {
-          "installCommand": "npm install -g @alibaba-group/open-code-review",
-          "codeSnippet": "version: '1.0'\nrules:\n  - npe-check\n  - sql-injection\nllm:\n  provider: openai\n  model: gpt-4o",
-          "language": "yaml"
-        },
-        "prosCons": {
-          "strengths": [
-            "규칙 기반의 정확성과 LLM의 문맥 이해도가 결합된 고품질 리뷰",
-            "알리바바 엔터프라이즈 급 스케일에서 입증된 안정성과 확장성"
-          ],
-          "considerations": [
-            "초기 팀 컨벤션에 맞는 룰셋 커스텀 및 튜닝 작업 소요"
-          ]
-        }
-      }
-    },
-    {
-      "id": "mlflow/mlflow",
-      "owner": "mlflow",
-      "repo": "mlflow",
-      "url": "https://github.com/mlflow/mlflow",
-      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "language": "Python",
-      "stars": 30370,
-      "forks": 6850,
-      "starsPeriod": 69,
-      "since": "daily",
-      "summaryKo": "AI 에이전트와 LLM 애플리케이션의 복잡한 디버깅 및 모니터링 한계를 해결하며, 비용 통제와 모델 관리를 아우르는 업계 표준 오픈소스 AI 엔지니어링 플랫폼입니다.",
-      "keyFeaturesKo": [
-        "프로덕션 급 LLM 트레이싱(Tracing), 평가 및 실시간 모니터링 완벽 지원",
-        "체계적인 프롬프트 레지스트리 관리 및 프롬프트 최적화 기능 제공",
-        "Docker, Kubernetes 등을 활용한 완전한 온프레미스 자체 호스팅(Self-hosting) 지원",
-        "월 6천만 건 이상의 다운로드를 기록하는 거대한 글로벌 개발자 생태계"
-      ],
-      "tags": [
-        "LLM-Agent",
-        "AI-Monitoring",
-        "Python",
-        "MLOps"
-      ],
-      "report": {
-        "overview": "에이전트와 LLM, 전통적 머신러닝 모델을 프로덕션 환경에서 안전하게 배포, 디버깅, 평가할 수 있는 통합 오픈소스 MLOps 플랫폼입니다.",
-        "background": "생성형 AI 애플리케이션이 프로덕션에 도입되면서 블랙박스 형태의 LLM 호출 추적, 성능 저하 감지, 비용 최적화의 필요성이 급증했습니다.",
-        "architecture": [
-          "분산 추적(Tracing) 기반의 에이전트 실행 흐름 가시화 엔진",
-          "정량적 평가(Evaluation) 및 품질 모니터링 메트릭 수집 시스템",
-          "프롬프트 버전 관리 및 안전한 모델 접근 제어(Gateway) 아키텍처"
-        ],
-        "useCases": [
-          "프로덕션 환경에서 LLM 에이전트의 응답 지연 및 오류를 추적해야 하는 AI 엔지니어",
-          "LLM 애플리케이션의 성능 평가와 비용 통제를 체계적으로 관리하려는 기업"
-        ],
-        "quickStart": {
-          "installCommand": "pip install mlflow",
-          "codeSnippet": "import mlflow\n\nmlflow.autolog()\n# Start your LLM or ML pipeline training/execution\nmlflow.start_run()\nmlflow.log_param(\"model_version\", \"v1.0\")",
-          "language": "python"
-        },
-        "prosCons": {
-          "strengths": [
-            "트레이싱부터 평가, 프롬프트 관리까지 AI 엔지니어링의 모든 영역을 커버",
-            "철저한 오픈소스로 인프라 제약 없이 자체 구축(Self-host) 가능"
-          ],
-          "considerations": [
-            "풍부한 기능으로 인해 초기 학습 곡선이 다소 존재함"
-          ]
-        }
-      }
-    },
-    {
-      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "owner": "nextlevelbuilder",
-      "repo": "ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "language": "Python",
-      "stars": 171952,
-      "forks": 17881,
-      "starsPeriod": 1962,
-      "since": "daily",
-      "summaryKo": "AI 코딩 시 일관성 없고 조잡한 디자인 결과물이 나오는 문제를 해결하며, 멀티 플랫폼 전반에 걸쳐 전문가 수준의 UI/UX 디자인 지능을 부여하는 AI 스킬 패키지입니다.",
-      "keyFeaturesKo": [
-        "다양한 플랫폼에 걸쳐 프로페셔널한 UI/UX 디자인 가이드라인 및 지능 제공",
-        "AI 에이전트가 디자인 시스템과 최신 트렌드를 정확히 이해하도록 돕는 스킬셋",
-        "한국어를 포함한 다국어 문서 및 글로벌 개발 커뮤니티 지원",
-        "웹 및 모바일 애플리케이션의 시각적 완성도를 극적으로 향상"
-      ],
-      "tags": [
-        "UI-UX",
-        "LLM-Agent",
-        "Python",
-        "Design-Intelligence"
-      ],
-      "report": {
-        "overview": "AI를 활용해 소프트웨어를 개발할 때 디자인 품질의 한계를 뛰어넘어 전문가 수준의 UI/UX를 구현할 수 있도록 디자인 지능을 제공하는 AI 스킬입니다.",
-        "background": "AI 코딩 에이전트로 웹이나 앱을 만들 때 기능은 정상 작동하지만 UI/UX가 조잡하거나 일관성이 없어 별도의 디자인 작업이 대량으로 소요되는 문제를 해결하고자 등장했습니다.",
-        "architecture": [
-          "AI 에이전트의 컨텍스트에 주입되는 구조화된 UI/UX 디자인 지식 베이스",
-          "플랫폼별(웹/모바일) 컴포넌트 배치 및 디자인 시스템 규칙 매핑 엔진",
-          "사용자 인터랙션과 타이포그래피 규칙을 자동 최적화하는 프롬프트 가이드"
-        ],
-        "useCases": [
-          "AI 에이전트를 이용해 프로토타입을 넘어 상용 수준의 미려한 UI를 구축하려는 1인 개발자",
-          "디자이너 없이 프론트엔드 개발을 진행하면서도 높은 디자인 완성도를 유지하고 싶은 팀"
-        ],
-        "quickStart": {
-          "installCommand": "git clone https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-          "codeSnippet": "# AI Agent configuration or skill prompt inclusion\nload_skill(\"ui-ux-pro-max\", context=\"modern-saas-dashboard\")",
-          "language": "python"
-        },
-        "prosCons": {
-          "strengths": [
-            "개발 초기에 전문가급 UI/UX 가이드를 반영하여 디자인 수정 비용 절감",
-            "다양한 플랫폼 표준에 부합하는 일관된 디자인 결과물 보장"
-          ],
-          "considerations": [
-            "사용하는 AI 에이전트 도구의 스킬 로드 방식에 맞춰 연동 필요"
-          ]
-        }
-      }
-    },
-    {
-      "id": "kalil0321/reverse-api-engineer",
-      "owner": "kalil0321",
-      "repo": "reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars": 11758,
-      "forks": 1086,
-      "starsPeriod": 1504,
-      "since": "daily",
-      "summaryKo": "웹사이트와 상호작용하는 네트워크 트래픽을 실시간으로 분석하여, AI 에이전트와 연동 가능한 정적 타입 기반의 API 클라이언트로 자동 변환합니다.",
-      "keyFeaturesKo": [
-        "Claude Code, Cursor, Codex 등 주요 AI 코딩 에이전트 완벽 지원",
-        "HAR 파일 기반의 네트워크 트래픽 자동 캡처 및 파싱",
-        "복잡한 웹 인터페이스를 정형화된 타입드 API 클라이언트로 신속 전환"
-      ],
-      "tags": [
-        "LLM-Agent",
-        "API-Reverse-Engineering",
-        "Python",
-        "Automation"
-      ],
-      "report": {
-        "overview": "웹사이트의 복잡한 사용자 상호작용 및 네트워크 트래픽을 역공학하여 명세화된 타입드 API 클라이언트를 자동 생성하는 툴킷입니다.",
-        "background": "공식 API가 제공되지 않는 웹서비스의 데이터를 수집하거나 연동 기능을 구현할 때, 수동으로 네트워크 탭을 분석하고 클라이언트를 구축해야 하는 고질적인 번거로움을 해결하기 위해 등장했습니다.",
-        "architecture": [
-          "브라우저 기반 트래픽 캡처 엔진을 통한 HAR(HTTP Archive) 파일 생성",
-          "설정된 LLM 모델이 네트워크 페이로드와 엔드포인트 구조를 분석",
-          "대상 언어 및 프레임워크에 맞춘 타입 안전한 API 클라이언트 코드 자동 합성"
-        ],
-        "useCases": [
-          "공식 API가 없는 레거시 웹 서비스 연동 자동화",
-          "AI 코딩 에이전트를 활용한 신속한 스크래핑 및 데이터 파이프라인 구축"
-        ],
-        "quickStart": {
-          "installCommand": "pip install reverse-api-engineer",
-          "codeSnippet": "from reverse_api_engineer import ReverseAPI\n\nrae = ReverseAPI(target_url=\"https://example.com\", goal=\"fetch all items\")\nclient = rae.generate_client()\nprint(client.get_items())",
-          "language": "python"
-        },
-        "prosCons": {
-          "strengths": [
-            "수동 API 분석 시간을 수 분 내로 단축",
-            "AI 에이전트와의 매끄러운 통합성 제공"
-          ],
-          "considerations": [
-            "타겟 웹사이트의 구조 변경 시 생성된 클라이언트의 유지보수 필요"
-          ]
-        }
-      }
-    },
-    {
-      "id": "Gamer92000/echo-dot-assist",
-      "owner": "Gamer92000",
-      "repo": "echo-dot-assist",
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "language": "C",
-      "stars": 3824,
-      "forks": 348,
-      "starsPeriod": 281,
-      "since": "daily",
-      "summaryKo": "구형 아마존 에코 기기의 뛰어난 마이크 및 웨이크 워드 엔진을 유지하면서, 클라우드 연동을 완전히 차단하고 로컬 Home Assistant 음성 위성으로 탈바꿈시킵니다.",
-      "keyFeaturesKo": [
-        "아마존 클라우드 의존성 제거 및 완전한 로컬 프라이버시 보장",
-        "Home Assistant에서 별도의 YAML 설정 없이 ESPHome 디바이스로 자동 인식",
-        "Music Assistant를 활용한 멀티룸 오디오 및 블루투스 스피커 프록시 지원"
-      ],
-      "tags": [
-        "Home-Assistant",
-        "IoT",
-        "Embedded-C",
-        "Privacy"
-      ],
-      "report": {
-        "overview": "구형 스마트 스피커의 하드웨어 자원을 재활용하여 클라우드 서버를 거치지 않는 완벽한 로컬 오픈소스 음성 제어 인프라를 구축합니다.",
-        "background": "제조사의 정책 변경이나 지원 중단으로 인해 방치되는 스마트 가전의 e-waste 문제를 해결하고, 프라이버시가 보장되는 홈 오토메이션 환경을 원하는 사용자들의 요구를 반영합니다.",
-        "architecture": [
-          "기기 내부의 하드웨어 마이크 처리 및 웨이크 워드 엔진 유지",
-          "Alexa 클라이언트를 경량화된 C 데몬(hassmic)으로 대체",
-          "ESPHome 및 Wyoming 프로토콜을 통한 Home Assistant 실시간 통신"
-        ],
-        "useCases": [
-          "구형 Amazon Echo Dot 기기의 홈 어시스턴트 전용 위성 스피커 활용",
-          "외부망 차단 환경에서 동작하는 프라이버시 중심의 스마트홈 구축"
-        ],
-        "quickStart": {
-          "installCommand": "git clone https://github.com/Gamer92000/echo-dot-assist.git && cd echo-dot-assist",
-          "codeSnippet": "# Follow device-specific flashing guide in repository docs\n./flash_satellite.sh --device echo_dot_3",
-          "language": "bash"
-        },
-        "prosCons": {
-          "strengths": [
-            "기존 고가의 하드웨어를 버리지 않고 고성능 음성 위성으로 재탄생",
-            "완벽한 로컬 구동으로 데이터 프라이버시 극대화"
-          ],
-          "considerations": [
-            "부트러너 언록 및 시스템 파티션 직접 수정이 수반되므로 기기 벽돌화 위험 존재"
-          ]
-        }
-      }
-    },
-    {
-      "id": "ccch1mneyyy/dsh-TUI",
-      "owner": "ccch1mneyyy",
-      "repo": "dsh-TUI",
-      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-      "language": "TypeScript",
-      "stars": 9716,
-      "forks": 472,
-      "starsPeriod": 83,
-      "since": "daily",
-      "summaryKo": "DeepSeek Harness 환경을 위한 고성능·저자원 터미널 사용자 인터페이스(TUI) 플러그인으로, 매끄러운 마우스 인터랙션과 직관적인 픽셀 아트 디자인을 제공합니다.",
-      "keyFeaturesKo": [
-        "npm을 통한 원커맨드 설치 및 뛰어난 시스템 자원 효율성",
-        "터미널 환경에서도 부드럽게 동작하는 마우스 인터랙션 지원",
-        "시각적 몰입감을 높이는 귀여운 픽셀 웨일 디자인과 직관적인 대시보드"
-      ],
-      "tags": [
-        "TypeScript",
-        "TUI",
-        "CLI",
-        "Developer-Tools"
-      ],
-      "report": {
-        "overview": "터미널 기반 개발 워크플로우에서 AI 모델과 하네스 시스템을 직관적이고 쾌적하게 제어할 수 있는 고성능 TUI 솔루션입니다.",
-        "background": "텍스트 위주의 투박한 CLI 환경에서 벗어나, 멀티태스킹 작업 중에도 가볍고 시각적으로 우수한 인터페이스로 AI 연동 작업을 관리하고자 하는 니즈를 충족합니다.",
-        "architecture": [
-          "Node.js/TypeScript 기반의 경량화된 렌더링 파이프라인 구축",
-          "터미널 이벤트 리스너를 최적화하여 지연 없는 마우스 및 키보드 인터랙션 보장",
-          "모듈화된 플러그인 아키텍처로 확장성 확보"
-        ],
-        "useCases": [
-          "DeepSeek Harness 기반의 AI 모델을 터미널에서 실시간 모니터링 및 제어",
-          "CLI 환경을 애용하는 개발자의 생산성 및 사용자 경험 향상"
-        ],
-        "quickStart": {
-          "installCommand": "npm install -g @deepseek-harness-tui/dsh-tui",
-          "codeSnippet": "dsh-tui --config ./dsh.config.json",
-          "language": "typescript"
-        },
-        "prosCons": {
-          "strengths": [
-            "가벼운 리소스 점유율로 저사양 서버나 원격 환경에서도 쾌적함",
-            "세련된 UI 디자인과 마우스 지원으로 접근성 우수"
-          ],
-          "considerations": [
-            "특정 하네스 환경(DeepSeek Harness)에 특화되어 범용 사용 시 제한 존재"
-          ]
-        }
-      }
-    },
-    {
-      "id": "pydantic/monty",
-      "owner": "pydantic",
-      "repo": "monty",
-      "url": "https://github.com/pydantic/monty",
-      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "language": "Rust",
-      "stars": 10281,
-      "forks": 608,
-      "starsPeriod": 294,
-      "since": "daily",
-      "summaryKo": "Rust로 작성되어 AI가 생성한 신뢰할 수 없는 파이썬 코드를 안전하고 격리된 환경에서 고성능으로 실행하는 시큐어 샌드박스입니다.",
-      "keyFeaturesKo": [
-        "메모리 안전성이 검증된 Rust 기반의 견고한 보안 샌드박스 구조",
-        "CodSpeed를 통한 지속적인 성능 추적 및 최적화된 실행 속도",
-        "PyPI, npm, crates.io 등 다양한 패키지 매니저 지원으로 범용성 확보"
-      ],
-      "tags": [
-        "Rust",
-        "Python-Sandbox",
-        "Security",
-        "AI-Tools"
-      ],
-      "report": {
-        "overview": "AI 에이전트가 실시간으로 작성하고 실행하는 임의의 파이썬 코드가 시스템에 미치는 위험을 원천 차단하는 고성능 안전 실행 엔진입니다.",
-        "background": "LLM 및 AI 코딩 에이전트가 자동 생성한 코드를 로컬이나 서버 환경에서 직접 실행할 때 발생하는 보안 취약점(임의 코드 실행, 시스템 파일 접근 등)의 위험을 해결합니다.",
-        "architecture": [
-          "Rust의 엄격한 메모리 관리 모델을 활용한 격리된 런타임 환경 구성",
-          "시스템 콜 제한 및 리소스 사용량 제어를 통한 샌드박싱",
-          "크로스 플랫폼 패키지 배포(PyPI, npm, crates.io) 지원"
-        ],
-        "useCases": [
-          "AI 코드 인터프리터 및 온라인 코드 에디터 백엔드 보안 강화",
-          "자동화된 AI 에이전트 워크플로우에서 안전한 동적 코드 실행"
-        ],
-        "quickStart": {
-          "installCommand": "pip install pydantic-monty",
-          "codeSnippet": "from monty import Sandbox\n\nsandbox = Sandbox()\nresult = sandbox.exec(\"print('Hello from secure sandbox!')\")\nprint(result.output)",
-          "language": "python"
-        },
-        "prosCons": {
-          "strengths": [
-            "Pydantic 생태계 기반의 신뢰할 수 있는 보안 설계",
-            "Rust 백엔드로 구현되어 오버헤드가 적고 빠른 실행 성능 제공"
-          ],
-          "considerations": [
-            "격리된 샌드박스 특성상 외부 네트워크나 특정 시스템 라이브러리 접근 제약 존재"
-          ]
-        }
-      }
-    },
-    {
-      "id": "armanlife/arman-vpn-client",
-      "owner": "armanlife",
-      "repo": "arman-vpn-client",
-      "url": "https://github.com/armanlife/arman-vpn-client",
-      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
-      "language": "Go",
-      "stars": 2566,
-      "forks": 162,
-      "starsPeriod": 340,
-      "since": "daily",
-      "summaryKo": "Mozilla 계정을 활용하여 Fastly 인프라 기반의 안전한 HTTP 터널링을 제공하는 크로스플랫폼 비공식 Firefox VPN 클라이언트입니다.",
-      "keyFeaturesKo": [
-        "Mozilla 계정 인증 연동 및 Fastly 글로벌 인프라 활용",
-        "HTTP/1.1, HTTP/2, HTTP/3 프로토콜을 지원하는 강력한 보안 터널",
-        "Android, Windows, macOS, Linux를 아우르는 폭넓은 크로스플랫폼 지원"
-      ],
-      "tags": [
-        "Go",
-        "VPN",
-        "Networking",
-        "Cross-Platform"
-      ],
-      "report": {
-        "overview": "기존 모질라 VPN 네트워크 인프라를 활용하여 다양한 운영체제에서 가볍고 빠르게 동작하도록 구현된 비공식 오픈소스 VPN 클라이언트입니다.",
-        "background": "공식 클라이언트가 지원하지 않는 플랫폼이나 커스텀 환경에서 모질라 계정 기반의 VPN 서비스를 원활하게 이용하고자 하는 개발자들의 요구를 충족합니다.",
-        "architecture": [
-          "Go 언어로 작성되어 가볍고 빠르게 동작하는 고성능 네트워크 데몬",
-          "Fastly CDN 인프라와 연동된 안전한 HTTP/3 기반 터널링 프로토콜",
-          "멀티 플랫폼 환경에서 동일하게 동작하는 통합 네트워크 인터페이스"
-        ],
-        "useCases": [
-          "공식 클라이언트가 없는 OS 환경에서의 Firefox VPN 접속",
-          "안전하고 빠른 오픈소스 VPN 클라이언트 아키텍처 연구 및 활용"
-        ],
-        "quickStart": {
-          "installCommand": "go install github.com/armanlife/arman-vpn-client@latest",
-          "codeSnippet": "arman-vpn-client --auth-mozilla-account",
-          "language": "go"
-        },
-        "prosCons": {
-          "strengths": [
-            "가벼운 Go 언어 기반으로 자원 소모가 적음",
-            "다양한 운영체제(모바일 포함)에서 일관된 연결성 제공"
-          ],
-          "considerations": [
-            "비공식 프로젝트이므로 모질라의 공식 지원이나 API 정책 변경에 따른 리스크 존재"
-          ]
-        }
-      }
-    },
-    {
-      "id": "thesysdev/openui",
-      "owner": "thesysdev",
-      "repo": "openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": 26146,
-      "forks": 1717,
-      "starsPeriod": 354,
-      "since": "daily",
-      "summaryKo": "LLM이 생성하는 UI 컴포넌트의 파편화를 해결하고, 프레임워크에 구애받지 않고 동작하는 생성형 UI(Generative UI)의 표준 오픈 스펙을 제공합니다.",
-      "keyFeaturesKo": [
-        "특정 프레임워크에 종속되지 않는 완전한 프레임워크 애그노스틱(Framework-Agnostic) 설계",
-        "LLM 출력을 동적 인터페이스로 실시간 변환하는 풀스택 표준 스펙",
-        "활발한 생태계와 개발자 커뮤니티 지원 (Buildathon 및 Trendshift 상위 랭크)"
-      ],
-      "tags": [
-        "TypeScript",
-        "Generative-UI",
-        "LLM-Agent",
-        "Full-Stack"
-      ],
-      "report": {
-        "overview": "생성형 AI가 텍스트 응답을 넘어 웹 인터페이스 컴포넌트를 즉석에서 렌더링하고 제어할 수 있도록 정의한 오픈 스펙 풀스택 라이브러리입니다.",
-        "background": "AI 애플리케이션마다 각기 다른 방식으로 UI를 생성하여 재사용성과 상호운용성이 떨어지는 한계를 극복하고, 생성형 UI를 위한 통일된 표준을 확립하고자 개발되었습니다.",
-        "architecture": [
-          "LLM 출력 스트림을 구조화된 UI 컴포넌트 트리로 변환하는 파서 엔진",
-          "React, Vue 등 프론트엔드 프레임워크와 독립적으로 동작하는 렌더러 아키텍처",
-          "실시간 인터랙션과 상태관리를 지원하는 풀스택 데이터 흐름"
-        ],
-        "useCases": [
-          "사용자 맞춤형 대화형 AI 인터페이스 및 동적 대시보드 구축",
-          "AI 에이전트가 결과를 시각적 컴포넌트로 즉시 그려주는 서비스 개발"
-        ],
-        "quickStart": {
-          "installCommand": "npm install @thesysdev/openui",
-          "codeSnippet": "import { OpenUIProvider, GenerativeView } from '@thesysdev/openui';\n\nexport default function App() {\n  return (\n    <OpenUIProvider>\n      <GenerativeView prompt=\"Show user analytics chart\" />\n    </OpenUIProvider>\n  );\n}",
-          "language": "typescript"
-        },
-        "prosCons": {
-          "strengths": [
-            "특정 UI 프레임워크에 얽매이지 않고 생성형 UI 도입 가능",
-            "급성장하는 AI 에이전트 UX 생태계의 표준 제시"
-          ],
-          "considerations": [
-            "초기 도입 시 커스텀 컴포넌트 스펙 및 렌더링 규칙 정의 필요"
-          ]
-        }
-      }
-    },
-    {
-      "id": "BerriAI/litellm",
-      "owner": "BerriAI",
-      "repo": "litellm",
-      "url": "https://github.com/BerriAI/litellm",
-      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "language": "Python",
-      "stars": 66088,
-      "forks": 14425,
-      "starsPeriod": 271,
-      "since": "daily",
-      "summaryKo": "100개 이상의 LLM API를 표준화된 OpenAI 형식으로 통합 호출할 수 있는 고성능 AI 게이트웨이로, 비용 추적과 로드 밸런싱을 자체 호스팅 환경에서 지원합니다.",
-      "keyFeaturesKo": [
-        "Rust 코어 기반으로 압도적인 처리 속도와 파이썬 SDK 연동성 확보",
-        "OpenAI, Anthropic, AWS Bedrock 등 100+ LLM을 단일 API 포맷으로 제어",
-        "비용 추적(Cost Tracking), 가드레일, 로드 밸런싱 등 엔터프라이즈 필수 기능 내장"
-      ],
-      "tags": [
-        "AI-Gateway",
-        "LLM",
-        "Rust",
-        "High-Performance"
-      ],
-      "report": {
-        "overview": "다양한 벤더의 LLM API 호출을 표준화하고 비용 관리 및 라우팅을 중앙 집중화하는 오픈소스 AI 게이트웨이입니다.",
-        "background": "여러 LLM 벤더마다 제각각인 API 스펙과 파편화된 인증, 비용 추적의 부재로 인해 발생하는 엔터프라이즈 연동의 복잡성을 해결하기 위해 등장했습니다.",
-        "architecture": [
-          "Rust 코어 기반의 고성능 라우팅 및 프록시 레이어",
-          "OpenAI 네이티브 포맷 변환 및 멀티 모델 로드 밸런싱",
-          "분산 환경을 위한 자체 호스팅(Self-hosted) 아키텍처"
-        ],
-        "useCases": [
-          "사내 여러 LLM 서비스를 단일 엔드포인트로 통합하려는 백엔드 아키텍트",
-          "비용 최적화 및 모델 장애 복구(Failover) 라우팅이 필요한 운영 팀"
-        ],
-        "quickStart": {
-          "installCommand": "pip install litellm",
-          "codeSnippet": "from litellm import completion\nresponse = completion(\n    model=\"gpt-4o\",\n    messages=[{\"role\": \"user\", \"content\": \"Hello!\"}]\n)\nprint(response)",
-          "language": "python"
-        },
-        "prosCons": {
-          "strengths": [
-            "100개 이상의 LLM을 코드 수정 없이 단일 포맷으로 호환 가능",
-            "강력한 비용 추적 및 엔터프라이즈 급 가드레일 제공"
-          ],
-          "considerations": [
-            "자체 호스팅 시 인프라 모니터링 및 고가용성 구성 필요"
+            "API Key 설정 및 LLM 호출 비용 관리 필요"
           ]
         }
       }
@@ -692,97 +73,751 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 7499,
-      "forks": 740,
-      "starsPeriod": 142,
+      "stars": 7869,
+      "forks": 756,
+      "starsPeriod": 519,
       "since": "daily",
-      "summaryKo": "사용자의 자연어 요청을 분석해 캐릭터, 모션, 맵 등 2D 게임 에셋과 브라우저에서 구동 가능한 전체 게임으로 변환해 주는 AI 에이전트 스킬셋입니다.",
+      "summaryKo": "복잡한 수작업이 필요한 2D 게임 에셋 제작 과정을 자동화하여, 단일 요청만으로 캐릭터, 모션, 맵 전체를 브라우저에서 구동 가능한 게임 에셋으로 변환합니다.",
       "keyFeaturesKo": [
-        "Claude Code, Codex, Grok 등 주요 코딩 에이전트와 완벽 연동",
-        "텍스트 프롬프트 하나로 게임 아트워크부터 플레이 가능한 전체 게임 코드 생성",
-        "게임 개발 진입 장벽을 낮추고 프로토타이핑 속도를 극적으로 가속화"
+        "자연어 프롬프트를 완전한 2D 게임 에셋 및 플레이 가능한 브라우저 게임으로 변환",
+        "Claude Code, Codex, Grok 등 주요 AI 에이전트 및 개발 환경과 완벽 호환",
+        "프로토타이핑 및 인디 게임 개발 속도를 획기적으로 단축하는 에이전트 스킬셋"
       ],
       "tags": [
         "LLM-Agent",
         "Game-Dev",
-        "AI-Art",
-        "Productivity"
+        "2D-Art",
+        "Python"
       ],
       "report": {
-        "overview": "코딩 에이전트에게 2D 게임 아트워크 및 브라우저 게임 제작 능력을 부여하는 전문 에이전트 스킬 프레임워크입니다.",
-        "background": "AI 기반 코드 생성 도구는 발전했으나, 시각적인 게임 에셋(스프라이트, 맵, 애니메이션)을 일관성 있게 생성하고 통합하는 과정은 여전히 수작업과 복잡한 프롬프트 엔지니어링이 필요했던 한계를 극복합니다.",
+        "overview": "텍스트 프롬프트 기반으로 2D 게임 캐릭터, 애니메이션, 맵 등의 그래픽 에셋을 즉시 생성해주는 AI 에이전트 스킬 솔루션입니다.",
+        "background": "인디 게임 개발이나 프로토타입 제작 시 그래픽 에셋 확보에 드는 높은 리소스와 시간적 비용 문제를 해결하기 위해 등장했습니다.",
         "architecture": [
-          "Claude Code 및 각종 ACP(Agent Client Protocol) 에이전트 플러그인 구조",
-          "텍스트 기반 요구사항을 2D 그래픽 렌더링 및 게임 로직 코드로 변환하는 파이프라인",
-          "웹 브라우저 즉시 실행 구조를 위한 모듈형 에셋 패키징"
+          "다양한 LLM 에이전트(Claude Code, Codex 등)와 연동되는 모듈형 스킬 아키텍처",
+          "캐릭터 동작, 맵 구조, 애니메이션 시퀀스를 정밀하게 생성하는 파이프라인",
+          "브라우저 환경에서 즉시 실행 및 테스트가 가능한 렌더링 호환성"
         ],
         "useCases": [
-          "게임 프로토타입을 빠르게 제작하고 싶은 인디 게임 개발자",
-          "AI 코딩 에이전트를 활용해 멀티미디어 컨텐츠를 자동화하려는 크리에이터"
+          "빠르게 게임 프로토타입을 제작해야 하는 인디 게임 개발자",
+          "AI 에이전트를 활용해 멀티미디어 에셋 자동화를 실험하는 테크니컬 디자이너"
         ],
         "quickStart": {
-          "installCommand": "git clone https://github.com/0x0funky/agent-sprite-forge.git",
-          "codeSnippet": "# Claude Code 등 지원 에이전트에 스킬 장착 후 프롬프트 입력\n\"Create a fox swordswoman character with animated moves and a forest map.\"",
-          "language": "bash"
+          "installCommand": "pip install agent-sprite-forge",
+          "codeSnippet": "from agent_sprite import SpriteForge\n\nforge = SpriteForge()\nforge.generate_character(\"a cyberpunk fox swordswoman\")",
+          "language": "python"
         },
         "prosCons": {
           "strengths": [
-            "복잡한 그래픽 툴 없이 대화만으로 2D 게임 에셋 확보 가능",
-            "다양한 최신 코딩 에이전트 생태계와 즉시 연동"
+            "프롬프트 하나로 게임 그래픽 에셋 전체를 일괄 생성",
+            "다양한 AI 코딩 에이전트 생태계와 즉시 연동"
           ],
           "considerations": [
-            "생성되는 에셋의 스타일 일관성 유지를 위해 세밀한 프롬프트 제어 필요"
+            "생성된 에셋의 일관성 유지를 위해 세밀한 프롬프트 엔지니어링 필요"
           ]
         }
       }
     },
     {
-      "id": "pingdotgg/t3code",
-      "owner": "pingdotgg",
-      "repo": "t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "language": "TypeScript",
-      "stars": 112439,
-      "forks": 18519,
-      "starsPeriod": 1281,
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "repo": "ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 172668,
+      "forks": 17928,
+      "starsPeriod": 1280,
       "since": "daily",
-      "summaryKo": "데스크톱에서 실행 중인 Claude Code, Codex 등 다양한 코딩 에이전트를 모바일과 웹에서 원격으로 제어하고 모니터링할 수 있는 오픈소스 컨트롤 플레인입니다.",
+      "summaryKo": "일반적인 AI 코딩 도구가 놓치기 쉬운 전문적인 UI/UX 디자인 원칙과 디자인 지능을 제공하여, 다양한 플랫폼에 걸쳐 프로급 인터페이스 구현을 지원합니다.",
       "keyFeaturesKo": [
-        "토큰 재판매 없이 사용자가 보유한 기존 구독 및 에이전트 세션 그대로 활용",
-        "iOS, Android, Web 앱을 통해 언제 어디서나 에이전트의 터미널 명령어 승인 가능",
-        "Claude Code, Codex, GitHub Copilot 등 모든 ACP 호환 에이전트 통합 제어"
+        "멀티 플랫폼 환경에 맞춘 전문적이고 일관된 UI/UX 디자인 지능 제공",
+        "주요 AI 에이전트 및 코딩 어시스턴트와 결합 가능한 확장형 스킬 구조",
+        "다양한 언어 및 글로벌 가이드라인을 반영한 실무형 컴포넌트 설계"
+      ],
+      "tags": [
+        "UI-UX",
+        "LLM-Agent",
+        "Design-Intelligence",
+        "Frontend"
+      ],
+      "report": {
+        "overview": "AI가 코드를 작성할 때 디자인의 완성도와 사용자 경험(UX) 품질을 최고 수준으로 끌어올려 주는 디자인 지능형 AI 스킬셋입니다.",
+        "background": "기존 AI 코딩 도구들은 기능 구현에는 능숙하지만 시각적 완성도나 사용자 경험 설계 면에서 일관성이 부족하다는 한계를 극복하고자 개발되었습니다.",
+        "architecture": [
+          "최신 UI/UX 디자인 패턴 및 디자인 시스템 규칙 베이스 통합",
+          "멀티 플랫폼(웹, 모바일 등) 환경별 최적화 가이드라인 동적 주입",
+          "AI 에이전트 워크플로우와 실시간으로 상호작용하는 프롬프트 인터페이스"
+        ],
+        "useCases": [
+          "디자이너 없이 프론트엔드 개발을 진행해야 하는 1인 개발자 및 스타트업",
+          "AI 코딩 에이전트의 디자인 산출물 퀄리티를 전문가 수준으로 높이고 싶은 팀"
+        ],
+        "quickStart": {
+          "installCommand": "pip install ui-ux-pro-max-skill",
+          "codeSnippet": "# AI 에이전트 설정 파일에 스킬 추가\nskills:\n  - name: ui-ux-pro-max\n    enabled: true",
+          "language": "yaml"
+        },
+        "prosCons": {
+          "strengths": [
+            "전문 디자이너 수준의 UI/UX 일관성 확보",
+            "다양한 플랫폼에 대응하는 확장성"
+          ],
+          "considerations": [
+            "프로젝트 고유의 디자인 시스템과 충돌하지 않도록 스타일 매핑 필요"
+          ]
+        }
+      }
+    },
+    {
+      "id": "google/or-tools",
+      "owner": "google",
+      "repo": "or-tools",
+      "url": "https://github.com/google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "language": "C++",
+      "stars": 15125,
+      "forks": 2662,
+      "starsPeriod": 247,
+      "since": "daily",
+      "summaryKo": "복잡한 제약 조건과 대규모 조합 최적화 문제를 해결하기 위한 구글의 고성능 오픈소스 소프트웨어 스위트로, 다양한 산업계의 자원 배정 및 경로 최적화 한계를 극복합니다.",
+      "keyFeaturesKo": [
+        "CP-SAT, Glop, PDLP 등 강력한 제약 및 선형 프로그래밍 솔버 내장",
+        "Python, C++, Java, .NET 등 다양한 프로그래밍 언어 환경 완벽 지원",
+        "상용 솔루션에 버금가는 압도적인 연산 속도와 안정적인 확장성"
+      ],
+      "tags": [
+        "Optimization",
+        "C++",
+        "Algorithm",
+        "High-Performance"
+      ],
+      "report": {
+        "overview": "복잡한 조합 최적화 문제(물류 경로, 스케줄링, 자원 할당 등)를 고성능으로 해결하기 위해 구글이 제공하는 종합 최적화 라이브러리입니다.",
+        "background": "현실 세계의 수많은 비즈니스 제약 속에서 최적의 해를 찾아내는 것은 전통적인 알고리즘만으로는 구현이 매우 어렵고 연산 비용이 극대화되는 고질적 문제를 해결합니다.",
+        "architecture": [
+          "고성능 C++ 코어로 작성되어 극한의 연산 속도를 보장하는 엔진",
+          "다양한 언어 생태계(Python 등)에서 원활하게 호출할 수 있는 견고한 래퍼(Wrapper) 구조",
+          "혼합 정수 계획법(MIP) 및 제약 프로그래밍(CP)을 아우르는 통합 솔버 군"
+        ],
+        "useCases": [
+          "배송 차량 경로 계획(VRP) 및 물류 물동량 최적화 시스템 구축",
+          "대규모 인력 스케줄링 및 공장 생산 라인 최적화 배치"
+        ],
+        "quickStart": {
+          "installCommand": "pip install ortools",
+          "codeSnippet": "from ortools.sat.python import cp_model\n\nmodel = cp_model.CpModel()\n# 제약 조건 설정 및 솔버 실행",
+          "language": "python"
+        },
+        "prosCons": {
+          "strengths": [
+            "업계 최고 수준의 복잡 최적화 문제 해결 능력",
+            "다양한 언어 지원 및 방대한 레퍼런스"
+          ],
+          "considerations": [
+            "최적화 모델링에 대한 수학적 이해와 도메인 지식 필요"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kalil0321/reverse-api-engineer",
+      "owner": "kalil0321",
+      "repo": "reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 12495,
+      "forks": 1153,
+      "starsPeriod": 1377,
+      "since": "daily",
+      "summaryKo": "웹사이트의 복잡한 네트워크 트래픽을 분석하고 리버스 엔지니어링하여, 수작업 파싱의 번거로움 없이 정적/동적 웹사이트를 타입이 지정된 깔끔한 API 클라이언트로 즉시 전환합니다.",
+      "keyFeaturesKo": [
+        "브라우저 네트워크 트래픽(HAR) 자동 캡처 및 AI 기반 API 엔드포인트 분석",
+        "Claude Code, Codex, Cursor 등 주요 AI 코딩 환경과 완벽 연동",
+        "수작업 크롤러 작성의 한계를 뛰어넘어 타입이 보장된 API 클라이언트 자동 생성"
+      ],
+      "tags": [
+        "Reverse-Engineering",
+        "API-Client",
+        "LLM-Agent",
+        "Python"
+      ],
+      "report": {
+        "overview": "웹사이트를 방문하거나 AI 에이전트를 구동하여 실제 사용되는 API 엔드포인트를 역추적하고, 곧바로 사용할 수 있는 타입드 API 클라이언트를 자동 생성하는 도구입니다.",
+        "background": "공식 문서가 없는 웹사이트나 서비스의 데이터를 수집하기 위해 개발자가 일일이 개발자 도구를 뒤지며 크롤러를 작성해야 하는 극심한 반복 업무의 불편함을 해결합니다.",
+        "architecture": [
+          "브라우저 탐색 과정의 네트워크 트래픽을 HAR 파일로 정밀 캡처",
+          "설정된 LLM 모델이 트래픽을 분석하여 핵심 엔드포인트 및 데이터 구조 파악",
+          "안전하게 사용할 수 있는 타입 지정형(Typed) API 클라이언트 코드 자동 출력"
+        ],
+        "useCases": [
+          "공식 API가 제공되지 않는 외부 서비스와 연동 작업을 해야 하는 백엔드 개발자",
+          "웹사이트 데이터를 활용한 자동화 파이프라인 및 스크래핑 시스템 구축"
+        ],
+        "quickStart": {
+          "installCommand": "pip install reverse-api-engineer",
+          "codeSnippet": "from reverse_api import ReverseEngineer\n\nrae = ReverseEngineer()\nrae.convert_website_to_api(\"https://example.com/jobs\")",
+          "language": "python"
+        },
+        "prosCons": {
+          "strengths": [
+            "복잡한 웹 구조에서 API를 빠르게 추출하여 개발 시간 단축",
+            "타입이 지정된 깨끗한 코드 출력"
+          ],
+          "considerations": [
+            "웹사이트의 구조 변경이나 안티봇(Anti-bot) 정책에 따른 유지보수 필요"
+          ]
+        }
+      }
+    },
+    {
+      "id": "anthropics/claude-code-action",
+      "owner": "anthropics",
+      "repo": "claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "description": "No description provided.",
+      "language": "TypeScript",
+      "stars": 10930,
+      "forks": 2414,
+      "starsPeriod": 251,
+      "since": "daily",
+      "summaryKo": "GitHub 이슈와 PR 워크플로우에 Claude Code를 네이티브로 통합하여, 코드 리뷰, 질문 응답, 코드 구현 작업을 수동 개입 없이 지능적으로 자동화합니다.",
+      "keyFeaturesKo": [
+        "워크플로우 맥락을 스스로 인지하여 최적의 모드로 작동하는 지능형 모드 감지",
+        "GitHub PR 리뷰 및 이슈 코멘트에 실시간으로 반응하는 인터랙티브 어시스턴트",
+        "Anthropic, Bedrock, Vertex AI, Foundry 등 다양한 엔터프라이즈 인증 방식 지원"
+      ],
+      "tags": [
+        "CI-CD",
+        "GitHub-Actions",
+        "LLM-Agent",
+        "Code-Review"
+      ],
+      "report": {
+        "overview": "GitHub 환경에서 PR과 이슈를 대상으로 질문에 답하고 코드를 직접 수정·구현해주는 범용 Claude Code 자동화 액션 솔루션입니다.",
+        "background": "개발 팀이 코드 리뷰와 단순 반복적인 이슈 대응에 소모하는 공수를 줄이고, CI/CD 파이프라인 상에서 AI의 도움을 받아 개발 생산성을 극대화하기 위해 제작되었습니다.",
+        "architecture": [
+          "GitHub API 및 파일 시스템과 연동되는 유연한 툴 액세스 모델",
+          "체크박스 형태의 동적 진행 상황 트래킹 및 검증된 구조화 JSON 출력",
+          "Anthropic API 외 주요 클라우드 인프라(AWS Bedrock 등)의 워크로드 아이덴티티 연동"
+        ],
+        "useCases": [
+          "PR 변경 사항을 자동으로 분석하고 개선점을 제안받고 싶은 개발 팀",
+          "간단한 버그 수정이나 반복적인 이슈 처리를 자동화하고자 하는 CI/CD 파이프라인"
+        ],
+        "quickStart": {
+          "installCommand": "uses: anthropics/claude-code-action@v1",
+          "codeSnippet": "name: Claude Code Review\non: [pull_request]\njobs:\n  claude:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: anthropics/claude-code-action@v1",
+          "language": "yaml"
+        },
+        "prosCons": {
+          "strengths": [
+            "GitHub 이슈 및 PR과의 매끄러운 통합",
+            "다양한 엔터프라이즈 AI 인프라 인증 지원"
+          ],
+          "considerations": [
+            "자동화된 코드 변경 적용 시 보안 및 테스트 검증 절차 필수"
+          ]
+        }
+      }
+    },
+    {
+      "id": "thesysdev/openui",
+      "owner": "thesysdev",
+      "repo": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 26583,
+      "forks": 1742,
+      "starsPeriod": 910,
+      "since": "daily",
+      "summaryKo": "생성형 AI가 UI를 즉석에서 설계하고 렌더링할 수 있도록 표준화된 인터페이스를 제공하여, 프론트엔드 개발의 생산성을 극대화합니다.",
+      "keyFeaturesKo": [
+        "프레임워크에 구애받지 않는(Framework-agnostic) 범용 UI 생성 표준",
+        "LLM과 직접 연동하여 자연어 기반의 실시간 UI 컴포넌트 생성",
+        "풀스택 환경을 지원하여 프로토타이핑부터 실제 구현까지의 시간 단축"
+      ],
+      "tags": [
+        "Generative-UI",
+        "LLM-Agent",
+        "Frontend-Automation"
+      ],
+      "report": {
+        "overview": "생성형 AI를 활용해 UI를 즉시 설계하고 구현할 수 있게 돕는 오픈 표준 플랫폼입니다.",
+        "background": "기존의 UI 개발은 기획부터 코드 구현까지 긴 시간이 소요되며, AI가 생성한 UI 코드를 실제 프로젝트에 통합하는 과정에서 발생하는 파편화 문제를 해결하고자 등장했습니다.",
+        "architecture": [
+          "LLM 출력을 즉시 렌더링 가능한 컴포넌트 트리로 변환하는 런타임 엔진",
+          "다양한 프레임워크와 호환되는 추상화된 UI 컴포넌트 표준",
+          "실시간 피드백 루프를 통한 UI 수정 및 최적화 프로세스"
+        ],
+        "useCases": [
+          "빠른 프로토타이핑이 필요한 스타트업의 MVP 개발",
+          "AI 기반의 동적 대시보드 및 사용자 맞춤형 인터페이스 구축"
+        ],
+        "quickStart": {
+          "installCommand": "npm install @openui/core",
+          "codeSnippet": "import { OpenUI } from '@openui/core';\nconst ui = new OpenUI();\nui.render('Create a login form with email and password fields');",
+          "language": "typescript"
+        },
+        "prosCons": {
+          "strengths": [
+            "UI 개발 속도의 비약적 향상",
+            "AI와 개발자 간의 원활한 협업 환경 제공"
+          ],
+          "considerations": [
+            "생성된 UI의 디자인 시스템 일관성 유지 필요"
+          ]
+        }
+      }
+    },
+    {
+      "id": "alibaba/open-code-review",
+      "owner": "alibaba",
+      "repo": "open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 61730,
+      "forks": 4782,
+      "starsPeriod": 437,
+      "since": "daily",
+      "summaryKo": "결정론적 파이프라인과 LLM 에이전트를 결합하여 코드 리뷰의 정확도와 속도를 동시에 확보한 하이브리드 코드 검증 도구입니다.",
+      "keyFeaturesKo": [
+        "NPE, 스레드 안전성, 보안 취약점(SQLi, XSS) 등 다국어 규칙 기반 정적 분석",
+        "OpenAI 및 Anthropic 모델과 호환되는 유연한 LLM 에이전트 통합",
+        "알리바바 규모의 대규모 트래픽 환경에서 검증된 고성능 아키텍처"
+      ],
+      "tags": [
+        "Code-Review",
+        "LLM-Agent",
+        "DevSecOps"
+      ],
+      "report": {
+        "overview": "정적 분석의 정확성과 LLM의 문맥 이해력을 결합한 차세대 코드 리뷰 자동화 솔루션입니다.",
+        "background": "기존의 정적 분석 도구는 오탐(False Positive)이 많고, LLM 기반 도구는 할루시네이션 위험이 있어 이를 상호 보완할 하이브리드 접근 방식이 요구되었습니다.",
+        "architecture": [
+          "코드의 논리적 결함을 잡아내는 결정론적(Deterministic) 분석 엔진",
+          "코드 리뷰의 문맥을 파악하고 라인 단위로 피드백을 제공하는 LLM 에이전트",
+          "확장 가능한 플러그인 기반의 다국어 규칙 세트"
+        ],
+        "useCases": [
+          "대규모 엔터프라이즈 환경의 코드 품질 관리",
+          "CI/CD 파이프라인 내 보안 취약점 자동 탐지"
+        ],
+        "quickStart": {
+          "installCommand": "go get github.com/alibaba/open-code-review",
+          "codeSnippet": "ocr scan --path ./src --ruleset security-critical --llm-provider openai",
+          "language": "go"
+        },
+        "prosCons": {
+          "strengths": [
+            "높은 정확도와 빠른 처리 속도",
+            "보안 취약점 탐지에 특화된 규칙 세트"
+          ],
+          "considerations": [
+            "LLM API 사용 비용 및 토큰 최적화 필요"
+          ]
+        }
+      }
+    },
+    {
+      "id": "google-gemini/demolab",
+      "owner": "google-gemini",
+      "repo": "demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": 10650,
+      "forks": 661,
+      "starsPeriod": 736,
+      "since": "daily",
+      "summaryKo": "Gemini 모델을 활용한 에이전트 개발 시 재사용 가능한 기술(Skills)과 프롬프트 패턴을 제공하여 고품질 AI 데모 제작을 지원합니다.",
+      "keyFeaturesKo": [
+        "딥 리서치, 프론트엔드 디자인 등 검증된 에이전트 스킬 라이브러리 제공",
+        "복잡한 작업을 병렬 처리하는 멀티 에이전트 오케스트레이션 기법",
+        "Node.js 및 Playwright 기반의 고성능 시각화 및 QA 파이프라인"
       ],
       "tags": [
         "LLM-Agent",
-        "Control-Plane",
-        "TypeScript",
-        "Remote-Dev"
+        "Frontend-Design",
+        "Research-Automation"
       ],
       "report": {
-        "overview": "로컬 PC에서 동작하는 AI 코딩 에이전트들을 하나의 인터페이스로 통합하고 모바일 원격 승인을 지원하는 컨트롤 플레인입니다.",
-        "background": "AI 코딩 에이전트가 장시간 실행되는 동안 개발자가 PC 앞에 붙어 있어야 하거나, 여러 에이전트의 세션을 동시에 관리하기 불편했던 공간적 제약을 해결합니다.",
+        "overview": "Gemini 팀이 직접 설계하고 테스트한 에이전트 스킬과 워크플로우 가이드를 모아놓은 기술 저장소입니다.",
+        "background": "AI 에이전트를 개발할 때 매번 프롬프트를 처음부터 설계해야 하는 비효율성을 해결하고, 표준화된 에이전트 설계 패턴을 공유하기 위해 제작되었습니다.",
         "architecture": [
-          "로컬 에이전트 프로세스와 실시간 통신하는 경량 데스크톱 데몬",
-          "안전한 종단간 통신을 통한 모바일-PC 크로스 플랫폼 제어 인터페이스",
-          "표준 ACP(Agent Client Protocol) 기반의 범용 에이전트 어댑터 구조"
+          "병렬 서브 에이전트를 활용한 심층 리서치 엔진",
+          "시각적 요소(색상, 레이아웃, 타이포그래피)를 자동 생성하는 디자인 스킬",
+          "스크롤 기반의 2.5D 인터랙티브 웹 구현을 위한 렌더링 파이프라인"
         ],
         "useCases": [
-          "외출 중이나 이동 중에 모바일로 AI 코딩 에이전트의 작업을 승인·모니터링하려는 개발자",
-          "다양한 AI 코딩 도구를 하나의 대시보드에서 통합 관리하려는 엔지니어"
+          "AI 기반의 복잡한 리서치 자동화 도구 개발",
+          "고품질 인터랙티브 웹 데모 및 시각화 프로젝트"
         ],
         "quickStart": {
-          "installCommand": "brew install --cask t3code",
-          "codeSnippet": "# 데스크톱 앱 실행 후 페어링 코드를 모바일 앱에 입력\nt3code start",
+          "installCommand": "git clone https://github.com/google-gemini/demolab",
+          "codeSnippet": "import { DeepResearch } from './skills/deep-research';\nconst agent = new DeepResearch();\nawait agent.run('Analyze the impact of AI on software architecture');",
+          "language": "javascript"
+        },
+        "prosCons": {
+          "strengths": [
+            "구글의 검증된 에이전트 설계 패턴 활용 가능",
+            "재사용 가능한 모듈형 스킬 제공"
+          ],
+          "considerations": [
+            "특정 모델(Gemini)에 최적화된 스킬이 많아 범용성 확인 필요"
+          ]
+        }
+      }
+    },
+    {
+      "id": "future-agi/future-agi",
+      "owner": "future-agi",
+      "repo": "future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "language": "Python",
+      "stars": 6317,
+      "forks": 795,
+      "starsPeriod": 698,
+      "since": "daily",
+      "summaryKo": "AI 에이전트의 추적, 평가, 시뮬레이션을 통합하여 에이전트가 스스로 성능을 개선할 수 있는 인프라를 제공합니다.",
+      "keyFeaturesKo": [
+        "OpenTelemetry 기반의 에이전트 실행 추적 및 가시성 확보",
+        "데이터셋 기반의 자동 평가(Evals) 및 시뮬레이션 환경",
+        "자체 호스팅이 가능한 오픈소스 인프라로 데이터 보안성 강화"
+      ],
+      "tags": [
+        "LLM-Agent",
+        "Observability",
+        "Evaluation"
+      ],
+      "report": {
+        "overview": "AI 에이전트의 라이프사이클 전반(평가, 관측, 개선)을 관리하는 셀프 호스팅 플랫폼입니다.",
+        "background": "에이전트의 성능을 정량적으로 측정하고, 실패 사례를 분석하여 모델을 지속적으로 개선하는 체계적인 MLOps 도구가 부족한 상황을 해결합니다.",
+        "architecture": [
+          "에이전트 실행 흐름을 추적하는 OTel 기반 인스트루멘테이션",
+          "에이전트의 성능을 검증하는 시뮬레이션 및 평가 엔진",
+          "가드레일 설정을 통한 안전한 에이전트 운영 환경"
+        ],
+        "useCases": [
+          "운영 중인 AI 에이전트의 성능 모니터링 및 개선",
+          "에이전트 배포 전 자동화된 품질 평가 파이프라인 구축"
+        ],
+        "quickStart": {
+          "installCommand": "docker run -p 8080:8080 futureagi/standalone",
+          "codeSnippet": "from fi_instrumentation import trace\n@trace\ndef my_agent_task(input):\n    return model.generate(input)",
+          "language": "python"
+        },
+        "prosCons": {
+          "strengths": [
+            "에이전트 성능 개선을 위한 데이터 기반 피드백 루프",
+            "완전한 셀프 호스팅 지원"
+          ],
+          "considerations": [
+            "초기 인프라 구축 및 설정 복잡도"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sergebulaev/linkedin-skills",
+      "owner": "sergebulaev",
+      "repo": "linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars": 7078,
+      "forks": 1110,
+      "starsPeriod": 214,
+      "since": "daily",
+      "summaryKo": "Claude Code를 활용하여 링크드인 마케팅 콘텐츠를 자동 생성하고 관리하는 터미널 기반의 생산성 도구 모음입니다.",
+      "keyFeaturesKo": [
+        "사용자의 보이스를 학습하여 자연스러운 링크드인 게시물 및 댓글 생성",
+        "AI 특유의 말투를 제거하는 필터링 기술 적용",
+        "터미널 환경에서 직접 실행 가능한 12가지 마케팅 자동화 스킬"
+      ],
+      "tags": [
+        "LLM-Agent",
+        "Marketing-Automation",
+        "Productivity"
+      ],
+      "report": {
+        "overview": "개발자 및 마케터를 위해 터미널에서 바로 링크드인 콘텐츠를 생성하고 관리하는 자동화 스킬셋입니다.",
+        "background": "링크드인 마케팅을 위해 매번 콘텐츠를 작성하는 시간 소모를 줄이고, AI가 작성한 티가 나지 않는 고품질의 콘텐츠를 생성하고자 하는 니즈를 해결합니다.",
+        "architecture": [
+          "Claude Code와 연동되는 모듈형 스킬 아키텍처",
+          "콘텐츠 초안 작성 후 사용자 승인 프로세스를 포함한 워크플로우",
+          "피드 분석 및 게시 주기 최적화 알고리즘"
+        ],
+        "useCases": [
+          "개인 브랜딩을 위한 링크드인 콘텐츠 자동화",
+          "마케팅 팀의 소셜 미디어 운영 효율화"
+        ],
+        "quickStart": {
+          "installCommand": "pip install linkedin-skills",
+          "codeSnippet": "claude-code run linkedin-post --topic 'AI Trends' --tone 'professional'",
+          "language": "python"
+        },
+        "prosCons": {
+          "strengths": [
+            "사용자 승인 기반의 안전한 게시",
+            "터미널 기반의 빠른 워크플로우"
+          ],
+          "considerations": [
+            "링크드인 API 정책 변경에 따른 유지보수 필요"
+          ]
+        }
+      }
+    },
+    {
+      "id": "meta/astryx",
+      "owner": "meta",
+      "repo": "astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "stars": 37724,
+      "forks": 2865,
+      "starsPeriod": 230,
+      "since": "daily",
+      "summaryKo": "사람과 AI 에이전트가 함께 UI를 구축할 수 있도록 설계된 차세대 오픈소스 디자인 시스템입니다.",
+      "keyFeaturesKo": [
+        "React 19 및 StyleX 기반의 최신 웹 기술 스택 적용",
+        "AI 에이전트가 컴포넌트를 이해하고 조작하기 쉬운 구조적 설계",
+        "완벽한 커스터마이징을 지원하는 유연한 디자인 토큰 시스템"
+      ],
+      "tags": [
+        "Design-System",
+        "React",
+        "AI-Ready"
+      ],
+      "report": {
+        "overview": "인간 개발자와 AI 에이전트의 협업을 고려하여 설계된 메타의 차세대 디자인 시스템입니다.",
+        "background": "기존 디자인 시스템은 인간 개발자 중심이었으나, AI가 코드를 생성하고 수정하는 시대에 맞춰 AI가 이해하기 쉬운 컴포넌트 구조와 문서화가 필요해짐에 따라 등장했습니다.",
+        "architecture": [
+          "StyleX를 활용한 고성능 CSS-in-JS 스타일링",
+          "에이전트가 컴포넌트 속성을 쉽게 파악할 수 있는 타입 정의",
+          "Storybook을 통한 시각적 컴포넌트 테스트 및 문서화"
+        ],
+        "useCases": [
+          "AI 에이전트와 협업하는 대규모 프론트엔드 프로젝트",
+          "유지보수가 용이하고 확장 가능한 디자인 시스템 구축"
+        ],
+        "quickStart": {
+          "installCommand": "npm install @astryxdesign/core",
+          "codeSnippet": "import { Button } from '@astryxdesign/core';\n<Button variant=\"primary\">Click Me</Button>",
+          "language": "typescript"
+        },
+        "prosCons": {
+          "strengths": [
+            "AI 에이전트 친화적인 컴포넌트 설계",
+            "메타의 최신 기술 스택(React 19, StyleX) 적용"
+          ],
+          "considerations": [
+            "현재 베타 버전으로 API 변경 가능성 존재"
+          ]
+        }
+      }
+    },
+    {
+      "id": "RxinnotRstar/Rxinns-video-museum",
+      "owner": "RxinnotRstar",
+      "repo": "Rxinns-video-museum",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "description": "收录某些奇怪的视频。",
+      "language": "JavaScript",
+      "stars": 6247,
+      "forks": 387,
+      "starsPeriod": 1526,
+      "since": "daily",
+      "summaryKo": "RxinnotRstar/Rxinns-video-museum - 收录某些奇怪的视频。",
+      "keyFeaturesKo": [
+        "주 프로그래밍 언어: JavaScript",
+        "깃허브 스타: 6,247개 획득",
+        "최근 증가 추이: +1,526 stars (daily)"
+      ],
+      "tags": [
+        "JavaScript"
+      ],
+      "report": {
+        "overview": "Rxinns-video-museum는 JavaScript 기반으로 개발된 오픈소스 프로젝트로, 收录某些奇怪的视频。",
+        "background": "기존 JavaScript 생태계에서의 복잡성과 개발 생산성 문제를 해결하고 성능 및 개발자 경험을 극대화하기 위해 개발되었습니다.",
+        "architecture": [
+          "JavaScript 기반의 최적화된 내부 구조 설계",
+          "모듈식 아키텍처를 통한 유연한 확장성 제공",
+          "불필요한 외부 의존성을 최소화하여 런타임 오버헤드 감소"
+        ],
+        "useCases": [
+          "JavaScript 기반 실무 애플리케이션 개발 팀",
+          "고성능과 빠른 개발 속도가 요구되는 최신 프로젝트"
+        ],
+        "quickStart": {
+          "installCommand": "git clone https://github.com/RxinnotRstar/Rxinns-video-museum.git",
+          "codeSnippet": "cd Rxinns-video-museum\n# 프로젝트 README를 참조하여 시작하세요.",
           "language": "bash"
         },
         "prosCons": {
           "strengths": [
-            "기존에 구독 중인 AI 계정 및 에이전트를 그대로 연동 가능",
-            "모바일 기기를 통한 뛰어난 접근성과 실시간 작업 승인 편의성"
+            "최근 +1,526 스타를 획득한 급상승 커뮤니티 활성도",
+            "실무에 즉시 참고할 수 있는 현대적인 코드베이스"
           ],
           "considerations": [
-            "로컬 머신이 켜져 있어야 하며 원격 연결을 위한 네트워크 환경 설정 필요"
+            "도입 전 라이선스 및 최신 릴리스 안정성을 검토하는 것을 권장합니다."
+          ]
+        }
+      }
+    },
+    {
+      "id": "opendatalab/MinerU",
+      "owner": "opendatalab",
+      "repo": "MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 86051,
+      "forks": 7054,
+      "starsPeriod": 51,
+      "since": "daily",
+      "summaryKo": "복잡한 PDF 및 오피스 문서를 LLM 학습과 에이전트 워크플로우에 최적화된 마크다운/JSON 포맷으로 정교하게 변환합니다.",
+      "keyFeaturesKo": [
+        "OCR 기반의 고정밀 레이아웃 분석 및 표/수식 추출",
+        "LLM 컨텍스트 주입을 위한 구조화된 데이터 파싱",
+        "대규모 문서 처리를 위한 확장 가능한 파이프라인 제공"
+      ],
+      "tags": [
+        "LLM-Agent",
+        "Data-Preprocessing",
+        "OCR",
+        "Document-Parsing"
+      ],
+      "report": {
+        "overview": "비정형 문서를 AI가 즉시 이해할 수 있는 구조적 데이터로 변환하는 고성능 데이터 전처리 엔진입니다.",
+        "background": "기존의 단순 텍스트 추출 방식은 표, 수식, 레이아웃 정보를 손실하여 LLM의 추론 정확도를 떨어뜨리는 한계가 있었습니다.",
+        "architecture": [
+          "딥러닝 기반 레이아웃 분석 엔진 탑재",
+          "PDF/Office 파일의 다중 포맷 통합 파싱",
+          "데이터 손실 최소화를 위한 구조적 마크다운 변환"
+        ],
+        "useCases": [
+          "RAG(검색 증강 생성) 시스템 구축을 위한 데이터 파이프라인",
+          "기업 내부 문서 자산의 AI 학습용 데이터셋 변환"
+        ],
+        "quickStart": {
+          "installCommand": "pip install magic-pdf[full]",
+          "codeSnippet": "from magic_pdf.pipe.UNIPipe import UNIPipe\npipe = UNIPipe(pdf_path, 'auto', 'auto')\npipe.pipe_classify()\npipe.pipe_parse()",
+          "language": "python"
+        },
+        "prosCons": {
+          "strengths": [
+            "복잡한 수식 및 표 인식률 우수",
+            "LLM 워크플로우와의 높은 호환성"
+          ],
+          "considerations": [
+            "로컬 환경에서 GPU 리소스 요구량 확인 필요"
+          ]
+        }
+      }
+    },
+    {
+      "id": "agegr/pi-web",
+      "owner": "agegr",
+      "repo": "pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "language": "TypeScript",
+      "stars": 9262,
+      "forks": 1416,
+      "starsPeriod": 126,
+      "since": "daily",
+      "summaryKo": "로컬 코딩 에이전트 'pi'의 세션과 프로젝트 파일을 브라우저에서 직관적으로 관리하고 제어할 수 있는 웹 UI 인터페이스입니다.",
+      "keyFeaturesKo": [
+        "기존 pi 에이전트와 로컬 설정 및 세션 파일 완벽 공유",
+        "세션 브랜칭 및 프로젝트 파일 실시간 동기화 지원",
+        "Git 워크트리 연동을 통한 효율적인 컨텍스트 관리"
+      ],
+      "tags": [
+        "LLM-Agent",
+        "Developer-Tool",
+        "Web-UI"
+      ],
+      "report": {
+        "overview": "터미널 기반의 코딩 에이전트를 시각화하여 워크플로우를 가시화하고 생산성을 극대화하는 웹 대시보드입니다.",
+        "background": "CLI 기반 에이전트는 복잡한 대화 이력 관리와 파일 탐색에 한계가 있어, 시각적 인터페이스의 필요성이 대두되었습니다.",
+        "architecture": [
+          "로컬 파일 시스템 기반의 세션 상태 동기화",
+          "브라우저 내 실시간 Git Diff 및 파일 프리뷰",
+          "세션 브랜칭을 통한 실험적 코드 수정 지원"
+        ],
+        "useCases": [
+          "복잡한 프로젝트를 수행하는 AI 에이전트의 세션 관리",
+          "에이전트와의 대화 이력을 시각적으로 추적하고 재개하려는 개발자"
+        ],
+        "quickStart": {
+          "installCommand": "npm install -g pi-web && pi-web",
+          "codeSnippet": "import { PiClient } from 'pi-web';\nconst client = new PiClient({ path: './.pi' });\nclient.connect();",
+          "language": "typescript"
+        },
+        "prosCons": {
+          "strengths": [
+            "기존 CLI 도구와의 매끄러운 통합",
+            "직관적인 세션 브랜칭 기능"
+          ],
+          "considerations": [
+            "pi 에이전트 설치 및 환경 설정 선행 필수"
+          ]
+        }
+      }
+    },
+    {
+      "id": "google/GNM",
+      "owner": "google",
+      "repo": "GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": 10102,
+      "forks": 933,
+      "starsPeriod": 7767,
+      "since": "weekly",
+      "summaryKo": "3D 컴퓨터 비전 및 그래픽스 영역에서 인간의 형상과 외형을 고정밀로 표현하기 위해 개발된 최첨단 파라메트릭 인체 모델 및 퍼셉션 생태계입니다.",
+      "keyFeaturesKo": [
+        "GNM Head 및 GNM Body를 아우르는 고정밀 3D 파라메트릭 통계 인체 모델 제공",
+        "단안(Monocular) 추론 및 피팅 수트를 통한 실시간 3D 인체 분석 지원",
+        "상업적 및 비상업적 활용이 모두 가능한 허용적인 Apache 2.0 라이선스 적용"
+      ],
+      "tags": [
+        "3D-Vision",
+        "Generative-AI",
+        "Computer-Graphics",
+        "Parametric-Model"
+      ],
+      "report": {
+        "overview": "GNM(Generative aNthropometric Model)은 인간의 형상 표현을 위한 가장 정확하고 완전한 오픈소스 3D 파라메트릭 모델 생태계입니다.",
+        "background": "기존 3D 형태 모델(3DMM)은 정밀도나 표현 범위에 한계가 있었고, 통합된 퍼셉션 파이프라인 부재로 복잡한 개발이 요구되었습니다.",
+        "architecture": [
+          "고정밀 통계 기반의 3D 두부 및 전신 모델링 아키텍처",
+          "단안 카메라 입력 기반 피팅 및 추론 전용 퍼셉션 스택",
+          "모듈형 확장 구조를 통한 지속적인 3D 컴포넌트 추가 지원"
+        ],
+        "useCases": [
+          "AR/VR 가상 피팅 및 메타버스 아바타 생성 시스템 구축",
+          "컴퓨터 비전 기반 3D 인체 모션 및 포즈 분석 연구",
+          "생성형 AI 기반 고사실적 3D 캐릭터 콘텐츠 파이프라인 개발"
+        ],
+        "quickStart": {
+          "installCommand": "pip install gnm-ecosystem",
+          "codeSnippet": "import gnm\nmodel = gnm.load_model('gnm_head_preview')\nreconstruction = model.fit_monocular(image_path)",
+          "language": "python"
+        },
+        "prosCons": {
+          "strengths": [
+            "현존 최고 수준의 정밀한 3D 인체 및 두부 파라메트릭 모델",
+            "상업적 활용에 용이한 개방형 오픈소스 생태계"
+          ],
+          "considerations": [
+            "고성능 GPU 자원과 3D 그래픽스 데이터 처리에 대한 이해 필요"
           ]
         }
       }
@@ -794,8 +829,8 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 13074,
-      "forks": 814,
+      "stars": 13535,
+      "forks": 842,
       "starsPeriod": 9306,
       "since": "weekly",
       "summaryKo": "코딩 에이전트가 직접 스크립트를 작성하고 모션 디자인 애니메이션을 코드로 구현하여 시네마틱 런칭 필름을 제작해 주는 전문 모션 디자인 스킬셋입니다.",
@@ -839,103 +874,102 @@
       }
     },
     {
-      "id": "deepseek-ai/3FS",
-      "owner": "deepseek-ai",
-      "repo": "3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "language": "C++",
-      "stars": 12820,
-      "forks": 1344,
-      "starsPeriod": 2137,
-      "since": "weekly",
-      "summaryKo": "최신 고성능 SSD와 RDMA 네트워크를 결합하여 AI 학습 및 추론 워크로드의 대규모 I/O 병목 현상을 해결하는 분산 파일 시스템입니다.",
-      "keyFeaturesKo": [
-        "수천 개의 SSD 대역폭을 집적하여 로컬리티에 구애받지 않는 고속 스토리지 제공",
-        "CRAQ(Chain Replication with Apportioned Queries)를 통한 강력한 일관성 보장",
-        "FoundationDB 기반의 상태 없는 메타데이터 서비스와 표준 파일 인터페이스 지원"
-      ],
-      "tags": [
-        "Distributed-Storage",
-        "High-Performance",
-        "AI-Infrastructure",
-        "C++"
-      ],
-      "report": {
-        "overview": "대규모 AI 학습 및 추론 인프라를 위해 설계된 차세대 고성능 분산 파일 시스템(Fire-Flyer File System)입니다.",
-        "background": "기존 분산 스토리지 시스템은 대규모 LLM 학습 시 발생하는 방대한 데이터 읽기/쓰기 대역폭 요구 사항을 충족하지 못해 GPU가 유휴 상태에 빠지는 병목 현상을 겪었습니다.",
-        "architecture": [
-          "스토리지 노드와 연산 노드를 분리한 디스커그리게이티드(Disaggregated) 아키텍처",
-          "RDMA 네트워크 최적화를 통한 초저지연, 고대역폭 데이터 전송",
-          "트랜잭션 기반 키밸류 스토어를 백엔드로 활용하는 확장 가능한 메타데이터 서비스"
-        ],
-        "useCases": [
-          "수백~수천 대의 GPU 클러스터로 대규모 언어 모델을 학습시키는 인프라 엔지니어",
-          "초고속 데이터 입출력이 요구되는 대규모 AI 추론 및 KVCache 관리 시스템 구축 팀"
-        ],
-        "quickStart": {
-          "installCommand": "git clone https://github.com/deepseek-ai/3FS.git && cd 3FS",
-          "codeSnippet": "# 빌드 및 의존성 설정 (CMake 기반)\nmkdir build && cd build\ncmake -DCMAKE_BUILD_TYPE=Release ..\nmake -j$(nproc)",
-          "language": "cpp"
-        },
-        "prosCons": {
-          "strengths": [
-            "AI 학습 워크로드에 특화된 극대화된 I/O 처리량과 대역폭",
-            "표준 파일 인터페이스를 지원하여 기존 애플리케이션 수정 최소화"
-          ],
-          "considerations": [
-            "RDMA 지원 네트워크 인프라와 고성능 SSD 하드웨어 구성 필수"
-          ]
-        }
-      }
-    },
-    {
       "id": "kalil0321/reverse-api-engineer",
       "owner": "kalil0321",
       "repo": "reverse-api-engineer",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
-      "stars": 11750,
-      "forks": 1085,
+      "stars": 12494,
+      "forks": 1152,
       "starsPeriod": 4978,
       "since": "weekly",
-      "summaryKo": "웹사이트와 상호작용하는 네트워크 트래픽을 실시간으로 분석하여, AI 에이전트와 연동 가능한 정적 타입 기반의 API 클라이언트로 자동 변환합니다.",
+      "summaryKo": "웹사이트의 복잡한 네트워크 트래픽을 분석하고 리버스 엔지니어링하여, 수작업 파싱의 번거로움 없이 정적/동적 웹사이트를 타입이 지정된 깔끔한 API 클라이언트로 즉시 전환합니다.",
       "keyFeaturesKo": [
-        "Claude Code, Cursor, Codex 등 주요 AI 코딩 에이전트 완벽 지원",
-        "HAR 파일 기반의 네트워크 트래픽 자동 캡처 및 파싱",
-        "복잡한 웹 인터페이스를 정형화된 타입드 API 클라이언트로 신속 전환"
+        "브라우저 네트워크 트래픽(HAR) 자동 캡처 및 AI 기반 API 엔드포인트 분석",
+        "Claude Code, Codex, Cursor 등 주요 AI 코딩 환경과 완벽 연동",
+        "수작업 크롤러 작성의 한계를 뛰어넘어 타입이 보장된 API 클라이언트 자동 생성"
       ],
       "tags": [
+        "Reverse-Engineering",
+        "API-Client",
         "LLM-Agent",
-        "API-Reverse-Engineering",
-        "Python",
-        "Automation"
+        "Python"
       ],
       "report": {
-        "overview": "웹사이트의 복잡한 사용자 상호작용 및 네트워크 트래픽을 역공학하여 명세화된 타입드 API 클라이언트를 자동 생성하는 툴킷입니다.",
-        "background": "공식 API가 제공되지 않는 웹서비스의 데이터를 수집하거나 연동 기능을 구현할 때, 수동으로 네트워크 탭을 분석하고 클라이언트를 구축해야 하는 고질적인 번거로움을 해결하기 위해 등장했습니다.",
+        "overview": "웹사이트를 방문하거나 AI 에이전트를 구동하여 실제 사용되는 API 엔드포인트를 역추적하고, 곧바로 사용할 수 있는 타입드 API 클라이언트를 자동 생성하는 도구입니다.",
+        "background": "공식 문서가 없는 웹사이트나 서비스의 데이터를 수집하기 위해 개발자가 일일이 개발자 도구를 뒤지며 크롤러를 작성해야 하는 극심한 반복 업무의 불편함을 해결합니다.",
         "architecture": [
-          "브라우저 기반 트래픽 캡처 엔진을 통한 HAR(HTTP Archive) 파일 생성",
-          "설정된 LLM 모델이 네트워크 페이로드와 엔드포인트 구조를 분석",
-          "대상 언어 및 프레임워크에 맞춘 타입 안전한 API 클라이언트 코드 자동 합성"
+          "브라우저 탐색 과정의 네트워크 트래픽을 HAR 파일로 정밀 캡처",
+          "설정된 LLM 모델이 트래픽을 분석하여 핵심 엔드포인트 및 데이터 구조 파악",
+          "안전하게 사용할 수 있는 타입 지정형(Typed) API 클라이언트 코드 자동 출력"
         ],
         "useCases": [
-          "공식 API가 없는 레거시 웹 서비스 연동 자동화",
-          "AI 코딩 에이전트를 활용한 신속한 스크래핑 및 데이터 파이프라인 구축"
+          "공식 API가 제공되지 않는 외부 서비스와 연동 작업을 해야 하는 백엔드 개발자",
+          "웹사이트 데이터를 활용한 자동화 파이프라인 및 스크래핑 시스템 구축"
         ],
         "quickStart": {
           "installCommand": "pip install reverse-api-engineer",
-          "codeSnippet": "from reverse_api_engineer import ReverseAPI\n\nrae = ReverseAPI(target_url=\"https://example.com\", goal=\"fetch all items\")\nclient = rae.generate_client()\nprint(client.get_items())",
+          "codeSnippet": "from reverse_api import ReverseEngineer\n\nrae = ReverseEngineer()\nrae.convert_website_to_api(\"https://example.com/jobs\")",
           "language": "python"
         },
         "prosCons": {
           "strengths": [
-            "수동 API 분석 시간을 수 분 내로 단축",
-            "AI 에이전트와의 매끄러운 통합성 제공"
+            "복잡한 웹 구조에서 API를 빠르게 추출하여 개발 시간 단축",
+            "타입이 지정된 깨끗한 코드 출력"
           ],
           "considerations": [
-            "타겟 웹사이트의 구조 변경 시 생성된 클라이언트의 유지보수 필요"
+            "웹사이트의 구조 변경이나 안티봇(Anti-bot) 정책에 따른 유지보수 필요"
+          ]
+        }
+      }
+    },
+    {
+      "id": "deepseek-ai/3FS",
+      "owner": "deepseek-ai",
+      "repo": "3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": 12866,
+      "forks": 1347,
+      "starsPeriod": 2137,
+      "since": "weekly",
+      "summaryKo": "AI 학습 및 추론 워크로드의 대규모 데이터 처리 요구사항을 해결하기 위해 설계된 고성능 분산 파일 시스템입니다.",
+      "keyFeaturesKo": [
+        "SSD와 RDMA 네트워크를 활용한 초고속 I/O 처리",
+        "Chain Replication을 통한 강력한 데이터 일관성 보장",
+        "기존 파일 시스템 API 호환으로 즉각적인 도입 가능"
+      ],
+      "tags": [
+        "High-Performance",
+        "Distributed-System",
+        "AI-Infrastructure"
+      ],
+      "report": {
+        "overview": "AI 모델의 대규모 데이터 읽기/쓰기 병목을 해결하는 분산 스토리지 계층 솔루션입니다.",
+        "background": "기존 분산 파일 시스템은 AI 학습의 대규모 병렬 I/O 요청을 처리할 때 지연 시간과 일관성 문제로 성능 저하가 발생했습니다.",
+        "architecture": [
+          "분리형(Disaggregated) 아키텍처로 스토리지 확장성 극대화",
+          "FoundationDB 기반의 상태 비저장 메타데이터 서비스",
+          "KVCache 클라이언트를 통한 추론 최적화"
+        ],
+        "useCases": [
+          "대규모 LLM 학습을 위한 고성능 데이터 저장소",
+          "분산 추론 환경에서의 지연 시간 최소화"
+        ],
+        "quickStart": {
+          "installCommand": "git clone https://github.com/deepseek-ai/3FS && make",
+          "codeSnippet": "3fs-mount --config /etc/3fs/config.yaml /mnt/3fs",
+          "language": "bash"
+        },
+        "prosCons": {
+          "strengths": [
+            "압도적인 I/O 처리량",
+            "표준 파일 인터페이스 지원"
+          ],
+          "considerations": [
+            "복잡한 인프라 구성 및 RDMA 네트워크 환경 필요"
           ]
         }
       }
@@ -947,15 +981,15 @@
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars": 14504,
-      "forks": 1068,
+      "stars": 14630,
+      "forks": 1073,
       "starsPeriod": 4169,
       "since": "weekly",
-      "summaryKo": "클라우드 봇 없이 로컬 SQLite와 네이티브 Rust/GPUI를 활용하여 프라이버시를 완벽히 보장하는 오픈소스 로컬 퍼스트 AI 미팅 노트 애플리케이션입니다.",
+      "summaryKo": "클라우드 기반 AI 노트 서비스의 데이터 프라이버시 문제를 해결하며, 로컬 SQLite와 Rust 기반의 고성능 로컬 우선(Local-first) 환경을 제공합니다.",
       "keyFeaturesKo": [
-        "화상회의에 봇(Bot)을 초대하지 않는 프라이버시 중심 구조",
-        "로컬 SQLite에 모든 회의 기록 저장 및 완전한 데이터 주권 보장",
-        "Rust와 GPUI 기반의 초고속 네이티브 데스크톱 환경 제공"
+        "데이터 외부 유출 없는 완전한 로컬 환경 보장",
+        "Rust와 GPUI를 활용한 네이티브 수준의 빠른 반응성",
+        "BYOK(Bring Your Own Key) 모델로 비용 효율성 극대화"
       ],
       "tags": [
         "Local-First",
@@ -964,80 +998,29 @@
         "Privacy"
       ],
       "report": {
-        "overview": "회의에 방해되는 AI 봇 없이 로컬 환경에서 안전하게 회의록을 요약·관리할 수 있는 Granola의 오픈소스 네이티브 대안입니다.",
-        "background": "기존 AI 회의록 서비스들은 화상회의에 봇을 입장시켜야 하거나 사용자 데이터를 클라우드로 전송하여 기업 보안 및 프라이버시 침해 우려가 있었습니다.",
+        "overview": "개인 회의 기록 및 요약을 위한 로컬 우선 AI 노트 애플리케이션입니다.",
+        "background": "기존 SaaS 기반 AI 노트 서비스들의 데이터 보안 우려와 클라우드 의존성을 해결하기 위해 등장했습니다.",
         "architecture": [
-          "Rust 및 GPUI 프레임워크로 구현된 고성능 크로스플랫폼 네이티브 UI",
-          "모든 음성과 텍스트 데이터를 로컬 SQLite DB에 암호화 저장",
-          "사용자 직접 API 키 입력(BYOK) 기반의 유연한 LLM 연동 구조"
+          "로컬 SQLite 기반의 데이터 저장소",
+          "Rust 및 GPUI 프레임워크를 통한 고성능 UI 렌더링",
+          "사용자 API 키를 직접 사용하는 독립적 AI 추론 모델"
         ],
         "useCases": [
-          "보안 규정이 엄격하여 외부 AI 봇을 회의에 참여시킬 수 없는 기업",
-          "로컬 퍼스트 기반으로 프라이버시가 보장되는 회의 녹음 및 요약 툴을 찾는 사용자"
+          "보안이 중요한 기업의 내부 회의 기록",
+          "개인 정보 보호를 중시하는 개발자 및 기획자"
         ],
         "quickStart": {
           "installCommand": "brew install --cask anarlog",
-          "codeSnippet": "// 앱 설정에서 BYOK(Bring Your Own Key) 입력 후 로컬 회의 녹음 시작\nlet notepad = AnarlogSession::new(Config::local_sqlite());\nnotepad.start_transcription();",
-          "language": "rust"
-        },
-        "prosCons": {
-          "strengths": [
-            "회의에 봇이 난입하지 않아 자연스러운 회의 진행 가능",
-            "클라우드 유출 걱정 없는 완벽한 로컬 퍼스트 데이터 보안"
-          ],
-          "considerations": [
-            "LLM 사용을 위해 개별 AI 서비스 API 키(OpenAI 등) 사전 발급 필요"
-          ]
-        }
-      }
-    },
-    {
-      "id": "shanraisshan/claude-code-best-practice",
-      "owner": "shanraisshan",
-      "repo": "claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "stars": 75944,
-      "forks": 7339,
-      "starsPeriod": 2788,
-      "since": "weekly",
-      "summaryKo": "단순 프롬프트 기반의 '바이브 코딩' 한계를 넘어, Claude Code를 활용한 체계적인 에이전틱 엔지니어링 방법론과 실무 오케스트레이션 패턴을 제공합니다.",
-      "keyFeaturesKo": [
-        "실무 중심의 에이전트(Agents), 명령어(Commands), 스킬(Skills) 표준 가이드 제공",
-        "복잡한 소프트웨어 엔지니어링 워크플로우를 자동화하는 오케스트레이션 패턴 정립",
-        "개발 생산성을 극대화하기 위한 검증된 트릭 및 커뮤니티 모범 사례 집약"
-      ],
-      "tags": [
-        "LLM-Agent",
-        "AI-Coding",
-        "Best-Practices",
-        "Developer-Tools"
-      ],
-      "report": {
-        "overview": "Claude Code를 활용해 에이전틱 엔지니어링 수준을 높이고 실무 개발 생산성을 극대화하기 위한 모범 사례 및 패턴 모음입니다.",
-        "background": "AI 코딩 도구의 단순 활용을 넘어 복잡하고 거대한 실제 코드베이스에서 AI 에이전트를 안정적으로 제어하고 협업해야 하는 개발자들의 고충을 해결합니다.",
-        "architecture": [
-          "에이전트 역할 분담 및 위임 구조 설계",
-          "재사용 가능한 커스텀 명령어 및 스킬셋 레지스트리 아키텍처",
-          "안전하고 일관된 에이전트 오케스트레이션 워크플로우 런타임 모델"
-        ],
-        "useCases": [
-          "AI 코딩 에이전트를 실제 프로덕션 개발 주기에 도입하려는 테크 리드",
-          "Claude Code를 활용하여 레거시 리팩토링 및 대규모 기능 개발을 자동화하고 싶은 개발자"
-        ],
-        "quickStart": {
-          "installCommand": "git clone https://github.com/shanraisshan/claude-code-best-practice.git",
-          "codeSnippet": "# Claude Code Best Practice Workflow\nclaude --use-agentic-workflow --config ./best-practice",
+          "codeSnippet": "anarlog --config ~/.anarlog/config.toml",
           "language": "bash"
         },
         "prosCons": {
           "strengths": [
-            "검증된 에이전틱 엔지니어링 패턴을 즉시 실무에 적용 가능",
-            "지속적으로 업데이트되는 최신 AI 코딩 트렌드 반영"
+            "데이터 주권 완벽 보장",
+            "클라우드 구독료 절감"
           ],
           "considerations": [
-            "팀원 전체가 새로운 에이전트 워크플로우에 대한 학습이 필요함"
+            "사용자 본인의 LLM API 키 관리 필요"
           ]
         }
       }
@@ -1049,46 +1032,45 @@
       "url": "https://github.com/NVIDIA/garak",
       "description": "the LLM vulnerability scanner",
       "language": "Python",
-      "stars": 13266,
-      "forks": 1943,
+      "stars": 13323,
+      "forks": 1954,
       "starsPeriod": 2675,
       "since": "weekly",
-      "summaryKo": "LLM 기반 애플리케이션의 보안 취약점과 잠재적 위험을 자동으로 진단하는 제너레이티브 AI 전용 레드티밍 및 평가 키트입니다.",
+      "summaryKo": "LLM 애플리케이션의 보안 취약점을 체계적으로 점검하는 레드팀 도구로, 190개 이상의 프로브를 통해 프롬프트 인젝션과 데이터 유출을 방지합니다.",
       "keyFeaturesKo": [
-        "환각, 데이터 유출, 프롬프트 인젝션 등 190개 이상의 방대한 취약점 탐지 프로브 제공",
-        "단순 모델부터 가드레일이 적용된 풀스택 AI 애플리케이션까지 완벽 지원",
-        "네트워크 보안 분야의 nmap이나 Metasploit처럼 체계적인 AI 보안 감사 수행 가능"
+        "190개 이상의 정적/동적/적응형 취약점 탐지 프로브",
+        "Metasploit과 유사한 직관적인 보안 평가 워크플로우",
+        "LLM 모델부터 가드레일이 적용된 전체 시스템까지 폭넓은 커버리지"
       ],
       "tags": [
         "LLM-Security",
         "Red-Teaming",
-        "AI-Vulnerability",
-        "Python"
+        "Vulnerability-Scanner"
       ],
       "report": {
-        "overview": "NVIDIA가 개발한 오픈소스 LLM 취약점 스캐너로, 생성형 AI 애플리케이션의 보안성을 체계적으로 검증합니다.",
-        "background": "LLM 도입이 급증함에 따라 프롬프트 주입, 탈옥(Jailbreak), 독성 생성 등 예측 불가능한 보안 위협이 증가했으나 표준화된 진단 도구의 부재 문제를 해결합니다.",
+        "overview": "생성형 AI 모델 및 애플리케이션의 보안성을 검증하는 전문 레드팀 평가 키트입니다.",
+        "background": "LLM 도입이 급증함에 따라 발생하는 프롬프트 인젝션, 환각, 독성 생성 등 보안 위협을 사전에 차단하기 위해 개발되었습니다.",
         "architecture": [
-          "190+ 정적, 동적, 적응형 프로브 기반의 다차원 취약점 탐지 엔진",
-          "다양한 LLM 백엔드(API, 로컬 모델)와 유연하게 연동되는 플러그인 아키텍처",
-          "보안 리포트 생성을 위한 자동화된 평가 및 스캔 파이프라인"
+          "다양한 공격 벡터를 시뮬레이션하는 모듈형 프로브 시스템",
+          "정적 분석과 동적 런타임 테스트의 결합",
+          "확장 가능한 플러그인 기반의 평가 아키텍처"
         ],
         "useCases": [
-          "프로덕션 환경에 LLM 서비스를 배포하기 전 보안성 검증이 필요한 AI 엔지니어",
-          "생성형 AI 애플리케이션의 컴플라이언스 및 취약점을 주기적으로 진단해야 하는 보안 담당자"
+          "LLM 기반 서비스 출시 전 보안성 검증",
+          "기업 내부 AI 모델의 취약점 정기 점검"
         ],
         "quickStart": {
           "installCommand": "pip install garak",
-          "codeSnippet": "python -m garak --model_type rest --model_name gpt-4 --probes promptinject",
+          "codeSnippet": "garak --model_type openai --model_name gpt-4o",
           "language": "bash"
         },
         "prosCons": {
           "strengths": [
-            "압도적인 규모의 취약점 탐지 프로브와 NVIDIA 생태계의 신뢰성",
-            "블랙박스 환경에서도 모델의 약점을 정교하게 테스트 가능"
+            "광범위한 취약점 데이터베이스",
+            "NVIDIA의 지속적인 업데이트"
           ],
           "considerations": [
-            "광범위한 프로브 실행 시 상당한 API 비용과 시간이 소요될 수 있음"
+            "평가 시 발생하는 API 비용 및 시간 소요"
           ]
         }
       }
@@ -1100,46 +1082,45 @@
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
-      "stars": 43757,
-      "forks": 6870,
+      "stars": 43886,
+      "forks": 6894,
       "starsPeriod": 3482,
       "since": "weekly",
-      "summaryKo": "복잡한 금융 시장 분석과 트레이딩 전략 수행을 단 한 번의 명령어로 에이전트에게 위임할 수 있는 개인용 트레이딩 에이전트 솔루션입니다.",
+      "summaryKo": "복잡한 트레이딩 전략을 단일 명령어로 실행 가능한 개인용 AI 트레이딩 에이전트로, 시장 분석부터 실행까지 자동화합니다.",
       "keyFeaturesKo": [
-        "종합적인 시장 조사 및 실시간 트레이딩 기능을 통합한 원커맨드 에이전트",
-        "학술적 리포트(arXiv) 기반의 신뢰도 높은 금융 데이터 분석 알고리즘 적용",
-        "글로벌 마켓 리서치 및 Substack 연동 등 실전 투자에 최적화된 생태계 구축"
+        "복잡한 시장 데이터 분석을 자동화하는 에이전트 워크플로우",
+        "단일 명령어 기반의 간편한 트레이딩 환경 구축",
+        "실시간 시장 리서치 및 전략 실행 통합"
       ],
       "tags": [
-        "LLM-Agent",
-        "FinTech",
-        "Trading-Bot",
-        "Python"
+        "AI-Agent",
+        "Trading",
+        "Automation"
       ],
       "report": {
-        "overview": "홍콩대학교(HKUDS) 연구진이 개발한 개인용 트레이딩 에이전트로, AI 에이전트를 통해 금융 시장 분석 및 매매 전략을 자동화합니다.",
-        "background": "개인 투자자가 방대한 금융 데이터를 실시간으로 분석하고 고도화된 트레이딩 전략을 수립하는 데 따르는 진입 장벽과 정보 격차를 해결합니다.",
+        "overview": "사용자의 트레이딩 전략을 AI가 대신 수행하도록 돕는 개인용 트레이딩 에이전트 솔루션입니다.",
+        "background": "금융 시장의 방대한 데이터를 개인이 실시간으로 분석하고 대응하는 것의 한계를 극복하기 위해 등장했습니다.",
         "architecture": [
-          "시장 데이터 수집, 분석, 전략 수립을 담당하는 모듈형 에이전트 파이프라인",
-          "LLM 추론과 금융 지표 계산 엔진 간의 실시간 인터페이스",
-          "다국어 지원 및 외부 퍼블리싱 플랫폼 연동 어댑터"
+          "시장 데이터 수집 및 분석 파이프라인",
+          "에이전트 기반의 의사결정 및 실행 엔진",
+          "Substack 등 외부 리서치 연동 모듈"
         ],
         "useCases": [
-          "알고리즘 트레이딩 및 AI 기반 시장 분석을 자동화하고 싶은 퀀트 개발자",
-          "체계적인 마켓 리서치와 투자 인사이트 도출이 필요한 개인 투자자"
+          "개인 투자자의 시장 데이터 분석 자동화",
+          "알고리즘 트레이딩 전략의 프로토타이핑"
         ],
         "quickStart": {
           "installCommand": "pip install vibe-trading",
-          "codeSnippet": "from vibe_trading import TradingAgent\n\nagent = TradingAgent.initialize(strategy=\"momentum\")\nagent.run()",
-          "language": "python"
+          "codeSnippet": "vibe-trade --strategy momentum --symbol BTC",
+          "language": "bash"
         },
         "prosCons": {
           "strengths": [
-            "학술적 연구를 바탕으로 한 정교한 트레이딩 에이전트 프레임워크",
-            "복잡한 설정 없이 명령어 하나로 즉시 구동 가능"
+            "높은 접근성과 자동화 수준",
+            "최신 시장 트렌드 반영"
           ],
           "considerations": [
-            "실제 금융 자본 운용 시 모델의 환각이나 시장 변동성 리스크에 대한 각별한 주의 필요"
+            "금융 투자 리스크에 대한 사용자 책임"
           ]
         }
       }
@@ -1151,97 +1132,96 @@
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "stars": 55079,
-      "forks": 7884,
+      "stars": 55178,
+      "forks": 7900,
       "starsPeriod": 3351,
       "since": "weekly",
-      "summaryKo": "Claude Code, Cursor 등 주요 AI 코딩 도구에서 즉시 활용할 수 있는 3,900개 이상의 재사용 가능한 에이전트 스킬 레지스트리를 제공합니다.",
+      "summaryKo": "Claude Code 및 Cursor 등 주요 AI 에이전트에서 즉시 사용 가능한 3,900개 이상의 재사용 가능한 스킬 라이브러리를 제공합니다.",
       "keyFeaturesKo": [
-        "로컬 카탈로그 디스커버리와 에이전트 주도형 스킬 선택 및 계획 미리보기(AAS Core) 지원",
-        "CLI, MCP(Model Context Protocol), 플러그인 등 다양한 개발 환경 완벽 호환",
-        "전 세계 개발자들의 기여로 축적된 방대한 AI 에이전트 스킬 생태계 구축"
+        "3,967개 이상의 검증된 AI 에이전트용 스킬셋",
+        "로컬 카탈로그 검색 및 에이전트 소유 선택 기능",
+        "CLI, MCP(Model Context Protocol) 및 플러그인 지원"
       ],
       "tags": [
-        "LLM-Agent",
-        "Skill-Library",
-        "Claude-Code",
+        "AI-Agent",
+        "Skills-Library",
         "MCP"
       ],
       "report": {
-        "overview": "AI 코딩 에이전트의 역량을 확장하기 위한 3,900여 개의 재사용 가능한 스킬(Skills)을 통합 관리하는 오픈소스 레지스트리입니다.",
-        "background": "AI 코딩 보조 도구들이 고도화되면서 각 작업에 특화된 프롬프트와 도구 연동(스킬)을 수동으로 관리해야 하는 번거로움과 표준 부재 문제를 해결합니다.",
+        "overview": "AI 에이전트의 능력을 확장하기 위한 방대한 오픈소스 스킬 라이브러리입니다.",
+        "background": "에이전트 개발 시 반복되는 기능 구현의 비효율성을 해결하고, 표준화된 스킬셋을 공유하기 위해 탄생했습니다.",
         "architecture": [
-          "로컬 환경에서 스킬을 빠르게 탐색하고 동기화하는 AAS Core 엔진",
-          "Model Context Protocol(MCP) 기반의 표준화된 에이전트 도구 연동 구조",
-          "에이전트가 스스로 필요한 스킬을 선택하고 실행 계획을 미리 보여주는 프리뷰 메커니즘"
+          "중앙 집중식 스킬 레지스트리 및 로컬 동기화",
+          "MCP 표준 기반의 에이전트 연동 인터페이스",
+          "플러그인 기반의 확장 가능한 아키텍처"
         ],
         "useCases": [
-          "AI 코딩 에이전트의 작업 범위를 확장하고 전문적인 개발 스킬을 주입하고 싶은 개발자",
-          "Claude Code 및 Cursor 환경에서 맞춤형 에이전트 워크플로우를 구축하는 팀"
+          "AI 에이전트 개발 생산성 향상",
+          "복잡한 자동화 워크플로우 구축"
         ],
         "quickStart": {
-          "installCommand": "pip install aas-core",
-          "codeSnippet": "aas-core install --skill web-scraping --target claude-code",
+          "installCommand": "npm install -g aas-core",
+          "codeSnippet": "aas install --skill web-scraper",
           "language": "bash"
         },
         "prosCons": {
           "strengths": [
-            "압도적인 수의 검증된 에이전트 스킬과 뛰어난 확장성",
-            "주요 AI 코딩 CLI 및 MCP 표준과 완벽히 연동됨"
+            "압도적인 스킬 수",
+            "표준화된 연동 규격"
           ],
           "considerations": [
-            "방대한 스킬 중 프로젝트에 꼭 필요한 항목을 선별하는 큐레이션 작업이 필요함"
+            "스킬별 보안성 및 신뢰도 검증 필요"
           ]
         }
       }
     },
     {
-      "id": "Ray-lea/Argus",
-      "owner": "Ray-lea",
-      "repo": "Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "language": "Rust",
-      "stars": 37561,
-      "forks": 1224,
-      "starsPeriod": 11506,
+      "id": "Thysrael/Horizon",
+      "owner": "Thysrael",
+      "repo": "Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 19241,
+      "forks": 2678,
+      "starsPeriod": 2685,
       "since": "weekly",
-      "summaryKo": "무겁고 느린 기존 Windows 작업 관리자의 한계를 극복하고, Rust와 GPUI 킷을 기반으로 압도적인 속도와 현대적인 UI를 제공하는 차세대 작업 관리자입니다.",
+      "summaryKo": "정보 과부하 속에서 사용자가 직접 뉴스를 탐색하는 비효율을 해결하며, AI 기반의 자동 뉴스 요약 및 레이더 시스템을 통해 영·중문 맞춤형 일일 브리핑을 제공합니다.",
       "keyFeaturesKo": [
-        "Rust 언어 기반의 고성능 시스템 자원 모니터링 및 저지연 렌더링",
-        "GPUI Kit을 활용한 세련되고 직관적인 현대적 Windows UI 디자인",
-        "시스템 프로세스, 성능 지표에 대한 상세하고 빠른 정보 제공"
+        "AI 에이전트 기반의 실시간 뉴스 수집 및 맞춤형 브리핑 자동 생성",
+        "영어와 중국어 다국어 지원을 통한 글로벌 트렌드 동시 파악",
+        "현대적 Python 패키지 관리 도구(uv)를 활용한 빠른 실행 환경"
       ],
       "tags": [
-        "Rust",
-        "Windows",
-        "High-Performance",
-        "GUI"
+        "LLM-Agent",
+        "Python",
+        "News-Radar",
+        "Automation"
       ],
       "report": {
-        "overview": "Rust와 GPUI Kit으로 구축된 빠르고 현대적인 오픈소스 Windows 작업 관리자입니다.",
-        "background": "기존 Windows 기본 작업 관리자의 무거운 리소스 소비, 느린 반응 속도, 구형 UI 디자인에 대한 개발자 및 파워 유저들의 불만을 해소합니다.",
+        "overview": "방대한 웹상의 뉴스 트렌드를 AI가 직접 수집하고 분석하여 사용자 맞춤형 일일 브리핑을 제공하는 지능형 뉴스 레이더 솔루션입니다.",
+        "background": "매일 쏟아지는 방대한 정보 속에서 핵심 인사이트를 얻기 위해 소모되는 시간을 줄이고, 뉴스 소비의 본질인 가치 있는 정보 습득에만 집중할 수 있도록 돕기 위해 개발되었습니다.",
         "architecture": [
-          "Rust의 메모리 안전성과 고성능 시스템 API 호출을 활용한 백엔드 수집기",
-          "GPU 가속을 지원하는 GPUI Kit 기반의 초고속 렌더링 파이프라인",
-          "멀티스레드 기반의 가벼운 프로세스 상태 모니터링 런타임"
+          "AI 모델 연동을 통한 지능형 뉴스 필터링 및 요약 파이프라인",
+          "영문 및 중문 등 다국어 동시 처리 및 브리핑 구조화 엔진",
+          "uv 패키지 매니저 기반의 경량화된 고속 의존성 관리 및 실행 모델"
         ],
         "useCases": [
-          "시스템 리소스를 극도로 아끼며 실시간으로 성능을 모니터링하고 싶은 파워 유저",
-          "Rust GUI 애플리케이션 및 GPUI 생태계의 실무 아키텍처를 연구하는 개발자"
+          "글로벌 기술 트렌드 및 산업 동향을 매일 빠르게 파악해야 하는 테크 큐레이터 및 개발자",
+          "특정 키워드 기반의 맞춤형 뉴스 요약 브리핑을 구축하고자 하는 개인 연구자"
         ],
         "quickStart": {
-          "installCommand": "cargo install argus-task-manager",
-          "codeSnippet": "// Cargo.toml dependency example\n[dependencies]\nargus-gui = \"0.1\"",
-          "language": "toml"
+          "installCommand": "uv pip install horizon-news",
+          "codeSnippet": "from horizon import NewsRadar\n\nradar = NewsRadar(lang=\"en\")\nradar.generate_daily_briefing()",
+          "language": "python"
         },
         "prosCons": {
           "strengths": [
-            "기본 작업 관리자 대비 월등히 빠른 속도와 가벼운 메모리 점유율",
-            "세련된 다국어 지원 및 모던한 유저 인터페이스"
+            "정보 탐색에 소모되는 시간을 극적으로 단축",
+            "깔끔한 다국어 브리핑 결과물 제공"
           ],
           "considerations": [
-            "Windows 운영체제 환경에 특화되어 있어 타OS 지원은 제한적임"
+            "API Key 설정 및 LLM 호출 비용 관리 필요"
           ]
         }
       }
@@ -1253,250 +1233,248 @@
       "url": "https://github.com/immich-app/immich",
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
-      "stars": 124141,
-      "forks": 8094,
+      "stars": 124236,
+      "forks": 8101,
       "starsPeriod": 2295,
       "since": "weekly",
-      "summaryKo": "상용 클라우드 서비스 수준의 압도적인 속도와 AI 기반 검색 기능을 제공하는 고성능 셀프호스트형 사진 및 동영상 관리 솔루션입니다.",
+      "summaryKo": "Google Photos를 대체할 수 있는 고성능 자가 호스팅 사진/영상 관리 솔루션으로, AI 기반의 강력한 검색 및 분류 기능을 제공합니다.",
       "keyFeaturesKo": [
-        "머신러닝 기반의 안면 인식, 스마트 검색 및 고성능 미디어 트랜스코딩 지원",
-        "웹, 모바일(iOS/Android) 앱을 아우르는 완벽한 크로스플랫폼 생태계 구축",
-        "Docker 기반의 간편한 배포로 내 서버에 완벽하게 데이터 주권 확보 가능"
+        "머신러닝 기반의 자동 사진 분류 및 얼굴 인식",
+        "모바일 앱과 완벽하게 연동되는 고성능 백엔드",
+        "Docker 기반의 간편한 배포 및 확장성"
       ],
       "tags": [
         "Self-Hosted",
-        "TypeScript",
-        "AI-Search",
-        "Docker"
+        "Media-Management",
+        "AI-Vision"
       ],
       "report": {
-        "overview": "대체 불가능한 강력한 기능을 갖춘 고성능 셀프호스트형 미디어(사진/동영상) 백업 및 관리 솔루션입니다.",
-        "background": "빅테크 클라우드 서비스의 구독료 부담과 프라이버시 침해 우려 속에서, 개인 서버(NAS 등)에서 구글 포토 못지않은 고성능 미디어 관리 환경을 구축하려는 수요를 완벽히 충족합니다.",
+        "overview": "개인 서버에 구축하는 고성능 사진 및 비디오 관리 플랫폼입니다.",
+        "background": "클라우드 서비스의 구독료 부담과 데이터 프라이버시 문제를 해결하기 위해 고성능 오픈소스 대안으로 개발되었습니다.",
         "architecture": [
-          "TypeScript와 Node.js 기반의 견고한 백엔드 API 서버",
-          "머신러닝 모델을 활용한 로컬 AI 얼굴 인식 및 의미 기반(Semantic) 검색 파이프라인",
-          "하드웨어 가속(GPU)을 활용한 고효율 미디어 트랜스코딩 아키텍처"
+          "Node.js/TypeScript 기반의 고성능 백엔드",
+          "AI 모델을 활용한 이미지 메타데이터 추출 및 분류",
+          "모바일 동기화 및 웹 인터페이스 최적화"
         ],
         "useCases": [
-          "개인 NAS나 홈 서버에 방대한 사진과 영상을 안전하게 백업하고 싶은 개인 사용자",
-          "프라이버시가 보장되는 자체 미디어 관리 플랫폼을 구축하고자 하는 홈랩 엔지니어"
+          "개인용 클라우드 사진 저장소 구축",
+          "가족 단위의 미디어 공유 플랫폼"
         ],
         "quickStart": {
-          "installCommand": "docker compose up -d",
-          "codeSnippet": "version: '3.8'\nservices:\n  immich-server:\n    image: ghcr.io/immich-app/immich-server:release\n    ports:\n      - \"2283:2283\"",
-          "language": "yaml"
-        },
-        "prosCons": {
-          "strengths": [
-            "상용 서비스와 구별하기 힘들 정도로 뛰어난 UI/UX와 모바일 앱 연동성",
-            "활발한 오픈소스 커뮤니티 기여로 기능이 매우 빠르게 발전함"
-          ],
-          "considerations": [
-            "AI 기능과 트랜스코딩을 원활하게 사용하려면 서버의 하드웨어(GPU 등) 사양이 요구됨"
-          ]
-        }
-      }
-    },
-    {
-      "id": "anomalyco/rune",
-      "owner": "anomalyco",
-      "repo": "rune",
-      "url": "https://github.com/anomalyco/rune",
-      "description": "Rune: Native UI framework",
-      "language": "Rust",
-      "stars": 14708,
-      "forks": 682,
-      "starsPeriod": 2885,
-      "since": "weekly",
-      "summaryKo": "기존 웹 기반 데스크톱 앱의 무거운 자원 소비와 제한된 네이티브 성능 문제를 해결하는 고성능 GPU 렌더링 기반 Rust UI 프레임워크입니다.",
-      "keyFeaturesKo": [
-        "모든 플랫폼(macOS, Windows, Linux, iOS, Android, Web)을 지원하는 네이티브 GPU 렌더링 엔진",
-        "에이전트 구동에 최적화된 헤드리스(Headless) 실행 지원 및 PNG 렌더링, 요소 트리 추출 기능 제공",
-        "자체 렌더러, 텍스트 레이아웃 및 부드러운 스프링 모션 시스템 내장"
-      ],
-      "tags": [
-        "Rust",
-        "UI-Framework",
-        "GPU-Rendering",
-        "LLM-Agent"
-      ],
-      "report": {
-        "overview": "Rune은 크로스 플랫폼 환경에서 고성능 GPU 가속과 헤드리스 에이전트 제어를 동시에 지원하는 차세대 네이티브 Rust UI 프레임워크입니다.",
-        "background": "기존 크로스 플랫폼 UI 프레임워크들은 무거운 웹 뷰 기반이거나 에이전트 기반 테스트 및 자동화 제어 시 시각적 렌더링 검증이 까다로운 한계가 있었습니다.",
-        "architecture": [
-          "자체 렌더러와 레이아웃 엔진을 탑재하여 네이티브 수준의 극대화된 렌더링 성능 발휘",
-          "헤드리스 모드 지원으로 에이전트가 화면을 PNG로 렌더링하고 DOM 유사 요소 트리를 직접 구동 가능",
-          "스프링(Spring) 기반의 자연스러운 모션 시스템과 컴포넌트 아키텍처 제공"
-        ],
-        "useCases": [
-          "AI 코딩 에이전트가 직접 UI를 생성하고 시각적으로 검증하는 개발 환경",
-          "고성능 크로스 플랫폼 데스크톱 및 모바일 애플리케이션 구축"
-        ],
-        "quickStart": {
-          "installCommand": "cargo add rune",
-          "codeSnippet": "fn view(s: &State, _: &mut Cx<State>) -> El {\n    let t = tok::theme(true);\n    text(\"Lights on\").font(type_::TITLE).color(t.text)\n}",
-          "language": "rust"
-        },
-        "prosCons": {
-          "strengths": [
-            "모든 주요 OS와 웹을 아우르는 단일 코드베이스 UI 작성",
-            "AI 에이전트 연동을 염두에 둔 헤드리스 렌더링 및 디버깅 능력"
-          ],
-          "considerations": [
-            "Rust 언어 숙련도가 요구되며 초기 생태계 학습 필요"
-          ]
-        }
-      }
-    },
-    {
-      "id": "google-gemini/gemini-skills",
-      "owner": "google-gemini",
-      "repo": "gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "language": "Python",
-      "stars": 8235,
-      "forks": 812,
-      "starsPeriod": 1810,
-      "since": "weekly",
-      "summaryKo": "LLM 학습 시점 이후의 빠르게 변화하는 최신 API 및 개발 베스트 프랙티스 지식 격차 문제를 해결하기 위한 경량화된 AI 에이전트 스킬 라이브러리입니다.",
-      "keyFeaturesKo": [
-        "Gemini API, SDK 및 모델 상호작용을 위한 검증된 전문 컨텍스트 제공",
-        "생성형 AI 모델의 코드 생성 정확도를 대폭 향상(Gemini 3 Flash 87%, 3.1 Pro 96%)",
-        "에이전트가 최신 개발 트렌드와 미세한 베스트 프랙티스 변경 사항을 실시간 반영하도록 지원"
-      ],
-      "tags": [
-        "LLM-Agent",
-        "Gemini-API",
-        "Prompt-Engineering",
-        "AI-SDK"
-      ],
-      "report": {
-        "overview": "Gemini-skills는 LLM이 겪는 최신 기술 스택 정보의 한계를 극복하고, 에이전트가 정확한 최신 API 코드를 작성하도록 돕는 가이드 및 스킬 세트입니다.",
-        "background": "AI 모델은 고정된 시점에 학습되어 새로 출시되는 라이브러리나 시시각각 변하는 개발 베스트 프랙티스를 파악하지 못해 잘못된 코드를 생성하는 고질적 문제가 있었습니다.",
-        "architecture": [
-          "경량화된 스킬(Skills) 모듈 구조를 통한 실시간 컨텍스트 주입",
-          "Gemini API 및 클라우드 개발에 특화된 프롬프트 및 가이드라인 결합",
-          "에이전트 평가 기반의 지속적인 정확도 최적화 파이프라인"
-        ],
-        "useCases": [
-          "Gemini API를 활용한 애플리케이션 개발 자동화 에이전트 구축",
-          "최신 SDK 변경 사항에 맞춰 정확한 코드를 생성해야 하는 AI 코딩 어시스턴트"
-        ],
-        "quickStart": {
-          "installCommand": "git clone https://github.com/google-gemini/gemini-skills.git",
-          "codeSnippet": "# Add relevant skill context to your agent configuration\nimport gemini_skills as gs\nagent.load_skill('gemini-api-dev')",
-          "language": "python"
-        },
-        "prosCons": {
-          "strengths": [
-            "모델 자체의 환각 현상을 줄이고 코드 정확도를 극적으로 향상",
-            "간단한 설정만으로 에이전트 성능 업그레이드 가능"
-          ],
-          "considerations": [
-            "지속적으로 업데이트되는 스킬셋을 프로젝트에 동기화 필요"
-          ]
-        }
-      }
-    },
-    {
-      "id": "1jehuang/jcode",
-      "owner": "1jehuang",
-      "repo": "jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "language": "Rust",
-      "stars": 24112,
-      "forks": 2815,
-      "starsPeriod": 1435,
-      "since": "weekly",
-      "summaryKo": "무거운 멀티 에이전트 개발 워크플로우에서 발생하는 자원 낭비와 속도 저하 문제를 해결하기 위해 Rust로 작성된 고성능 코딩 에이전트 하네스입니다.",
-      "keyFeaturesKo": [
-        "하나의 공유된 백그라운드 프로세스를 통해 여러 에이전트를 병렬로 고속 구동",
-        "Rust 기반으로 구현되어 뛰어난 실행 성능과 낮은 리소스 점유율 제공",
-        "복잡한 멀티 에이전트 소프트웨어 개발 워크플로우에 최적화된 아키텍처"
-      ],
-      "tags": [
-        "Rust",
-        "LLM-Agent",
-        "High-Performance",
-        "Developer-Tools"
-      ],
-      "report": {
-        "overview": "jcode는 다수의 AI 코딩 에이전트를 병렬로 효율적으로 관리하고 실행하기 위한 고성능 Rust 기반 오케스트레이션 하네스입니다.",
-        "background": "여러 AI 에이전트를 동시에 구동하여 대규모 개발 작업을 처리할 때, 기존 시스템은 프로세스 오버헤드가 크고 자원 관리가 비효율적인 한계가 있었습니다.",
-        "architecture": [
-          "공유 백그라운드 프로세스 모델을 도입하여 프로세스 생성 비용 최소화",
-          "Rust의 메모리 안전성과 병행성 처리를 활용한 극대화된 스루풋",
-          "멀티 에이전트 간 작업 조율 및 상태 관리 최적화"
-        ],
-        "useCases": [
-          "대규모 코드베이스에서 여러 AI 에이전트를 동시에 활용한 자동 리팩토링 및 기능 개발",
-          "고부하 멀티 에이전트 CI/CD 및 자동화 파이프라인 구축"
-        ],
-        "quickStart": {
-          "installCommand": "cargo install jcode",
-          "codeSnippet": "jcode run --parallel --agents 4 --task \"Refactor backend services\"",
+          "installCommand": "docker-compose up -d",
+          "codeSnippet": "immich-cli upload --path ./my-photos",
           "language": "bash"
         },
         "prosCons": {
           "strengths": [
-            "다중 에이전트 환경에서의 압도적인 처리 속도와 자원 효율성",
-            "안정적인 백그라운드 프로세스 공유 아키텍처"
+            "Google Photos급 사용자 경험",
+            "완벽한 데이터 소유권"
           ],
           "considerations": [
-            "고급 멀티 에이전트 워크플로우 설계에 대한 이해 필요"
+            "서버 운영 및 유지보수 리소스 필요"
           ]
         }
       }
     },
     {
-      "id": "0x4m4/hexstrike-ai",
-      "owner": "0x4m4",
-      "repo": "hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "language": "Python",
-      "stars": 16884,
-      "forks": 3417,
-      "starsPeriod": 1690,
+      "id": "shanraisshan/claude-code-best-practice",
+      "owner": "shanraisshan",
+      "repo": "claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 76078,
+      "forks": 7349,
+      "starsPeriod": 2788,
       "since": "weekly",
-      "summaryKo": "AI 모델과 실제 보안 도구 간의 연동 복잡성 및 수동 모의 해킹의 한계를 극복하고, AI 에이전트가 150개 이상의 사이버 보안 도구를 자율적으로 실행할 수 있게 돕는 MCP 플랫폼입니다.",
+      "summaryKo": "바이브 코딩(Vibe Coding)에서 에이전트 엔지니어링으로 나아가기 위한 실무 가이드라인과 오케스트레이션 워크플로우를 제공합니다.",
       "keyFeaturesKo": [
-        "Model Context Protocol(MCP) 기반으로 Claude, GPT, Copilot 등 다양한 LLM과 완벽 연동",
-        "취약점 탐지, 버그 바운티, 자동 모의 해킹을 위한 150개 이상의 실무 보안 도구 내장",
-        "12개 이상의 자율형 AI 에이전트가 협력하여 심층적인 보안 진단 수행"
+        "에이전트 기반 개발을 위한 모범 사례(Best Practice) 집대성",
+        "오케스트레이션 워크플로우 및 구현 가이드 제공",
+        "실무 개발자를 위한 에이전트 활용 팁과 트릭"
       ],
       "tags": [
-        "MCP",
-        "Cybersecurity",
-        "Penetration-Testing",
-        "LLM-Agent"
+        "Agentic-Engineering",
+        "Best-Practice",
+        "Claude-Code"
       ],
       "report": {
-        "overview": "HexStrike AI는 LLM과 150종 이상의 엔터프라이즈급 보안 도구를 잇는 강력한 MCP 서버 플랫폼으로, 완전 자동화된 모의 해킹 및 취약점 분석을 지원합니다.",
-        "background": "기존 AI 모델은 텍스트 생성에 국한되어 실제 외부 보안 도구(Nmap, Metasploit 등)를 안전하고 유기적으로 제어하는 데 기술적 장벽이 있었습니다.",
+        "overview": "AI 에이전트를 활용한 소프트웨어 개발의 표준과 방법론을 제시하는 리포지토리입니다.",
+        "background": "단순한 AI 코드 생성을 넘어, 에이전트와 협업하여 실제 프로덕션 수준의 코드를 작성하는 방법론의 부재를 해결합니다.",
         "architecture": [
-          "MCP(Model Context Protocol) 표준을 적용한 LLM과 보안 툴 간의 매끄러운 브릿지",
-          "12종 이상의 특화된 AI 에이전트가 계획, 정찰, 취약점 검증 역할을 분담",
-          "150+ 보안 도구의 CLI 출력을 실시간으로 파싱하고 에이전트 컨텍스트에 피드백"
+          "에이전트 오케스트레이션 패턴",
+          "실무 적용 가능한 스킬 및 커맨드 구조",
+          "지속 가능한 에이전트 협업 워크플로우"
         ],
         "useCases": [
-          "기업 인프라 및 웹 애플리케이션 자동 모의 해킹(Penetration Testing)",
-          "버그 바운티 프로그램 자동화 및 신속한 취약점 리서치"
+          "AI 에이전트 도입을 고민하는 개발팀",
+          "에이전트 기반 개발 생산성 극대화"
         ],
         "quickStart": {
-          "installCommand": "pip install hexstrike-ai",
-          "codeSnippet": "from hexstrike import HexStrikeMCP\nserver = HexStrikeMCP(tools='all', agents=12)\nserver.start()",
+          "installCommand": "git clone https://github.com/shanraisshan/claude-code-best-practice",
+          "codeSnippet": "claude-code --workflow orchestration-v1",
+          "language": "bash"
+        },
+        "prosCons": {
+          "strengths": [
+            "실무 중심의 검증된 가이드",
+            "커뮤니티 기반의 지속적 업데이트"
+          ],
+          "considerations": [
+            "빠르게 변하는 AI 도구 생태계에 대한 지속적 학습 필요"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Ray-lea/Argus",
+      "owner": "Ray-lea",
+      "repo": "Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars": 38420,
+      "forks": 1250,
+      "starsPeriod": 11506,
+      "since": "weekly",
+      "summaryKo": "기존 Windows 작업 관리자의 무거운 리소스 점유와 구식 UI를 개선하여, Rust와 GPUI 기반의 초고속 성능과 현대적인 사용자 경험을 제공합니다.",
+      "keyFeaturesKo": [
+        "Rust 기반의 네이티브 성능으로 극도로 낮은 리소스 점유율",
+        "GPUI Kit을 활용한 하드웨어 가속 기반의 부드러운 UI/UX",
+        "Windows 시스템 모니터링을 위한 직관적이고 현대적인 대시보드"
+      ],
+      "tags": [
+        "Rust",
+        "Windows-Tool",
+        "Performance",
+        "GPUI"
+      ],
+      "report": {
+        "overview": "Windows 환경을 위한 차세대 고성능 작업 관리자 솔루션입니다.",
+        "background": "기존 Windows 기본 작업 관리자의 느린 반응 속도와 복잡한 인터페이스를 개선하고자 하는 사용자 니즈에서 탄생했습니다.",
+        "architecture": [
+          "Rust 언어를 통한 메모리 안전성 및 고성능 연산",
+          "GPUI 프레임워크를 활용한 GPU 가속 렌더링",
+          "시스템 리소스 모니터링을 위한 경량화된 백엔드 로직"
+        ],
+        "useCases": [
+          "시스템 리소스 사용량을 정밀하게 모니터링해야 하는 개발자",
+          "기존 작업 관리자의 무거움에 지친 파워 유저"
+        ],
+        "quickStart": {
+          "installCommand": "cargo install argus",
+          "codeSnippet": "argus --monitor-interval 500ms",
+          "language": "bash"
+        },
+        "prosCons": {
+          "strengths": [
+            "압도적인 반응 속도",
+            "현대적이고 깔끔한 UI"
+          ],
+          "considerations": [
+            "Windows 전용으로 타 OS 미지원"
+          ]
+        }
+      }
+    },
+    {
+      "id": "hacksider/Deep-Live-Cam",
+      "owner": "hacksider",
+      "repo": "Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 102408,
+      "forks": 14880,
+      "starsPeriod": 2749,
+      "since": "weekly",
+      "summaryKo": "단 한 장의 사진만으로 실시간 페이스 스왑 및 딥페이크 영상을 생성하여, 복잡한 학습 과정 없이도 고품질 AI 미디어 제작을 가능하게 합니다.",
+      "keyFeaturesKo": [
+        "단일 이미지 기반의 즉각적인 실시간 페이스 스왑",
+        "사용자 편의성을 극대화한 원클릭 인터페이스",
+        "부적절한 콘텐츠 생성을 방지하는 내장 필터링 시스템"
+      ],
+      "tags": [
+        "Deepfake",
+        "AI-Media",
+        "Computer-Vision",
+        "Real-time"
+      ],
+      "report": {
+        "overview": "AI 기반의 실시간 얼굴 교체 및 영상 합성 도구입니다.",
+        "background": "기존 딥페이크 기술의 높은 진입장벽과 복잡한 학습 과정을 제거하여 창작자들에게 생산적인 도구를 제공하기 위해 개발되었습니다.",
+        "architecture": [
+          "실시간 추론을 위한 최적화된 딥러닝 모델 파이프라인",
+          "단일 이미지 특징 추출을 위한 고속 인코딩 엔진",
+          "윤리적 사용을 위한 콘텐츠 검열 자동화 레이어"
+        ],
+        "useCases": [
+          "캐릭터 애니메이션 제작 및 콘텐츠 크리에이터",
+          "의류 디자인 및 가상 모델링 분야"
+        ],
+        "quickStart": {
+          "installCommand": "pip install deep-live-cam",
+          "codeSnippet": "python run.py --source face.jpg --target video.mp4",
           "language": "python"
         },
         "prosCons": {
           "strengths": [
-            "방대한 실제 보안 도구 라이브러리와 AI 에이전트의 강력한 결합",
-            "표준화된 MCP 규격으로 다양한 상용 LLM과 즉시 호환"
+            "압도적인 사용 편의성",
+            "실시간 처리 성능"
           ],
           "considerations": [
-            "오 offensive security 도구를 다루므로 철저한 권한 통제 및 윤리적 사용 필수"
+            "윤리적 가이드라인 준수 및 법적 책임"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mlflow/mlflow",
+      "owner": "mlflow",
+      "repo": "mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "stars": 30494,
+      "forks": 6859,
+      "starsPeriod": 934,
+      "since": "weekly",
+      "summaryKo": "AI 엔지니어링의 복잡한 생애주기를 통합 관리하여, LLM 및 ML 모델의 디버깅, 평가, 모니터링을 표준화하고 생산성을 극대화합니다.",
+      "keyFeaturesKo": [
+        "LLM 추적(Tracing) 및 프롬프트 관리 최적화",
+        "Kubernetes 및 클라우드 환경에서의 유연한 셀프 호스팅 지원",
+        "모델 배포부터 성능 모니터링까지 엔드투엔드 파이프라인 제공"
+      ],
+      "tags": [
+        "MLOps",
+        "LLM-Agent",
+        "Observability",
+        "AI-Engineering"
+      ],
+      "report": {
+        "overview": "AI 모델 및 에이전트 개발을 위한 오픈소스 엔지니어링 플랫폼입니다.",
+        "background": "AI 모델의 배포와 운영 과정에서 발생하는 파편화된 도구와 관리의 어려움을 해결하기 위해 등장했습니다.",
+        "architecture": [
+          "LLM 애플리케이션을 위한 심층 추적(Tracing) 엔진",
+          "모델 및 프롬프트 버전 관리를 위한 중앙 레지스트리",
+          "다양한 인프라와 연동 가능한 모듈형 아키텍처"
+        ],
+        "useCases": [
+          "LLM 기반 서비스의 품질 평가 및 모니터링이 필요한 팀",
+          "AI 모델의 배포 파이프라인을 자동화하려는 엔지니어"
+        ],
+        "quickStart": {
+          "installCommand": "pip install mlflow",
+          "codeSnippet": "mlflow.start_run(); mlflow.log_param('model', 'gpt-4')",
+          "language": "python"
+        },
+        "prosCons": {
+          "strengths": [
+            "방대한 생태계 및 커뮤니티",
+            "강력한 모니터링 기능"
+          ],
+          "considerations": [
+            "초기 설정 및 학습 곡선 존재"
           ]
         }
       }
@@ -1508,46 +1486,46 @@
       "url": "https://github.com/Jakubantalik/transitions.dev",
       "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
       "language": "HTML",
-      "stars": 8069,
-      "forks": 375,
+      "stars": 8139,
+      "forks": 379,
       "starsPeriod": 1047,
       "since": "weekly",
-      "summaryKo": "프론트엔드 개발 시 반복되는 UI 모션 구현의 번거로움과 에이전트가 이해하기 어려운 UI 인터랙션 설계의 한계를 해결하는 인터랙티브 모션 라이브러리입니다.",
+      "summaryKo": "복잡한 CSS 애니메이션을 재사용 가능한 컴포넌트 라이브러리로 제공하여, 개발자가 UI 모션 구현에 들이는 시간을 획기적으로 단축합니다.",
       "keyFeaturesKo": [
-        "66개 이상의 정교하게 제작된 재사용 가능한 CSS 전환(Transition) 효과 컬렉션",
-        "복사해서 바로 쓸 수 있는 휴대성 높은 포터블 CSS 스니펫 제공",
-        "코딩 에이전트가 최적의 UI 모션을 참고하고 구현할 수 있도록 전용 스킬 및 레퍼런스(llms.txt) 제공"
+        "66개 이상의 엄선된 인터랙션 패턴 제공",
+        "복사-붙여넣기 가능한 휴대용 CSS 스니펫",
+        "LLM 에이전트가 코드를 이해하고 활용하기 최적화된 구조"
       ],
       "tags": [
-        "UI-Motion",
         "CSS",
-        "LLM-Agent",
-        "Frontend"
+        "UI-UX",
+        "Frontend",
+        "Motion"
       ],
       "report": {
-        "overview": "Transitions.dev는 세련된 웹 UI 전환 효과를 모아둔 인터랙티브 라이브러리로, 개발자와 AI 코딩 에이전트 모두가 쉽게 활용할 수 있는 모션 에이전트 솔루션입니다.",
-        "background": "웹 애플리케이션에서 부드러운 사용자 경험을 위한 마이크로 인터랙션을 매번 구현하는 것은 시간이 오래 걸리며, AI 에이전트에게 이를 명확히 지시하기 위한 표준화된 가이드가 부족했습니다.",
+        "overview": "인터랙티브한 웹 UI를 위한 CSS 모션 라이브러리입니다.",
+        "background": "반복적인 UI 애니메이션 구현의 비효율성을 해결하고, 개발자와 AI 에이전트 모두가 쉽게 활용할 수 있는 표준화된 모션 라이브러리를 지향합니다.",
         "architecture": [
-          "컴포넌트별 카드 인터페이스를 통해 인터랙션 패턴 실시간 시각화",
-          "외부 의존성 없는 순수 CSS 기반의 가볍고 이식성 높은 코드 스니펫 설계",
-          "에이전트 친화적인 문서화(llms.txt 및 에이전트 스킬) 인프라 구축"
+          "모듈형 CSS 클래스 기반의 독립적 스타일링",
+          "LLM 친화적인 코드 구조(llms.txt 제공)",
+          "성능 최적화를 고려한 경량 애니메이션 로직"
         ],
         "useCases": [
-          "모달, 드롭다운, 배지 등 웹 인터페이스에 세련된 모션을 빠르게 적용",
-          "AI 코딩 에이전트를 활용해 일관된 디자인 시스템의 UI 애니메이션 구현"
+          "웹 서비스의 사용자 경험을 개선하려는 프론트엔드 개발자",
+          "UI 구현을 자동화하려는 AI 에이전트 개발자"
         ],
         "quickStart": {
-          "installCommand": "# Copy CSS snippet directly from transitions.dev/library.html",
-          "codeSnippet": "/* Modal open / close transition snippet */\n.modal {\n  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s;\n}",
+          "installCommand": "npm install transitions-dev",
+          "codeSnippet": ".card-resize { transition: all 0.3s ease-in-out; }",
           "language": "css"
         },
         "prosCons": {
           "strengths": [
-            "높은 퀄리티의 UI 모션을 별도 라이브러리 설치 없이 CSS로 즉시 적용",
-            "AI 에이전트 워크플로우에 최적화된 레퍼런스 제공"
+            "즉시 사용 가능한 고품질 코드",
+            "뛰어난 확장성"
           ],
           "considerations": [
-            "복잡한 자바스크립트 기반 제스처보다는 순수 CSS 전환 중심"
+            "특정 디자인 시스템과의 충돌 가능성"
           ]
         }
       }
@@ -1559,46 +1537,46 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 52979,
-      "forks": 19064,
+      "stars": 53522,
+      "forks": 19245,
       "starsPeriod": 32473,
       "since": "monthly",
-      "summaryKo": "블랙박스 형태의 불투명한 AI 보안 진단 결과를 개선하고, 계획 수립부터 실제 도구 실행까지 모든 발견 사항을 증거(HTTP 트래픽 및 자산)로 뒷받침하는 자율형 모션/펜테스팅 플랫폼입니다.",
+      "summaryKo": "LLM 기반의 자율형 모의 해킹 시스템으로, 공격 경로를 스스로 탐색하고 증거 기반의 보안 리포트를 생성하여 보안 운영의 자동화를 실현합니다.",
       "keyFeaturesKo": [
-        "셀프 호스팅(Self-hosted) 지원으로 엔터프라이즈 보안 환경에서 안전하게 구독 및 운영 가능",
-        "특정 LLM에 종속되지 않는 모델 무관(Model-agnostic) 아키텍처",
-        "플래너(Planner) 에이전트의 전략 수립과 워커(Worker) 에이전트의 실제 도구 실행을 분리한 멀티 에이전트 구조"
+        "LLM 기반의 자율적 공격 경로 탐색 및 계획 수립",
+        "HTTP 트래픽 기반의 증거 중심 보안 취약점 분석",
+        "셀프 호스팅 가능한 멀티 에이전트 보안 플랫폼"
       ],
       "tags": [
         "Cybersecurity",
-        "Penetration-Testing",
         "LLM-Agent",
-        "Go"
+        "Pen-Testing",
+        "Automation"
       ],
       "report": {
-        "overview": "ARTEX는 AI 기반 자율 모의 해킹 시스템으로, 모든 취약점 발견 내역에 명확한 증거(Receipts)와 HTTP 트래픽 로그를 첨부하여 신뢰성을 극대화한 플랫폼입니다.",
-        "background": "기존 AI 보안 진단 툴들은 근거 없는 취약점 리포트를 생성하거나 검증이 불가능하여 실제 보안 실무에서 신뢰하고 채택하기 어려운 한계가 있었습니다.",
+        "overview": "AI가 주도하는 자율형 침투 테스트 플랫폼입니다.",
+        "background": "기존 수동 모의 해킹의 높은 비용과 시간 소모를 해결하고, 지속적인 보안 검증을 자동화하기 위해 개발되었습니다.",
         "architecture": [
-          "Go 언어로 작성된 고성능 백엔드 및 셀프 호스팅 인프라",
-          "공격 전략을 짜는 플래너와 실제 익스플로잇 도구를 다루는 워커의 역할 분담",
-          "모든 취약점 주장에 대해 실제 자산 및 HTTP 트래픽 증거를 바인딩하는 로깅 시스템"
+          "공격 계획을 수립하는 Planner 에이전트",
+          "실제 보안 도구를 실행하는 Worker 에이전트",
+          "취약점 증거를 기록하는 HTTP 트래픽 로깅 시스템"
         ],
         "useCases": [
-          "기업 내부 보안팀의 지속적인 자동 취약점 점검 및 모의 해킹",
-          "보안 감사 시 명확한 증거 기반의 리포트 자동 생성"
+          "기업 내부 보안 취약점을 상시 점검하려는 보안 팀",
+          "자동화된 침투 테스트 환경을 구축하려는 보안 연구원"
         ],
         "quickStart": {
-          "installCommand": "git clone https://github.com/BaaRai/ARTEX.git && cd ARTEX && docker compose up -d",
-          "codeSnippet": "version: '3.8'\nservices:\n  artex:\n    image: baarai/artex:latest\n    ports:\n      - \"8080:8080\"",
-          "language": "yaml"
+          "installCommand": "docker-compose up -d",
+          "codeSnippet": "artex scan --target http://internal.app",
+          "language": "bash"
         },
         "prosCons": {
           "strengths": [
-            "증거 기반(Evidence-backed) 리포팅으로 오탐 및 허위 보고 방지",
-            "특정 LLM 벤더에 묶이지 않고 원하는 모델을 자유롭게 교체 가능"
+            "증거 기반의 신뢰성 있는 결과",
+            "완전 자동화된 워크플로우"
           ],
           "considerations": [
-            "셀프 호스팅 인프라 구축 및 LLM API 키 설정 필요"
+            "운영 환경에서의 공격적 테스트 주의 필요"
           ]
         }
       }
@@ -1610,46 +1588,46 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 10059,
-      "forks": 1743,
+      "stars": 10184,
+      "forks": 1761,
       "starsPeriod": 7891,
       "since": "monthly",
-      "summaryKo": "NVIDIA Blackwell GPU 아키텍처에 최적화된 고성능 로컬 LLM 추론 엔진으로, 대용량 VRAM이 필요한 모델을 시스템 RAM과 효과적으로 분산하여 구동합니다.",
+      "summaryKo": "NVIDIA Blackwell GPU 아키텍처에 최적화된 로컬 추론 엔진으로, 하드웨어 성능을 극한으로 끌어올려 고성능 LLM을 로컬 환경에서 구동합니다.",
       "keyFeaturesKo": [
-        "NVIDIA Blackwell(sm_120, sm_121) 하드웨어 특화 최적화 및 뛰어난 VRAM-RAM 분산 관리",
-        "Qwen, DeepSeek, Gemma 등 최신 고성능 오픈 소스 및 경량 LLM 폭넓은 지원",
-        "OpenAI 및 Anthropic 표준 API 호환 서버 인터페이스 제공으로 기존 앱 연동 용이"
+        "NVIDIA Blackwell GPU 아키텍처(sm_120/121) 최적화",
+        "VRAM과 시스템 RAM을 활용한 효율적인 모델 로딩",
+        "OpenAI 및 Anthropic API 호환 서버 인터페이스"
       ],
       "tags": [
-        "LLM-Inference",
-        "C++",
+        "LLM",
+        "Inference",
         "NVIDIA-Blackwell",
         "High-Performance"
       ],
       "report": {
-        "overview": "NVIDIA Blackwell 환경에서 대규모 언어 모델을 로컬로 구동할 때 발생하는 메모리 병목을 해결하고 고속 추론을 제공하는 최적화된 로컬 엔진입니다.",
-        "background": "최신 오픈소스 대형 언어 모델의 파라미터 규모가 커지면서 일반적인 로컬 개발 환경이나 단일 GPU의 VRAM 한계를 초과하는 문제가 발생함에 따라 하드웨어 가속 최적화와 메모리 효율화의 필요성이 대두되었습니다.",
+        "overview": "최신 NVIDIA 하드웨어에 최적화된 고성능 로컬 LLM 추론 엔진입니다.",
+        "background": "최신 GPU 아키텍처의 성능을 온전히 활용하지 못하는 기존 추론 엔진의 한계를 극복하기 위해 설계되었습니다.",
         "architecture": [
-          "Blackwell 아키텍처(sm_120/sm_121) 전용 저수준 연산 최적화",
-          "MoE 모델의 전문가 레이어 등 VRAM에 수용되지 않는 파라미터를 시스템 RAM과 지능적으로 분산 관리",
-          "OpenAI/Anthropic API 스펙을 준수하는 내장 HTTP 서버 레이어"
+          "Blackwell 아키텍처 전용 커널 최적화",
+          "VRAM 부족 시 시스템 RAM을 활용하는 하이브리드 메모리 관리",
+          "표준 API 호환성을 통한 기존 애플리케이션과의 연동"
         ],
         "useCases": [
-          "고성능 로컬 AI 환경을 구축하려는 AI/ML 연구원 및 엔지니어",
-          "클라우드 API 비용 절감을 위해 사내 인프라에 대형 모델을 직접 호스팅하려는 팀"
+          "최신 NVIDIA GPU 환경에서 LLM을 구동하려는 연구원",
+          "로컬 환경에서 고성능 AI 모델을 서빙하려는 기업"
         ],
         "quickStart": {
-          "installCommand": "git clone https://github.com/jesdga95/basalt.git && cd basalt && cmake -B build && cmake --build build",
-          "codeSnippet": "import openai\nclient = openai.OpenAI(base_url=\"http://localhost:8000/v1\", api_key=\"not-needed\")\nresponse = client.chat.completions.create(\n    model=\"Qwen3.8-Flash-Next\",\n    messages=[{\"role\": \"user\", \"content\": \"Hello, Basalt!\"}]\n)\nprint(response.choices[0].message.content)",
-          "language": "python"
+          "installCommand": "git clone ... && make build",
+          "codeSnippet": "basalt-server --model Qwen3.8-27B --port 8080",
+          "language": "bash"
         },
         "prosCons": {
           "strengths": [
-            "최신 하드웨어(NVIDIA Blackwell)의 성능을 극한으로 활용 가능",
-            "표준 API를 지원하여 기존 OpenAI 기반 코드베이스와 완벽히 호환"
+            "하드웨어 최적화 성능",
+            "표준 API 지원"
           ],
           "considerations": [
-            "특정 최신 하드웨어(Blackwell) 환경에 강하게 결합되어 있어 구형 GPU에서의 활용이 제한됨"
+            "최신 하드웨어 의존성 높음"
           ]
         }
       }
@@ -1661,147 +1639,45 @@
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 49938,
-      "forks": 11393,
+      "stars": 49988,
+      "forks": 11417,
       "starsPeriod": 6998,
       "since": "monthly",
-      "summaryKo": "별도의 모델 재학습(Training-free) 없이 가중치 조작을 통해 언어 모델의 검열 해제, 편향 및 아첨 성향(sycophancy)을 억제하는 혁신적인 LLM 수정 도구입니다.",
+      "summaryKo": "LLM의 검열과 불필요한 수식어를 학습 없이 로컬 환경에서 즉시 제거하여 모델의 응답 품질을 최적화합니다. 고사양 서버 없이도 개인 PC에서 모델의 행동 양식을 직접 제어할 수 있는 혁신적인 툴킷입니다.",
       "keyFeaturesKo": [
-        "비싼 비용과 복잡한 파인튜닝 과정 없이 일반 게이밍 PC 환경에서 손쉽게 모델 성향 커스텀 가능",
-        "모델 출력물 내 불필요한 관용구나 맹목적 동조(sycophancy) 성향을 효과적으로 제어",
-        "오픈소스 커뮤니티에서 폭발적인 관심을 받은 검증된 아키텍처 및 방법론 제공"
+        "학습(Training) 과정이 필요 없는 즉각적인 모델 수정",
+        "검열 해제 및 수식어(Slop) 억제를 통한 응답 효율 극대화",
+        "개인용 GPU 환경에서 가볍게 구동 가능한 경량 아키텍처"
       ],
       "tags": [
-        "LLM-Modification",
-        "Python",
-        "Training-Free",
-        "AI-Alignment"
+        "LLM-Optimization",
+        "Local-LLM",
+        "Model-Fine-tuning-Alternative"
       ],
       "report": {
-        "overview": "리소스 집약적인 재학습 과정 없이 가중치 수준에서 대형 언어 모델의 행동 양식과 제약 사항을 즉각적으로 변형할 수 있는 유연한 파이썬 도구입니다.",
-        "background": "상용 및 오픈소스 LLM들은 과도한 검열이나 특정 답변 패턴(아첨, 상투적인 어구 등)을 보여 실무 활용 시 개발자의 의도대로 제어하기 어려운 고질적인 한계가 존재했습니다.",
+        "overview": "로컬 LLM의 출력 품질을 학습 없이 즉시 개선하는 모델 수정 프레임워크입니다.",
+        "background": "기존 LLM은 과도한 검열이나 불필요한 정중함(Sycophancy)으로 인해 실무 활용도가 떨어지는 경우가 많았으며, 이를 해결하기 위한 파인튜닝은 막대한 비용과 시간이 소요되었습니다.",
         "architecture": [
-          "모델 재학습 없는 가중치(Weight) 직접 조작 알고리즘 적용",
-          "로컬 하드웨어 환경에서 경량화된 연산으로 구동되는 파이썬 모듈 구조"
+          "학습 없이 가중치나 추론 과정을 직접 조작하는 경량화 엔진",
+          "로컬 하드웨어 리소스 최적화로 즉각적인 수정 적용",
+          "모델의 행동 양식을 제어하는 파라미터 튜닝 인터페이스 제공"
         ],
         "useCases": [
-          "특정 목적에 맞게 모델의 검열이나 응답 성향을 튜닝하고자 하는 AI 엔지니어",
-          "로컬 LLM의 응답 품질 및 객관성을 개선하려는 연구자"
+          "검열 없는 로컬 AI 비서 구축",
+          "LLM 응답의 간결함과 정확도가 중요한 개발 환경"
         ],
         "quickStart": {
-          "installCommand": "pip install heretic-llm",
-          "codeSnippet": "from heretic import ModelModifier\n\nmodifier = ModelModifier.load(\"path/to/local/model\")\nmodifier.remove_censorship()\nmodifier.suppress_slop()\nmodifier.save(\"path/to/modified_model\")",
+          "installCommand": "pip install heretic-lib",
+          "codeSnippet": "from heretic import modify_model\nmodel = modify_model('path/to/model', remove_censorship=True)",
           "language": "python"
         },
         "prosCons": {
           "strengths": [
-            "시간과 비용이 소모되는 파인튜닝 없이 모델의 성향을 즉시 변경 가능",
-            "일반 개인용 PC에서도 실행 가능한 가벼운 리소스 요구량"
+            "학습 비용 제로",
+            "즉각적인 모델 행동 제어"
           ],
           "considerations": [
-            "현재 저장소가 아카이브(Archived) 상태이므로 최신 모델 버전과의 호환성 확인 필요"
-          ]
-        }
-      }
-    },
-    {
-      "id": "openai/plugins",
-      "owner": "openai",
-      "repo": "plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "stars": 13192,
-      "forks": 1532,
-      "starsPeriod": 4910,
-      "since": "monthly",
-      "summaryKo": "Codex 및 최신 AI 코딩 에이전트와 완벽히 연동되는 풍부한 플러그인 매니페스트 및 MCP 기반 실무 연동 예제 컬렉션입니다.",
-      "keyFeaturesKo": [
-        "Figma, Notion, iOS/Web 앱 빌드 등 실무에 즉시 활용 가능한 고도화된 플러그인 에코시스템 제공",
-        "표준화된 매니페스트(.codex-plugin/plugin.json) 및 MCP(Model Context Protocol) 지원",
-        "에이전트가 디자인, 배포, 결제, 데이터베이스 워크플로우를 직접 수행할 수 있도록 확장"
-      ],
-      "tags": [
-        "AI-Agent",
-        "MCP",
-        "Developer-Tools",
-        "Plugin-Ecosystem"
-      ],
-      "report": {
-        "overview": "AI 에이전트의 능력을 외부 도구 및 플랫폼(Figma, Notion, Expo 등)과 매끄럽게 연결해 주는 표준화된 플러그인 및 스킬 구현체 모음입니다.",
-        "background": "AI 코딩 에이전트가 단순 코드 생성을 넘어 외부 서비스와 상호작용하고 실무 워크플로우를 자동화하기 위한 구조화된 인터페이스와 베스트 프랙티스의 부재를 해결합니다.",
-        "architecture": [
-          "플러그인별 고유 매니페스트 및 .mcp.json 표준 구성 파일 적용",
-          "skills/, agents/, commands/ 등 모듈화된 확장 디렉토리 구조",
-          "marketplace.json을 통한 중앙화된 플러그인 레지스트리 관리"
-        ],
-        "useCases": [
-          "AI 코딩 에이전트의 기능을 확장하여 사내 개발 파이프라인을 자동화하려는 아키텍트",
-          "Claude Code, Codex 등과 연동되는 커스텀 플러그인을 개발하려는 엔지니어"
-        ],
-        "quickStart": {
-          "installCommand": "git clone https://github.com/openai/plugins.git",
-          "codeSnippet": "{\n  \"schema_version\": \"v1\",\n  \"name_for_human\": \"Figma Integration\",\n  \"name_for_model\": \"use_figma\",\n  \"description_for_model\": \"Convert designs to code and interact with Figma components.\",\n  \"auth\": { \"type\": \"none\" }\n}",
-          "language": "json"
-        },
-        "prosCons": {
-          "strengths": [
-            "다양한 실무 도구(Figma, Notion, 배포 플랫폼 등)와의 즉시 연동 가능한 레퍼런스 제공",
-            "최신 MCP 표준을 준수하여 에이전트 확장성에 유리"
-          ],
-          "considerations": [
-            "예제 중심의 레포지토리이므로 실제 서비스 구축 시 자체 인증 및 보안 검증 필수"
-          ]
-        }
-      }
-    },
-    {
-      "id": "stablyai/orca",
-      "owner": "stablyai",
-      "repo": "orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars": 213712,
-      "forks": 13917,
-      "starsPeriod": 76589,
-      "since": "monthly",
-      "summaryKo": "사용자 본인의 구독 권한(Claude Code, Grok, Codex 등)을 활용해 다수의 AI 봇 함대(Fleet)를 데스크톱, 모바일, 원격 런타임에서 통합 관리할 수 있는 에이전트 오케스트레이터입니다.",
-      "keyFeaturesKo": [
-        "개인 구독 계정을 기반으로 여러 AI 코딩 및 유틸리티 봇을 동시 구동 및 관리",
-        "macOS, Windows, Linux 크로스 플랫폼 데스크톱 환경 및 모바일/원격 런타임 지원",
-        "대규모 에이전트 작업 분산 및 실시간 모니터링을 위한 직관적인 인터페이스"
-      ],
-      "tags": [
-        "AI-Agent",
-        "Multi-Agent",
-        "Desktop-App",
-        "TypeScript"
-      ],
-      "report": {
-        "overview": "개발자가 보유한 AI 서비스 구독을 활용해 복수의 AI 에이전트 함대를 유연하게 제어하고 분산 작업 지시를 내릴 수 있는 통합 데스크톱/원격 런타임 솔루션입니다.",
-        "background": "단일 AI 에이전트만으로는 복잡하고 방대한 소프트웨어 프로젝트를 동시에 처리하기 역부족이며, 여러 서비스의 구독을 각각 관리해야 하는 비효율성이 존재했습니다.",
-        "architecture": [
-          "멀티 플랫폼(macOS/Windows/Linux)을 지원하는 견고한 데스크톱 프레임워크",
-          "다중 봇(Fleet) 세션을 독립적으로 격리하고 제어하는 원격 런타임 모델",
-          "사용자 계정 인증 정보를 안전하게 연동하는 세션 관리자"
-        ],
-        "useCases": [
-          "여러 AI 코딩 에이전트를 동원해 대규모 리팩토링이나 기능 개발을 병렬 처리하려는 시니어 개발자",
-          "분산된 환경에서 다수의 AI 봇을 원격으로 모니터링하고 제어하고자 하는 팀"
-        ],
-        "quickStart": {
-          "installCommand": "git clone https://github.com/stablyai/orca.git && cd orca && npm install && npm run build",
-          "codeSnippet": "import { OrcaFleet } from '@stablyai/orca';\n\nconst fleet = new OrcaFleet({ runtime: 'desktop' });\nawait fleet.deployBots({\n  provider: 'claude-code',\n  count: 3,\n  task: 'Refactor legacy components'\n});",
-          "language": "typescript"
-        },
-        "prosCons": {
-          "strengths": [
-            "여러 AI 에이전트를 하나의 대시보드에서 효율적으로 함대(Fleet) 단위로 관리 가능",
-            "다양한 운영체제 및 원격 런타임 폭넓게 지원"
-          ],
-          "considerations": [
-            "동시에 다수의 에이전트를 구동할 경우 API 레이트 리밋 및 구독 정책 위반 여부 주의 필요"
+            "프로젝트 아카이브 상태로 인한 유지보수 확인 필요"
           ]
         }
       }
@@ -1813,97 +1689,145 @@
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 27158,
-      "forks": 2561,
+      "stars": 27263,
+      "forks": 2571,
       "starsPeriod": 7999,
       "since": "monthly",
-      "summaryKo": "Slack, Discord, 텔레그램, 기업용 메신저 등 다양한 채널에서 동작하는 AI 에이전트 및 워크플로우 자동화 봇을 손쉽게 구축할 수 있는 통합 프레임워크입니다.",
+      "summaryKo": "다양한 메신저 플랫폼과 LLM을 통합하여 실무 워크플로우를 자동화하는 범용 AI 에이전트 프레임워크입니다. 복잡한 연동 없이도 채팅 앱 내에서 즉시 AI 비서를 운영할 수 있습니다.",
       "keyFeaturesKo": [
-        "Discord, Slack, WeChat, 텔레그램 등 글로벌 및 로컬 메신저 채널 완벽 통합",
-        "ChatGPT, DeepSeek, Claude, Dify, n8n 등 주요 LLM 및 워크플로우 엔진과의 유연한 연동",
-        "셀프 호스팅 및 클라우드 서비스 모두 지원하여 유연한 인프라 구성 가능"
+        "Discord, Slack, WeChat 등 다중 플랫폼 통합 지원",
+        "Dify, n8n, Langflow 등 주요 오케스트레이션 툴과 완벽 호환",
+        "커뮤니티 관리 및 반복 업무 자동화를 위한 플러그인 생태계"
       ],
       "tags": [
-        "Chatbot",
-        "AI-Agent",
-        "Python",
-        "Workflow"
+        "LLM-Agent",
+        "ChatOps",
+        "Workflow-Automation"
       ],
       "report": {
-        "overview": "메신저 환경에서 사용자의 일상적인 대화와 업무를 지원하는 AI 에이전트를 다중 채널에 쉽게 배포하고 연동할 수 있는 오픈소스 챗봇 플랫폼입니다.",
-        "background": "기업이나 커뮤니티가 다양한 메신저(Slack, Discord 등)마다 개별적으로 AI 봇을 개발하고 유지보수해야 하는 높은 진입 장벽과 파편화 문제가 있었습니다.",
+        "overview": "메신저 기반의 AI 에이전트를 손쉽게 배포하고 관리하는 통합 플랫폼입니다.",
+        "background": "기업용 메신저와 LLM을 연동하기 위해 매번 개별 API를 개발해야 하는 파편화된 환경을 해결하고자 등장했습니다.",
         "architecture": [
-          "멀티 채널 어댑터 패턴을 통한 다양한 메신저 API 표준화 통합",
-          "LLM 백엔드(OpenAI, Anthropic, Ollama 등) 및 외부 워크플로우(Dify, n8n) 플러그인 아키텍처",
-          "확장 가능한 모듈형 익스텐션 마켓플레이스 구조"
+          "다양한 메신저 프로토콜을 추상화한 통합 어댑터 계층",
+          "플러그인 기반의 확장 가능한 에이전트 런타임",
+          "온프레미스 및 클라우드 호스팅을 모두 지원하는 유연한 배포 모델"
         ],
         "useCases": [
-          "커뮤니티 고객 응대 및 반복적인 질의응답을 자동화하려는 운영팀",
-          "사내 메신저(Slack, 텔레그램 등)와 연동되는 커스텀 AI 비서를 구축하려는 개발자"
+          "사내 메신저 기반의 AI 고객 응대 봇 구축",
+          "팀 협업 툴(Slack/Discord) 내 업무 자동화 에이전트"
         ],
         "quickStart": {
-          "installCommand": "docker run -d -p 8080:8080 --name langbot langbot/langbot:latest",
-          "codeSnippet": "from langbot import LangBot, Channel\n\nbot = LangBot(model=\"deepseek-chat\")\nbot.connect(Channel.SLACK, token=\"xoxb-your-token\")\n\n@bot.on_message\ndef handle_chat(event):\n    return f\"Hello {event.user}, how can I assist your workflow today?\"",
+          "installCommand": "docker run -d -p 8080:8080 langbot/langbot",
+          "codeSnippet": "langbot.connect(platform='slack', agent='customer-support')",
           "language": "python"
         },
         "prosCons": {
           "strengths": [
-            "거의 모든 주요 메신저와 LLM 백엔드를 하나의 플랫폼에서 통합 관리",
-            "도커를 통한 간편한 셀프 호스팅 지원"
+            "압도적인 플랫폼 지원 범위",
+            "빠른 배포 및 확장성"
           ],
           "considerations": [
-            "다양한 채널 API 사우스바운드 연동에 따른 세부 권한 및 토큰 관리 소요 발생"
+            "다양한 플랫폼 연동에 따른 보안 설정 주의"
           ]
         }
       }
     },
     {
-      "id": "MengTo/Skills",
-      "owner": "MengTo",
-      "repo": "Skills",
-      "url": "https://github.com/MengTo/Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "language": "HTML",
-      "stars": 14068,
-      "forks": 1462,
-      "starsPeriod": 5758,
+      "id": "openai/plugins",
+      "owner": "openai",
+      "repo": "plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 13236,
+      "forks": 1537,
+      "starsPeriod": 4910,
       "since": "monthly",
-      "summaryKo": "Codex, Claude Code, Cursor 등 AI 코딩 에이전트에 즉시 주입하여 고품질의 3D 웹UI, 애니메이션, 랜딩 페이지를 구현할 수 있는 실무 에이전트 스킬 컬렉션입니다.",
+      "summaryKo": "LLM이 외부 도구와 상호작용하여 실무 데이터를 처리할 수 있도록 돕는 표준화된 플러그인 컬렉션입니다. 코드 생성부터 배포까지의 워크플로우를 자동화하는 실전 예제들을 제공합니다.",
       "keyFeaturesKo": [
-        "랜딩 페이지, 게임, 인터랙티브 3D UI 구현에 특화된 정교한 SKILL.md 가이드 제공",
-        "Claude Code 및 Cursor 등 최신 AI 에이전트의 코드 생성 품질을 극대화하는 프롬프트 엔지니어링 패턴",
-        "실제 프로덕션 환경에서 검증된 감각적인 디자인 및 인터랙션 구현 레시피"
+        "Figma, Notion, Expo 등 실무 도구와의 즉시 연동 예제",
+        "MCP(Model Context Protocol) 기반의 표준화된 인터페이스",
+        "개발 생산성 향상을 위한 코드 생성 및 디버깅 워크플로우 최적화"
       ],
       "tags": [
-        "AI-Coding-Agent",
-        "UI-UX",
-        "Prompt-Engineering",
-        "Design"
+        "LLM-Plugins",
+        "MCP",
+        "Developer-Tools"
       ],
       "report": {
-        "overview": "AI 코딩 에이전트에게 디자인 시스템과 인터랙션 규칙을 학습시켜 전문가 수준의 UI와 인터랙티브 웹 앱을 단시간에 구현하게 만드는 오픈소스 스킬셋입니다.",
-        "background": "AI 코딩 에이전트에게 단순 프롬프트만 입력할 경우 일관성 없는 디자인이나 평이한 UI 결과물이 생성되는 한계를 극복하기 위해, 정교한 디자인 룰과 컴포넌트 스킬 명세의 필요성이 커졌습니다.",
+        "overview": "LLM의 능력을 외부 서비스로 확장하는 표준 플러그인 레퍼런스 저장소입니다.",
+        "background": "LLM이 단순히 텍스트를 생성하는 것을 넘어, 실제 개발 도구와 연동하여 작업을 수행해야 하는 실무적 요구사항이 급증함에 따라 표준화된 연동 방식이 필요해졌습니다.",
         "architecture": [
-          "재사용 가능한 컴포넌트 단위의 SKILL.md 마크다운 명세 구조",
-          "3D 캔버스, 물리 효과, 인터랙티브 그래픽스 구현을 위한 에이전트 지시어 세트",
-          "Cursor 및 Claude Code 환경과 곧바로 호환되는 컨텍스트 주입 방식"
+          "JSON 기반의 매니페스트를 통한 플러그인 정의",
+          "MCP 표준을 준수하여 다양한 에이전트와 호환성 확보",
+          "도구별 독립적인 스킬(Skills) 모듈 구조"
         ],
         "useCases": [
-          "AI 에이전트를 활용해 시각적으로 뛰어난 프론트엔드 랜딩 페이지를 빠르게 제작하려는 웹 디자이너 및 개발자",
-          "AI 코딩 도구의 UI 디자인 결과물 완성도를 높이고자 하는 팀"
+          "LLM을 활용한 SwiftUI 앱 자동 빌드 및 디버깅",
+          "Notion 기반의 지식 관리 및 자동화 워크플로우"
         ],
         "quickStart": {
-          "installCommand": "git clone https://github.com/MengTo/Skills.git",
-          "codeSnippet": "# Give this skill file to Claude Code or Cursor\n@Skills/agent-skills/web-design/rain-on-controls/SKILL.md\n\nTask: Build a glassmorphic dashboard with realistic rain droplet effects on interactive buttons.",
-          "language": "markdown"
+          "installCommand": "git clone https://github.com/openai/plugins",
+          "codeSnippet": "{\n  \"name\": \"notion-plugin\",\n  \"version\": \"1.0.0\",\n  \"mcp\": true\n}",
+          "language": "json"
         },
         "prosCons": {
           "strengths": [
-            "시각적으로 매력적이고 완성도 높은 프론트엔드 코드를 AI가 일관되게 생성하도록 유도",
-            "실무 프로덕션 레벨의 디자인 가이드를 코드 수준에서 에이전트에 학습 가능"
+            "OpenAI 공식 표준 레퍼런스",
+            "높은 확장성"
           ],
           "considerations": [
-            "사용하는 AI 에이전트의 모델 성능과 컨텍스트 윈도우 크기에 따라 결과물 차이가 발생할 수 있음"
+            "플러그인별 API 키 관리 및 보안 정책 준수 필요"
+          ]
+        }
+      }
+    },
+    {
+      "id": "stablyai/orca",
+      "owner": "stablyai",
+      "repo": "orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 214977,
+      "forks": 14002,
+      "starsPeriod": 76589,
+      "since": "monthly",
+      "summaryKo": "다양한 AI 에이전트(Claude Code, Grok 등)를 단일 인터페이스에서 통합 관리하는 고성능 런타임 환경입니다. 데스크톱과 모바일, 원격 환경을 아우르는 일관된 에이전트 경험을 제공합니다.",
+      "keyFeaturesKo": [
+        "다중 에이전트(Fleet of bots) 통합 관리 및 구독 최적화",
+        "데스크톱, 모바일, 원격 런타임을 지원하는 크로스 플랫폼",
+        "사용자 중심의 직관적인 에이전트 오케스트레이션"
+      ],
+      "tags": [
+        "AI-Agent-Runtime",
+        "Cross-Platform",
+        "Productivity"
+      ],
+      "report": {
+        "overview": "여러 AI 에이전트를 하나의 환경에서 효율적으로 제어하는 통합 런타임입니다.",
+        "background": "사용자가 여러 AI 서비스를 개별적으로 구독하고 관리해야 하는 복잡성을 해결하고, 어디서든 동일한 에이전트 환경을 사용하고자 하는 니즈를 충족합니다.",
+        "architecture": [
+          "에이전트별 독립적인 런타임 격리 기술",
+          "데스크톱/모바일 동기화를 위한 중앙 집중식 설정 관리",
+          "고성능 비동기 에이전트 통신 프로토콜"
+        ],
+        "useCases": [
+          "개발자용 멀티 AI 에이전트 통합 환경 구축",
+          "모바일과 데스크톱을 오가는 업무용 AI 비서 활용"
+        ],
+        "quickStart": {
+          "installCommand": "npm install -g @orca/cli",
+          "codeSnippet": "orca run --agent claude-code --config ./settings.json",
+          "language": "typescript"
+        },
+        "prosCons": {
+          "strengths": [
+            "통합 관리의 편리함",
+            "다양한 플랫폼 지원"
+          ],
+          "considerations": [
+            "각 에이전트별 구독 비용 및 API 제한 확인"
           ]
         }
       }
@@ -1915,46 +1839,45 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "Markdown / Other",
-      "stars": 146397,
-      "forks": 15629,
+      "stars": 146669,
+      "forks": 15641,
       "starsPeriod": 17655,
       "since": "monthly",
-      "summaryKo": "유명 브랜드의 디자인 시스템 분석 자료를 모아둔 컬렉션으로, 프로젝트에 파일 하나만 추가하면 코딩 에이전트가 일관성 있는 UI를 자동 생성하도록 지원합니다.",
+      "summaryKo": "유명 브랜드의 디자인 시스템을 분석한 DESIGN.md 파일 모음집으로, AI 에이전트가 프로젝트의 UI를 자동으로 매칭하여 생성할 수 있도록 돕는 가이드라인입니다.",
       "keyFeaturesKo": [
-        "주요 브랜드 디자인 시스템의 구조화된 DESIGN.md 파일 제공",
-        "코딩 에이전트와 완벽히 연동되어 브랜드 맞춤형 UI 코드 자동 생성",
-        "공식 MCP 서버 및 커뮤니티 기반의 지속적인 최신 디자인 트렌드 반영"
+        "130개 이상의 브랜드 디자인 시스템 분석 데이터",
+        "AI 에이전트가 UI 코드를 생성하기 위한 구조화된 마크다운 포맷",
+        "디자인 일관성 유지를 위한 자동화 워크플로우 지원"
       ],
       "tags": [
-        "AI-UI-Gen",
-        "Design-Systems",
-        "Coding-Agents",
-        "Markdown"
+        "Design-System",
+        "AI-UI-Generation",
+        "Frontend-Automation"
       ],
       "report": {
-        "overview": "코딩 에이전트가 특정 브랜드의 디자인 언어를 즉시 이해하고 UI를 구현할 수 있도록 표준화된 DESIGN.md 컬렉션을 제공합니다.",
-        "background": "AI 코딩 에이전트에게 범용적인 UI 생성을 맡기면 일관성이 떨어지고 디자인 가이드를 별도로 주입해야 하는 번거로움이 존재했습니다.",
+        "overview": "AI 에이전트가 디자인 시스템을 이해하고 UI를 생성하게 만드는 표준화된 데이터셋입니다.",
+        "background": "AI가 UI를 생성할 때 디자인 시스템의 맥락을 이해하지 못해 발생하는 일관성 부족 문제를 해결하기 위해, 디자인 가이드를 기계가 읽기 쉬운 형태로 구조화했습니다.",
         "architecture": [
-          "프로젝트 루트에 드롭인 방식으로 배치 가능한 경량 Markdown 구조",
-          "인기 브랜드별 디자인 토큰 및 컴포넌트 규칙 매핑",
-          "MCP(Model Context Protocol) 서버와의 원활한 연동 체계"
+          "AI 에이전트 최적화 마크다운(DESIGN.md) 구조",
+          "브랜드별 디자인 토큰 및 컴포넌트 분석 데이터",
+          "MCP 서버 연동을 통한 실시간 디자인 가이드 참조"
         ],
         "useCases": [
-          "브랜드 아이덴티티가 명확한 웹/앱 서비스를 빠르게 프로토타이핑하는 프론트엔드 개발팀",
-          "디자인 시스템을 코딩 에이전트의 컨텍스트에 주입하려는 AI 엔지니어"
+          "AI 기반 프론트엔드 코드 자동 생성",
+          "디자인 시스템 준수 여부 자동 검사"
         ],
         "quickStart": {
-          "installCommand": "git clone https://github.com/VoltAgent/awesome-design-md.git",
-          "codeSnippet": "# 프로젝트 루트에 DESIGN.md 복사\ncp awesome-design-md/brands/example.md ./DESIGN.md",
-          "language": "bash"
+          "installCommand": "npx @voltagent/design-md init",
+          "codeSnippet": "<!-- DESIGN.md -->\n# Brand: Acme\n- Primary Color: #007bff\n- Font: Inter",
+          "language": "markdown"
         },
         "prosCons": {
           "strengths": [
-            "별도의 복잡한 설정 없이 파일 추가만으로 에이전트 행동 제어 가능",
-            "검증된 유명 브랜드의 디자인 패턴을 즉시 활용 가능"
+            "방대한 디자인 데이터",
+            "AI 에이전트와의 높은 호환성"
           ],
           "considerations": [
-            "사용하는 코딩 에이전트의 Markdown 컨텍스트 해석 능력에 따라 결과가 달라질 수 있음"
+            "디자인 시스템 업데이트에 따른 지속적인 데이터 갱신 필요"
           ]
         }
       }
@@ -1966,46 +1889,45 @@
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": 8235,
-      "forks": 812,
+      "stars": 8284,
+      "forks": 815,
       "starsPeriod": 3447,
       "since": "monthly",
-      "summaryKo": "LLM 학습 시점 이후의 빠르게 변화하는 최신 API 및 개발 베스트 프랙티스 지식 격차 문제를 해결하기 위한 경량화된 AI 에이전트 스킬 라이브러리입니다.",
+      "summaryKo": "Gemini API의 성능을 극대화하기 위한 최적화된 스킬 라이브러리로, 에이전트가 최신 SDK와 모범 사례를 학습하여 코드 생성 정확도를 96%까지 향상시킵니다.",
       "keyFeaturesKo": [
-        "Gemini API, SDK 및 모델 상호작용을 위한 검증된 전문 컨텍스트 제공",
-        "생성형 AI 모델의 코드 생성 정확도를 대폭 향상(Gemini 3 Flash 87%, 3.1 Pro 96%)",
-        "에이전트가 최신 개발 트렌드와 미세한 베스트 프랙티스 변경 사항을 실시간 반영하도록 지원"
+        "Gemini API 활용을 위한 최적화된 프롬프트 및 스킬셋",
+        "에이전트의 지식 격차를 해소하는 경량화된 컨텍스트 주입 기술",
+        "Google 공식 검증을 거친 고성능 API 연동 가이드"
       ],
       "tags": [
-        "LLM-Agent",
         "Gemini-API",
-        "Prompt-Engineering",
-        "AI-SDK"
+        "Agent-Skills",
+        "LLM-Optimization"
       ],
       "report": {
-        "overview": "Gemini-skills는 LLM이 겪는 최신 기술 스택 정보의 한계를 극복하고, 에이전트가 정확한 최신 API 코드를 작성하도록 돕는 가이드 및 스킬 세트입니다.",
-        "background": "AI 모델은 고정된 시점에 학습되어 새로 출시되는 라이브러리나 시시각각 변하는 개발 베스트 프랙티스를 파악하지 못해 잘못된 코드를 생성하는 고질적 문제가 있었습니다.",
+        "overview": "Gemini API 기반 에이전트의 성능을 높이는 전문 스킬 라이브러리입니다.",
+        "background": "LLM은 학습 시점 이후의 SDK 변경이나 최신 모범 사례를 알지 못하는 '지식 격차' 문제가 있으며, 이를 해결하기 위해 외부 컨텍스트를 주입하는 기술이 필수적입니다.",
         "architecture": [
-          "경량화된 스킬(Skills) 모듈 구조를 통한 실시간 컨텍스트 주입",
-          "Gemini API 및 클라우드 개발에 특화된 프롬프트 및 가이드라인 결합",
-          "에이전트 평가 기반의 지속적인 정확도 최적화 파이프라인"
+          "에이전트의 상황 인지 능력을 높이는 스킬 모듈화",
+          "Gemini 3.1 Pro 등 최신 모델에 최적화된 프롬프트 엔지니어링",
+          "API 코드 생성 정확도를 높이는 컨텍스트 주입 엔진"
         ],
         "useCases": [
-          "Gemini API를 활용한 애플리케이션 개발 자동화 에이전트 구축",
-          "최신 SDK 변경 사항에 맞춰 정확한 코드를 생성해야 하는 AI 코딩 어시스턴트"
+          "Gemini API를 활용한 고성능 AI 애플리케이션 개발",
+          "최신 SDK 변경 사항을 반영한 자동 코드 생성 에이전트"
         ],
         "quickStart": {
-          "installCommand": "git clone https://github.com/google-gemini/gemini-skills.git",
-          "codeSnippet": "# Add relevant skill context to your agent configuration\nimport gemini_skills as gs\nagent.load_skill('gemini-api-dev')",
+          "installCommand": "pip install gemini-skills",
+          "codeSnippet": "from gemini_skills import GeminiDevSkill\nskill = GeminiDevSkill(api_key='...')",
           "language": "python"
         },
         "prosCons": {
           "strengths": [
-            "모델 자체의 환각 현상을 줄이고 코드 정확도를 극적으로 향상",
-            "간단한 설정만으로 에이전트 성능 업그레이드 가능"
+            "공식 지원 및 높은 신뢰도",
+            "코드 생성 정확도 대폭 향상"
           ],
           "considerations": [
-            "지속적으로 업데이트되는 스킬셋을 프로젝트에 동기화 필요"
+            "Gemini API 환경에 종속적임"
           ]
         }
       }
@@ -2017,46 +1939,95 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 44514,
-      "forks": 2928,
+      "stars": 44644,
+      "forks": 2942,
       "starsPeriod": 10252,
       "since": "monthly",
-      "summaryKo": "다양한 코딩 에이전트에서 방대한 툴 출력 결과가 컨텍스트 윈도우를 낭비하는 문제를 해결하여, 토큰 비용을 99% 절감하고 로컬에서 안전하게 관리하는 플러그인입니다.",
+      "summaryKo": "AI 코딩 에이전트의 컨텍스트 윈도우를 점유하는 불필요한 도구 출력물을 외부로 격리하여, 토큰 효율성을 극대화하고 비용을 절감하는 로컬 플러그인입니다.",
       "keyFeaturesKo": [
-        "툴 출력 결과를 컨텍스트 창에서 차단하고 SQLite FTS5 기반 로컬 검색 기능 제공",
-        "Claude Code, Codex, Gemini CLI 등 11개 이상의 주요 코딩 에이전트 완벽 지원",
-        "텔레메트리 데이터 수집이 전혀 없는 완전한 로컬 프라이버시 보장"
+        "SQLite FTS5 기반의 효율적인 로컬 검색 및 컨텍스트 관리",
+        "Claude Code, Copilot 등 주요 11개 에이전트와 즉시 호환",
+        "데이터 외부 유출 없는 100% 로컬 환경 보장"
       ],
       "tags": [
         "LLM-Agent",
         "Context-Optimization",
-        "SQLite",
         "Zero-Telemetry"
       ],
       "report": {
-        "overview": "에이전트가 실행한 툴의 방대한 출력을 격리하고 로컬 데이터베이스에 저장하여 컨텍스트 윈도우 오버플로우와 비용 폭탄을 원천 차단합니다.",
-        "background": "코딩 에이전트가 파일 검색이나 빌드 로그 등의 긴 출력을 컨텍스트에 그대로 포함시키면서 토큰 한도 초과와 성능 저하 현상이 빈번하게 발생했습니다.",
+        "overview": "에이전트의 작업 로그를 컨텍스트에서 분리하여 토큰 소모를 99% 절감하는 로컬 컨텍스트 최적화 솔루션입니다.",
+        "background": "에이전트가 도구 실행 결과를 컨텍스트에 모두 포함하면서 발생하는 토큰 낭비와 컨텍스트 오염 문제를 해결하기 위해 등장했습니다.",
         "architecture": [
-          "샌드박스 환경 및 SQLite FTS5 기반 초고속 로컬 전문 검색(Full-Text Search)",
-          "에이전트 통신 가로채기를 통한 컨텍스트 페이로드 최적화 (99% 바이트 감소)",
-          "독립형 로컬 플러그인 아키텍처로 외부 서버 전송 제로"
+          "로컬 SQLite 기반의 FTS5 검색 엔진 활용",
+          "에이전트 컨텍스트 윈도우와 도구 출력물 간의 물리적 격리",
+          "데이터 로컬 저장 및 원격 텔레메트리 제로 정책"
         ],
         "useCases": [
-          "대규모 코드베이스에서 AI 코딩 에이전트를 빈번하게 사용하여 토큰 비용이 부담되는 개발자",
-          "보안 규정상 외부로 소스코드 및 로그 데이터 유출이 불가능한 엔터프라이즈 환경"
+          "대규모 코드베이스를 다루는 AI 에이전트 사용자",
+          "API 호출 비용 최적화가 필요한 기업용 에이전트 환경"
         ],
         "quickStart": {
           "installCommand": "npm install -g context-mode",
-          "codeSnippet": "// 플러그인 설정 및 에이전트 연동\nimport { activateContextMode } from 'context-mode';\nactivateContextMode({ sandbox: true, fts5: 'local' });",
-          "language": "typescript"
+          "codeSnippet": "context-mode --init --agent claude-code",
+          "language": "bash"
         },
         "prosCons": {
           "strengths": [
-            "토큰 사용량을 극적으로 줄여 API 비용 절감 및 속도 향상",
-            "완벽한 로컬 처리로 사내 보안 정책 준수 용이"
+            "압도적인 토큰 비용 절감",
+            "개인정보 보호를 위한 로컬 우선 설계"
           ],
           "considerations": [
-            "지원하는 에이전트 클라이언트별 설치 및 설정 방식을 사전에 확인 필요"
+            "로컬 저장소 관리를 위한 초기 설정 필요"
+          ]
+        }
+      }
+    },
+    {
+      "id": "MengTo/Skills",
+      "owner": "MengTo",
+      "repo": "Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "stars": 14152,
+      "forks": 1466,
+      "starsPeriod": 5758,
+      "since": "monthly",
+      "summaryKo": "디자이너와 개발자가 AI 에이전트를 활용해 고품질 UI/UX를 구현할 수 있도록 돕는 실무 중심의 에이전트 스킬셋 라이브러리입니다.",
+      "keyFeaturesKo": [
+        "3D 인터랙션 및 복잡한 애니메이션 구현을 위한 프롬프트 스킬 제공",
+        "Cursor, Claude 등 최신 AI 코딩 도구에 최적화된 가이드",
+        "실제 프로덕션 환경에서 검증된 디자인 시스템 패턴"
+      ],
+      "tags": [
+        "AI-Design",
+        "UI-UX",
+        "Agent-Skills"
+      ],
+      "report": {
+        "overview": "AI 에이전트에게 특정 디자인 패턴과 인터랙션을 학습시키기 위한 오픈소스 스킬셋 모음입니다.",
+        "background": "AI가 코드를 생성할 때 디자인 의도를 정확히 반영하지 못하는 한계를 극복하고, 고도화된 UI 구현을 돕기 위해 제작되었습니다.",
+        "architecture": [
+          "SKILL.md 기반의 모듈형 프롬프트 구조",
+          "Three.js 및 최신 웹 기술 스택과 연동되는 에이전트 지침",
+          "반복 가능한 디자인 컴포넌트 패턴화"
+        ],
+        "useCases": [
+          "AI를 활용해 인터랙티브 웹사이트를 제작하는 디자이너",
+          "프론트엔드 개발 생산성을 높이고자 하는 팀"
+        ],
+        "quickStart": {
+          "installCommand": "git clone https://github.com/MengTo/Skills",
+          "codeSnippet": "Provide SKILL.md to your agent: /use ./agent-skills/web-design/rain-on-controls/SKILL.md",
+          "language": "bash"
+        },
+        "prosCons": {
+          "strengths": [
+            "실무 디자인 패턴의 즉각적 적용",
+            "학습 곡선이 낮은 직관적 구조"
+          ],
+          "considerations": [
+            "사용하는 AI 모델의 성능에 따라 결과물 차이 발생"
           ]
         }
       }
@@ -2068,97 +2039,45 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 87655,
-      "forks": 7795,
+      "stars": 87789,
+      "forks": 7804,
       "starsPeriod": 13118,
       "since": "monthly",
-      "summaryKo": "편집자가 아닌 실제 대중의 목소리를 반영하는 에이전틱 소셜 검색 엔진으로, Reddit, X, 유튜브 등 15개 이상의 플랫폼에서 최신 트렌드와 이슈를 정밀 리서치합니다.",
+      "summaryKo": "Reddit, X, YouTube 등 15개 이상의 소셜 플랫폼을 실시간으로 검색하여 최신 트렌드와 여론을 분석하는 에이전트용 소셜 검색 엔진입니다.",
       "keyFeaturesKo": [
-        "Reddit, X, TikTok, Polymarket 등 15개 이상의 실시간 소셜 소스 통합 검색",
-        "AI 에이전트 스킬 형태로 동작하여 자연어 질의만으로 심층 소셜 리서치 수행",
-        "기존 검색 엔진이 놓치는 실사용자의 날것 그대로의 여론과 트렌드 분석"
+        "다양한 소셜 미디어 소스를 통합한 에이전트 전용 검색 스킬",
+        "최신 데이터 기반의 의사결정을 지원하는 에이전트 워크플로우",
+        "다국어 지원 및 확장 가능한 데이터 소스 아키텍처"
       ],
       "tags": [
-        "LLM-Agent",
         "Social-Search",
-        "Research-Automation",
-        "Python"
+        "Agentic-Workflow",
+        "Data-Mining"
       ],
       "report": {
-        "overview": "전통적인 검색 엔진의 SEO 중심 결과를 넘어, 소셜 미디어의 실시간 반응과 여론을 AI 에이전트가 직접 수집하고 분석하는 에이전틱 소셜 검색 스킬입니다.",
-        "background": "최신 기술 트렌드나 제품 피드백을 조사할 때 기존 검색 결과는 광고와 오래된 문서로 오염되어 있어 실제 대중의 반응을 파악하기 어려웠습니다.",
+        "overview": "AI 에이전트가 실시간 소셜 데이터를 탐색하고 분석할 수 있게 해주는 에이전트용 검색 엔진 스킬입니다.",
+        "background": "기존 검색 엔진이 정적인 웹 정보에 치중되어 있어, 실시간으로 변화하는 소셜 미디어의 여론과 트렌드를 파악하기 어렵다는 점에 착안했습니다.",
         "architecture": [
-          "다중 플랫폼(Reddit, X, YouTube 등) API 및 스크래핑 파이프라인 통합",
-          "AI 에이전트의 판단 로직과 결합된 동적 검색 쿼리 생성 엔진",
-          "시계열 데이터 필터링을 통한 최근 30일 핵심 이슈 집중 추출"
+          "멀티 소스 데이터 통합 파이프라인",
+          "에이전트가 직접 호출 가능한 API 기반 검색 인터페이스",
+          "최근 30일 데이터에 최적화된 인덱싱 전략"
         ],
         "useCases": [
-          "신규 제품 출시 전 시장 반응 및 커뮤니티 여론을 분석하려는 프로덕트 매니저(PM)",
-          "최신 기술이나 오픈소스 트렌드를 빠르게 파악해야 하는 테크 리서처"
+          "시장 조사 및 실시간 트렌드 분석이 필요한 마케터",
+          "소셜 데이터를 기반으로 의사결정을 내리는 AI 에이전트 개발자"
         ],
         "quickStart": {
-          "installCommand": "pip install last30days-skill",
-          "codeSnippet": "from last30days import SocialSearchAgent\n\nagent = SocialSearchAgent()\nresults = agent.research(\"best vector databases 2026\", days=30)\nprint(results.summary())",
-          "language": "python"
+          "installCommand": "npm install -g last30days-skill",
+          "codeSnippet": "agent.search('latest AI trends on Reddit and X', { timeframe: '30d' });",
+          "language": "javascript"
         },
         "prosCons": {
           "strengths": [
-            "광고 없는 실제 사용자들의 생생한 의견과 토론 내용을 한 번에 취합 가능",
-            "AI 에이전트 워크플로우에 즉시 탑재 가능한 모듈형 스킬 구조"
+            "광범위한 소셜 데이터 접근성",
+            "실시간성 확보"
           ],
           "considerations": [
-            "대상 소셜 플랫폼의 정책 변화나 API 제한에 따른 주기적 업데이트 필요"
-          ]
-        }
-      }
-    },
-    {
-      "id": "elementalsouls/Claude-BugHunter",
-      "owner": "elementalsouls",
-      "repo": "Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "language": "Python",
-      "stars": 40964,
-      "forks": 3540,
-      "starsPeriod": 18972,
-      "since": "monthly",
-      "summaryKo": "Claude Code를 위한 종합 버그 헌팅 및 레드팀 스킬 번들로, 24개 취약점 클래스와 681개의 실제 공개 리포트 패턴을 활용해 고도화된 보안 진단을 수행합니다.",
-      "keyFeaturesKo": [
-        "88개의 전문 보안 진단 스킬 및 17개의 슬래시 명령어 내장",
-        "24개 핵심 취약점 클래스에 걸친 681개의 검증된 취약점 패턴 탑재",
-        "Burp MCP 통합 및 엔터프라이즈 인프라 공격 매트릭스 지원"
-      ],
-      "tags": [
-        "Security",
-        "Bug-Bounty",
-        "Red-Team",
-        "Claude-Code"
-      ],
-      "report": {
-        "overview": "실무 보안 전문가와 버그 헌터들을 위해 설계된 Claude Code 전용 확장 스킬셋으로, 자동화된 취약점 분석과 페네트레이션 테스트를 지원합니다.",
-        "background": "AI 코딩 도구는 일반적인 개발 생산성 향상에 초점이 맞춰져 있어, 심층적인 보안 취약점 진단이나 레드팀 공격 시나리오 수행에는 전문 지식이 부족했습니다.",
-        "architecture": [
-          "모듈형 보안 스킬 번들 및 퀵 슬래시 커맨드 아키텍처",
-          "공개된 취약점 리포트 기반의 패턴 매칭 및 인용 시스템",
-          "Burp Suite 및 주요 인프라 진단 툴과의 MCP 프로토콜 연동"
-        ],
-        "useCases": [
-          "웹 애플리케이션 및 API 보안성을 강화하려는 시큐리티 엔지니어",
-          "버그 바운티 및 모의 해킹(Red-Team) 업무를 자동화하려는 보안 컨설턴트"
-        ],
-        "quickStart": {
-          "installCommand": "git clone https://github.com/elementalsouls/Claude-BugHunter.git ~/.claude/skills/bughunter",
-          "codeSnippet": "# Claude Code 환경에서 슬래시 커맨드 호출\n/bughunter-scan --target ./src --profile owasp-top10",
-          "language": "bash"
-        },
-        "prosCons": {
-          "strengths": [
-            "방대한 실제 취약점 패턴을 바탕으로 한 정밀한 진단 능력",
-            "Claude Code 인터페이스 내에서 원스톱으로 보안 감사 수행 가능"
-          ],
-          "considerations": [
-            "강력한 공격 패턴을 포함하므로 승인된 환경 및 윤리적 목적(Authorized Testing)으로만 사용해야 함"
+            "각 플랫폼의 API 정책 변경에 따른 유지보수 필요"
           ]
         }
       }
@@ -2170,47 +2089,45 @@
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
-      "stars": 78074,
-      "forks": 3252,
+      "stars": 79630,
+      "forks": 3321,
       "starsPeriod": 47045,
       "since": "monthly",
-      "summaryKo": "모바일 기기에서 딥시크(DeepSeek) 및 클로드 코드(Claude Code) 등 강력한 AI 코딩 에이전트를 직접 구동하고 원격으로 PC를 제어할 수 있는 크로스플랫폼 클라이언트입니다.",
+      "summaryKo": "모바일 기기에서 강력한 AI 코딩 에이전트를 구동하고, 원격으로 데스크톱 환경을 제어할 수 있게 해주는 크로스 플랫폼 클라이언트입니다.",
       "keyFeaturesKo": [
-        "Android, iOS, HarmonyOS, Windows, macOS, Linux 전 플랫폼 지원",
-        "모바일本机(로컬) 실행 및 원격 PC 제어 기능의 유기적 결합",
-        "다양한 AI 코딩 에이전트(DeepSeek Harness, Claude Code 등) 통합 인터페이스",
-        "직관적인 UI와 뛰어난 모바일 사용성 제공"
+        "Android, iOS, HarmonyOS 등 모바일 환경 완벽 지원",
+        "데스크톱 에이전트와 모바일 간의 원격 제어 및 동기화",
+        "DeepSeek Harness 등 최신 에이전트 프레임워크 통합"
       ],
       "tags": [
-        "LLM-Agent",
-        "Cross-Platform",
-        "Dart",
-        "Mobile-Client"
+        "Mobile-Agent",
+        "Remote-Control",
+        "Cross-Platform"
       ],
       "report": {
-        "overview": "다양한 고성능 AI 코딩 에이전트를 모바일과 데스크톱 어디서나 포켓 사이즈로 다룰 수 있게 해주는 혁신적인 멀티플랫폼 클라이언트입니다.",
-        "background": "PC 환경에 국한되던 AI 코딩 에이전트 활용도를 모바일 기기로 확장하여 언제 어디서나 개발 작업을 모니터링하고 제어할 필요성에서 출발했습니다.",
+        "overview": "언제 어디서나 모바일 기기를 통해 AI 코딩 에이전트를 관리하고 제어할 수 있는 통합 클라이언트입니다.",
+        "background": "AI 에이전트가 데스크톱 환경에 종속되어 있어 이동 중 작업이 불가능했던 제약을 해결하기 위해 개발되었습니다.",
         "architecture": [
-          "Dart 기반의 고성능 크로스플랫폼 UI 및 렌더링 엔진",
-          "로컬 모바일 에이전트 구동 및 원격 PC 브릿지 통신 프로토콜",
-          "확장 가능한 에이전트 어댑터 패턴 적용"
+          "모바일-데스크톱 간 실시간 통신 프로토콜",
+          "경량화된 에이전트 런타임 엔진",
+          "다양한 OS를 지원하는 Dart 기반 크로스 플랫폼 아키텍처"
         ],
         "useCases": [
-          "이동 중에도 모바일로 AI 에이전트의 작업 상태를 확인하고 제어하려는 개발자",
-          "다양한 운영체제 간에 일관된 AI 코딩 보조 도구 인터페이스가 필요한 팀"
+          "이동 중에도 코드 리뷰나 에이전트 작업을 확인해야 하는 개발자",
+          "모바일 기기를 AI 에이전트의 컨트롤러로 활용하려는 사용자"
         ],
         "quickStart": {
-          "installCommand": "git clone https://github.com/ccch1mneyyy/dsh-go.git && cd dsh-go && flutter pub get",
-          "codeSnippet": "import 'package:dsh_go/agent.dart';\n\nvoid main() async {\n  final agent = AgentClient(model: 'DeepSeek');\n  await agent.connectRemotePC('ws://localhost:8080');\n}",
-          "language": "dart"
+          "installCommand": "Download from GitHub Releases (APK/IPA)",
+          "codeSnippet": "dsh-go connect --host <your-desktop-ip>",
+          "language": "bash"
         },
         "prosCons": {
           "strengths": [
-            "모바일을 포함한 모든 주요 OS를 완벽히 지원하는 뛰어난 범용성",
-            "모바일 기기에서 PC의 AI 에이전트를 원격 핸들링하는 강력한 편의성"
+            "압도적인 휴대성",
+            "원격 제어의 편의성"
           ],
           "considerations": [
-            "원격 연결 시 네트워크 보안 및 방화벽 설정 고려 필요"
+            "네트워크 환경에 따른 지연 시간 발생 가능성"
           ]
         }
       }
@@ -2222,46 +2139,45 @@
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 27800,
-      "forks": 3040,
+      "stars": 27910,
+      "forks": 3053,
       "starsPeriod": 8439,
       "since": "monthly",
-      "summaryKo": "Cursor 에디터를 위한 공식 플러그인 규격 및 리포지토리로, 코드 리뷰, 지속적 학습, 병렬 서브에이전트 오케스트레이션 등 고급 개발 워크플로우를 확장합니다.",
+      "summaryKo": "Cursor 에디터의 기능을 확장하고 팀 협업 및 자동화 워크플로우를 최적화하는 공식 플러그인 생태계입니다.",
       "keyFeaturesKo": [
-        "`.cursor-plugin/plugin.json` 매니페스트 기반의 표준화된 플러그인 아키텍처",
-        "AGENTS.md 기반의 점진적 트랜스크립트 메모리 업데이트 (Continual Learning)",
-        "초고강도 코드 품질 검증 및 병렬 서브에이전트 기반의 테모핵폭탄급 브랜치 리뷰 제공"
+        "CI/CD, 코드 리뷰, 보안 감사를 자동화하는 전문 플러그인",
+        "Cursor 에디터와 긴밀하게 통합된 표준화된 플러그인 명세",
+        "지속적 학습 및 팀 워크플로우 최적화 도구 제공"
       ],
       "tags": [
-        "Cursor",
-        "IDE-Plugins",
-        "AI-Workflow",
-        "TypeScript"
+        "Cursor-Plugin",
+        "DevOps",
+        "Automation"
       ],
       "report": {
-        "overview": "Cursor 에디터 생태계를 확장하여 팀 협업, 코드 품질 감사, 반복적 AI 자가 학습 루프 등의 전문적인 개발자 워크플로우를 제공하는 공식 플러그인 모음입니다.",
-        "background": "개별 AI 에디터 사용 시 개발자마다 워크플로우가 제각각이고, 프로젝트 전반의 지속적인 학습과 엄격한 코드 리뷰 자동화 체계를 구축하기가 까다로웠습니다.",
+        "overview": "Cursor 에디터의 생산성을 극대화하기 위한 공식 플러그인 및 명세 저장소입니다.",
+        "background": "개발 환경마다 파편화된 워크플로우를 Cursor 에디터 내에서 표준화하고 자동화하기 위해 구축되었습니다.",
         "architecture": [
-          "독립형 디렉토리 구조 및 명확한 플러그인 메타데이터(plugin.json) 규격",
-          "멀티 에이전트 오케스트레이션을 활용한 병렬 코드 감사 시스템",
-          "점진적 메모리 동기화를 통한 AI 컨텍스트 지속성 유지"
+          "독립적인 디렉토리 구조의 플러그인 아키텍처",
+          "plugin.json 기반의 표준화된 매니페스트",
+          "에이전트 간 협업을 위한 오케스트레이션 레이어"
         ],
         "useCases": [
-          "Cursor 에디터를 주력으로 사용하며 팀 단위의 표준화된 AI 코딩 워크플로우를 도입하려는 팀",
-          "강력한 코드 리뷰 및 품질 검증 자동화를 원하는 테크 리드"
+          "Cursor를 주력 IDE로 사용하는 개발 팀",
+          "코드 품질 관리 및 자동화된 배포 프로세스를 구축하려는 팀"
         ],
         "quickStart": {
-          "installCommand": "cursor plugin install thermos",
-          "codeSnippet": "// .cursor-plugin/plugin.json 예시\n{\n  \"name\": \"thermos\",\n  \"version\": \"1.0.0\",\n  \"category\": \"Developer Tools\"\n}",
-          "language": "json"
+          "installCommand": "cursor --install-plugin <plugin-name>",
+          "codeSnippet": "npx @cursor/create-plugin my-new-plugin",
+          "language": "bash"
         },
         "prosCons": {
           "strengths": [
-            "Cursor 공식 스펙을 따르므로 안정적인 호환성과 높은 완성도 보장",
-            "학습, 리뷰, CI 연동 등 실무에 즉시 투입 가능한 실용적인 플러그인 집합"
+            "공식 지원의 안정성",
+            "높은 확장성"
           ],
           "considerations": [
-            "Cursor 에디터 환경에 종속적이므로 타 IDE 사용자에게는 활용이 제한됨"
+            "Cursor 에디터 환경에 종속적임"
           ]
         }
       }
@@ -2273,46 +2189,45 @@
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 26146,
-      "forks": 1717,
+      "stars": 26583,
+      "forks": 1742,
       "starsPeriod": 10163,
       "since": "monthly",
-      "summaryKo": "LLM이 생성하는 UI 컴포넌트의 파편화를 해결하고, 프레임워크에 구애받지 않고 동작하는 생성형 UI(Generative UI)의 표준 오픈 스펙을 제공합니다.",
+      "summaryKo": "생성형 AI가 UI를 즉석에서 설계하고 렌더링할 수 있도록 표준화된 인터페이스를 제공하여, 프론트엔드 개발의 생산성을 극대화합니다.",
       "keyFeaturesKo": [
-        "특정 프레임워크에 종속되지 않는 완전한 프레임워크 애그노스틱(Framework-Agnostic) 설계",
-        "LLM 출력을 동적 인터페이스로 실시간 변환하는 풀스택 표준 스펙",
-        "활발한 생태계와 개발자 커뮤니티 지원 (Buildathon 및 Trendshift 상위 랭크)"
+        "프레임워크에 구애받지 않는(Framework-agnostic) 범용 UI 생성 표준",
+        "LLM과 직접 연동하여 자연어 기반의 실시간 UI 컴포넌트 생성",
+        "풀스택 환경을 지원하여 프로토타이핑부터 실제 구현까지의 시간 단축"
       ],
       "tags": [
-        "TypeScript",
         "Generative-UI",
         "LLM-Agent",
-        "Full-Stack"
+        "Frontend-Automation"
       ],
       "report": {
-        "overview": "생성형 AI가 텍스트 응답을 넘어 웹 인터페이스 컴포넌트를 즉석에서 렌더링하고 제어할 수 있도록 정의한 오픈 스펙 풀스택 라이브러리입니다.",
-        "background": "AI 애플리케이션마다 각기 다른 방식으로 UI를 생성하여 재사용성과 상호운용성이 떨어지는 한계를 극복하고, 생성형 UI를 위한 통일된 표준을 확립하고자 개발되었습니다.",
+        "overview": "생성형 AI를 활용해 UI를 즉시 설계하고 구현할 수 있게 돕는 오픈 표준 플랫폼입니다.",
+        "background": "기존의 UI 개발은 기획부터 코드 구현까지 긴 시간이 소요되며, AI가 생성한 UI 코드를 실제 프로젝트에 통합하는 과정에서 발생하는 파편화 문제를 해결하고자 등장했습니다.",
         "architecture": [
-          "LLM 출력 스트림을 구조화된 UI 컴포넌트 트리로 변환하는 파서 엔진",
-          "React, Vue 등 프론트엔드 프레임워크와 독립적으로 동작하는 렌더러 아키텍처",
-          "실시간 인터랙션과 상태관리를 지원하는 풀스택 데이터 흐름"
+          "LLM 출력을 즉시 렌더링 가능한 컴포넌트 트리로 변환하는 런타임 엔진",
+          "다양한 프레임워크와 호환되는 추상화된 UI 컴포넌트 표준",
+          "실시간 피드백 루프를 통한 UI 수정 및 최적화 프로세스"
         ],
         "useCases": [
-          "사용자 맞춤형 대화형 AI 인터페이스 및 동적 대시보드 구축",
-          "AI 에이전트가 결과를 시각적 컴포넌트로 즉시 그려주는 서비스 개발"
+          "빠른 프로토타이핑이 필요한 스타트업의 MVP 개발",
+          "AI 기반의 동적 대시보드 및 사용자 맞춤형 인터페이스 구축"
         ],
         "quickStart": {
-          "installCommand": "npm install @thesysdev/openui",
-          "codeSnippet": "import { OpenUIProvider, GenerativeView } from '@thesysdev/openui';\n\nexport default function App() {\n  return (\n    <OpenUIProvider>\n      <GenerativeView prompt=\"Show user analytics chart\" />\n    </OpenUIProvider>\n  );\n}",
+          "installCommand": "npm install @openui/core",
+          "codeSnippet": "import { OpenUI } from '@openui/core';\nconst ui = new OpenUI();\nui.render('Create a login form with email and password fields');",
           "language": "typescript"
         },
         "prosCons": {
           "strengths": [
-            "특정 UI 프레임워크에 얽매이지 않고 생성형 UI 도입 가능",
-            "급성장하는 AI 에이전트 UX 생태계의 표준 제시"
+            "UI 개발 속도의 비약적 향상",
+            "AI와 개발자 간의 원활한 협업 환경 제공"
           ],
           "considerations": [
-            "초기 도입 시 커스텀 컴포넌트 스펙 및 렌더링 규칙 정의 필요"
+            "생성된 UI의 디자인 시스템 일관성 유지 필요"
           ]
         }
       }
@@ -2324,97 +2239,96 @@
       "url": "https://github.com/wondelai/skills",
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
-      "stars": 4020,
-      "forks": 393,
+      "stars": 4085,
+      "forks": 399,
       "starsPeriod": 1155,
       "since": "monthly",
-      "summaryKo": "베스트셀러 도서와 검증된 업계 프레임워크를 AI 에이전트에 이식하여 비즈니스, 마케팅, UX, 코딩 문제를 체계적으로 해결하는 67개의 에이전트 스킬 컬렉션입니다.",
+      "summaryKo": "비즈니스, 디자인, 코드 품질 개선 등 검증된 베스트셀러 도서의 방법론을 AI 에이전트가 수행할 수 있도록 구조화한 메타 스킬셋입니다.",
       "keyFeaturesKo": [
-        "JTBD, Refactoring UI, Mom Test 등 유명 도서 기반의 52개 전문가 프레임워크",
-        "프로젝트 루트의 `docs/` 폴더에 세션 간 유지되는 상태를 저장하며 단계별 가이드 제공",
-        "0부터 10까지 산출물을 평가하고 반복 개선하는 `hillclimb` 메타스킬 탑재"
+        "67개의 비즈니스 및 기술 프레임워크 기반 에이전트 스킬",
+        "단계별 가이드 프로젝트를 통한 문제 해결 프로세스 자동화",
+        "Hillclimb 알고리즘을 통한 결과물 반복 개선 및 최적화"
       ],
       "tags": [
-        "Agent-Skills",
-        "Best-Practices",
-        "Product-Strategy",
-        "UX-Design"
+        "Methodology",
+        "Business-Logic",
+        "Agent-Optimization"
       ],
       "report": {
-        "overview": "단순한 코드 생성을 넘어 비즈니스 전략, UX 디자인, 아키텍처 설계 등 검증된 도서의 방법론을 AI 에이전트가 실행하도록 만드는 고품질 스킬 패키지입니다.",
-        "background": "AI 에이전트에게 일반적인 지시를 내리면 모호한 답변이나 주관적인 결과물이 나와 실제 비즈니스나 프로덕트 개발에 적용하기 어려운 한계가 있었습니다.",
+        "overview": "검증된 비즈니스 및 기술 방법론을 AI 에이전트가 실행 가능한 형태로 변환한 지식 기반 스킬셋입니다.",
+        "background": "AI 에이전트가 단순히 코드를 작성하는 것을 넘어, 비즈니스 전략이나 디자인 원칙을 이해하고 적용할 수 있도록 하기 위해 제작되었습니다.",
         "architecture": [
-          "agent-plugins.org 표준을 준수하는 모듈형 에이전트 플러그인 구조",
-          "단계별 질문을 던지고 프로젝트 디렉토리에 상태를 기록하는 인터랙티브 여정(Guided Journey) 모델",
-          "결과물을 다각도로 채점하고 반복 최적화하는 힐클라임(Hillclimb) 루프"
+          "프레임워크 기반의 단계별 의사결정 트리",
+          "프로젝트 상태 유지를 위한 로컬 docs 폴더 연동",
+          "결과물 점수화 및 반복 개선(Hillclimb) 루프"
         ],
         "useCases": [
-          "스타트업 제품 기획 단계에서 검증된 프레임워크(Mom Test, JTBD)를 적용하려는 창업자 및 PM",
-          "코드 리팩토링 및 기술 부채 제거를 체계적인 디자인 가이드에 따라 수행하고 싶은 개발자"
+          "기술 부채 해결 및 코드 아키텍처 개선이 필요한 팀",
+          "비즈니스 전략 수립부터 구현까지 AI의 도움을 받고자 하는 기획자"
         ],
         "quickStart": {
           "installCommand": "/plugin marketplace add wondelai/skills",
-          "codeSnippet": "# Claude Code 마켓플레이스를 통한 플러그인 설치\n/plugin install product-strategy@wondelai-skills\n/plugin install ux-design@wondelai-skills",
+          "codeSnippet": "/plugin install product-strategy@wondelai-skills",
           "language": "bash"
         },
         "prosCons": {
           "strengths": [
-            "검증된 인문/비즈니스/엔지니어링 서적의 방법론을 AI 실무에 곧바로 적용 가능",
-            "세션을 넘나들며 프로젝트 상태를 기억하는 지속성 제공"
+            "검증된 방법론의 즉각적 적용",
+            "지속적인 결과물 개선 루프"
           ],
           "considerations": [
-            "다양한 프레임워크와 단계별 질문 과정이 포함되어 있어 초기 학습 곡선이 존재함"
+            "복잡한 프레임워크 이해를 위한 초기 학습 필요"
           ]
         }
       }
     },
     {
-      "id": "google-labs-code/stitch-skills",
-      "owner": "google-labs-code",
-      "repo": "stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "stars": 19005,
-      "forks": 1656,
-      "starsPeriod": 6255,
+      "id": "elementalsouls/Claude-BugHunter",
+      "owner": "elementalsouls",
+      "repo": "Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars": 41028,
+      "forks": 3542,
+      "starsPeriod": 18972,
       "since": "monthly",
-      "summaryKo": "다양한 코딩 에이전트 간 호환성 부족과 설정 분산 문제를 해결하는 Google Stitch 오픈 표준 기반의 에이전트 스킬 및 플러그인 라이브러리입니다.",
+      "summaryKo": "보안 취약점 점검을 위한 복잡한 수동 작업을 Claude Code 기반의 자동화된 스킬 번들로 전환하여 레드팀 업무 효율을 극대화합니다. 681개의 검증된 리포트 패턴과 24개 취약점 클래스를 내장하여 실무 보안 분석의 표준화된 워크플로우를 제공합니다.",
       "keyFeaturesKo": [
-        "Agent Skills 오픈 표준을 준수하여 Antigravity, Claude Code, Cursor 등 주요 코딩 에이전트와 완벽 호환",
-        "Stitch MCP(Model Context Protocol) 서버와 연동하여 강력한 디자인 및 개발 기능 확장 지원",
-        "글로벌 설정 및 환경 변수를 통한 안전하고 유연한 API 키 관리 방식 제공"
+        "88개의 특화된 보안 스킬 및 17개의 슬래시 커맨드 지원",
+        "Burp Suite MCP 연동을 통한 실전 침투 테스트 환경 최적화",
+        "엔터프라이즈 인프라 및 ID 공격 매트릭스 기반의 체계적 분석"
       ],
       "tags": [
         "LLM-Agent",
-        "MCP",
-        "TypeScript",
-        "Developer-Tools"
+        "Cyber-Security",
+        "Red-Teaming",
+        "Automation"
       ],
       "report": {
-        "overview": "Google Stitch MCP 서버와 연동하여 다양한 AI 코딩 에이전트에 표준화된 디자인 및 코딩 스킬을 제공하는 플러그인 집합입니다.",
-        "background": "파편화된 AI 코딩 에이전트 환경에서 툴마다 설정을 따로 해야 하는 번거로움을 해결하고, 표준화된 프로토콜을 통해 에이전트의 확장성을 높이기 위해 등장했습니다.",
+        "overview": "Claude Code를 활용한 보안 취약점 진단 및 레드팀 업무 자동화 프레임워크입니다.",
+        "background": "기존 보안 점검은 수동 작업 비중이 높고 리포트 작성 및 취약점 분류가 파편화되어 있어, 이를 AI 에이전트로 표준화하고 자동화할 필요성이 대두되었습니다.",
         "architecture": [
-          "Agent Skills 오픈 표준 프로토콜 기반 런타임 연동",
-          "Stitch MCP 서버를 통한 외부 자원 및 기능 통합",
-          "글로벌 설정 파일(~/.gemini/config/mcp_config.json 등)을 통한 유연한 구성"
+          "Claude Code 스킬 시스템 기반의 모듈형 아키텍처",
+          "681개의 검증된 취약점 패턴 데이터베이스 탑재",
+          "Burp MCP를 통한 외부 보안 도구와의 실시간 데이터 연동"
         ],
         "useCases": [
-          "Claude Code, Cursor, GitHub Copilot 등 AI 코딩 에이전트를 적극 활용하는 개발 팀",
-          "Google Stitch의 디자인 시스템과 에이전트를 연동해 생산성을 극대화하고자 하는 프론트엔드/디자인 엔지니어"
+          "기업 보안 담당자의 정기적인 인프라 취약점 점검",
+          "버그 바운티 헌터의 공격 표면 분석 및 보고서 자동 생성"
         ],
         "quickStart": {
-          "installCommand": "claude mcp add --transport http stitch https://stitch.googleapis.com/mcp --header \"X-Goog-Api-Key: YOUR_API_KEY\" --scope user",
-          "codeSnippet": "{\n  \"mcpServers\": {\n    \"stitch\": {\n      \"serverUrl\": \"https://stitch.googleapis.com/mcp\",\n      \"headers\": {\n        \"X-Goog-Api-Key\": \"YOUR_STITCH_API_KEY\"\n      }\n    }\n  }\n}",
-          "language": "json"
+          "installCommand": "claude-code install elementalsouls/claude-bughunter",
+          "codeSnippet": "/hunt --target <url> --class injection --report-format json",
+          "language": "bash"
         },
         "prosCons": {
           "strengths": [
-            "다양한 에이전트 툴 생태계와의 높은 호환성",
-            "MCP 표준을 통한 깔끔하고 확장 가능한 아키텍처"
+            "보안 전문가의 노하우가 집약된 방대한 패턴 라이브러리",
+            "Claude Code 생태계와의 완벽한 통합"
           ],
           "considerations": [
-            "Stitch API 키 발급 및 MCP 서버 접근 권한 설정 선행 필요"
+            "AI 에이전트의 오탐(False Positive) 가능성에 대한 검증 필요"
           ]
         }
       }
@@ -2426,97 +2340,97 @@
       "url": "https://github.com/unslothai/unsloth",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 85242,
-      "forks": 7998,
+      "stars": 85313,
+      "forks": 8007,
       "starsPeriod": 5206,
       "since": "monthly",
-      "summaryKo": "고가의 클라우드 자원 없이도 로컬 환경에서 대형 언어 모델(LLM)과 확산 모델(Diffusion)을 쉽고 빠르게 구동 및 파인튜닝할 수 있는 데스크톱 애플리케이션입니다.",
+      "summaryKo": "LLM 및 확산 모델의 학습과 추론을 로컬 환경에서 극도로 최적화하여 메모리 사용량을 획기적으로 줄이고 학습 속도를 가속화합니다. 복잡한 설정 없이 데스크톱 앱 형태로 모델을 운용할 수 있는 혁신적인 로컬 AI 환경을 제공합니다.",
       "keyFeaturesKo": [
-        "운영체제별(Windows, macOS) 네이티브 데스크톱 앱 지원으로 복잡한 환경 설정 최소화",
-        "GGUF, MLX, Qwen, DeepSeek, Gemma, FLUX 등 최신 오픈소스 모델 광범위 지원",
-        "로컬 자원의 효율적 극대화를 통한 고성능 모델 학습 및 추론 가속"
+        "메모리 효율성을 극대화한 로컬 학습 및 추론 엔진",
+        "GGUF, MLX, Qwen4 등 최신 오픈 모델에 대한 폭넓은 호환성",
+        "데스크톱 앱 제공을 통한 개발자 접근성 및 사용 편의성 강화"
       ],
       "tags": [
-        "LLM",
-        "Fine-Tuning",
-        "Desktop-App",
-        "AI-Infrastructure"
+        "LLM-Training",
+        "Local-Inference",
+        "High-Performance",
+        "Optimization"
       ],
       "report": {
-        "overview": "복잡한 파이썬 환경 구축 없이 로컬 머신에서 LLM과 생성형 모델을 직접 구동하고 학습할 수 있는 혁신적인 데스크톱 솔루션입니다.",
-        "background": "로컬 환경에서 LLM을 학습하거나 실행할 때 겪는 높은 진입 장벽(의존성 충돌, 복잡한 CLI 설정, 하드웨어 최적화 부족)을 해결하기 위해 개발되었습니다.",
+        "overview": "로컬 환경에서 LLM을 학습하고 실행하기 위한 고성능 최적화 프레임워크 및 데스크톱 애플리케이션입니다.",
+        "background": "대규모 언어 모델의 학습은 고가의 GPU 자원을 요구하며 설정이 복잡하여, 일반 개발자가 로컬 환경에서 모델을 다루는 데 큰 진입장벽이 존재했습니다.",
         "architecture": [
-          "크로스 플랫폼(Windows x64/ARM64, macOS) 네이티브 런타임 아키텍처",
-          "다양한 모델 포맷(GGUF, MLX 등)을 아우르는 통합 추론 및 학습 엔진",
-          "하드웨어 리소스 최적화를 통한 로컬 가속 파이프라인"
+          "메모리 사용량을 최소화하는 커스텀 커널 최적화",
+          "연속 배치(Continuous Batching) 및 계층형 KV 캐싱 지원",
+          "Apple Silicon 및 Windows 환경에 최적화된 네이티브 런타임"
         ],
         "useCases": [
-          "클라우드 비용 부담 없이 로컬 PC에서 모델을 테스트하고 파인튜닝하려는 AI 연구원 및 개발자",
-          "보안상의 이유로 외부 서버로 데이터를 전송할 수 없는 온프레미스 AI 환경 구축 담당자"
+          "로컬 환경에서의 개인화된 LLM 파인튜닝",
+          "데이터 보안이 중요한 환경에서의 온프레미스 모델 추론"
         ],
         "quickStart": {
-          "installCommand": "curl -L -o Unsloth-Desktop.exe https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Windows.exe",
-          "codeSnippet": "# 유선형 UI 및 데스크톱 앱을 통해 원클릭으로 모델 다운로드 및 구동 가능",
+          "installCommand": "pip install unsloth",
+          "codeSnippet": "from unsloth import FastLanguageModel\nmodel, tokenizer = FastLanguageModel.from_pretrained('unsloth/llama-3-8b')",
           "language": "python"
         },
         "prosCons": {
           "strengths": [
-            "직관적인 UI를 통한 손쉬운 로컬 LLM 관리 및 학습",
-            "최신 모델(DeepSeek, Qwen 등)에 대한 빠른 대응 속도"
+            "압도적인 학습 속도 및 메모리 절감",
+            "사용자 친화적인 데스크톱 UI 제공"
           ],
           "considerations": [
-            "원활한 모델 구동을 위해 고성능 GPU 또는 Apple Silicon 등 충분한 로컬 하드웨어 사양 필수"
+            "특정 하드웨어 아키텍처에 최적화되어 있어 범용성 확인 필요"
           ]
         }
       }
     },
     {
-      "id": "pingdotgg/t3code",
-      "owner": "pingdotgg",
-      "repo": "t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "language": "TypeScript",
-      "stars": 112439,
-      "forks": 18519,
-      "starsPeriod": 34030,
+      "id": "zhouxiaoka/autoclip",
+      "owner": "zhouxiaoka",
+      "repo": "autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 25199,
+      "forks": 3098,
+      "starsPeriod": 8714,
       "since": "monthly",
-      "summaryKo": "데스크톱에서 실행 중인 Claude Code, Codex 등 다양한 코딩 에이전트를 모바일과 웹에서 원격으로 제어하고 모니터링할 수 있는 오픈소스 컨트롤 플레인입니다.",
+      "summaryKo": "긴 영상을 자동으로 분석하여 바이럴 쇼츠로 변환하는 로컬 우선 AI 영상 편집 도구로, 구독료 없이 MCP를 통해 AI 에이전트와 연동 가능한 오픈소스 대안입니다. 영상 리프레이밍부터 자막, 썸네일 생성까지 원클릭으로 처리합니다.",
       "keyFeaturesKo": [
-        "토큰 재판매 없이 사용자가 보유한 기존 구독 및 에이전트 세션 그대로 활용",
-        "iOS, Android, Web 앱을 통해 언제 어디서나 에이전트의 터미널 명령어 승인 가능",
-        "Claude Code, Codex, GitHub Copilot 등 모든 ACP 호환 에이전트 통합 제어"
+        "로컬 환경에서 구동되는 프라이버시 중심의 영상 처리",
+        "MCP(Model Context Protocol) 지원으로 AI 에이전트와 워크플로우 통합",
+        "멀티 플랫폼(TikTok, Reels, Shorts) 최적화 자동 편집 기능"
       ],
       "tags": [
-        "LLM-Agent",
-        "Control-Plane",
-        "TypeScript",
-        "Remote-Dev"
+        "AI-Video",
+        "Local-First",
+        "MCP",
+        "Automation"
       ],
       "report": {
-        "overview": "로컬 PC에서 동작하는 AI 코딩 에이전트들을 하나의 인터페이스로 통합하고 모바일 원격 승인을 지원하는 컨트롤 플레인입니다.",
-        "background": "AI 코딩 에이전트가 장시간 실행되는 동안 개발자가 PC 앞에 붙어 있어야 하거나, 여러 에이전트의 세션을 동시에 관리하기 불편했던 공간적 제약을 해결합니다.",
+        "overview": "긴 영상을 짧은 클립으로 자동 변환하는 로컬 기반의 오픈소스 AI 영상 편집 솔루션입니다.",
+        "background": "기존의 영상 편집 서비스들은 높은 구독료와 클라우드 업로드 기반의 보안 우려가 있어, 로컬 환경에서 무료로 사용할 수 있는 강력한 대안이 필요했습니다.",
         "architecture": [
-          "로컬 에이전트 프로세스와 실시간 통신하는 경량 데스크톱 데몬",
-          "안전한 종단간 통신을 통한 모바일-PC 크로스 플랫폼 제어 인터페이스",
-          "표준 ACP(Agent Client Protocol) 기반의 범용 에이전트 어댑터 구조"
+          "Tauri 기반의 경량 데스크톱 아키텍처",
+          "AI 에이전트 연동을 위한 MCP 서버 내장",
+          "스마트 리프레이밍 및 자동 자막 생성 엔진"
         ],
         "useCases": [
-          "외출 중이나 이동 중에 모바일로 AI 코딩 에이전트의 작업을 승인·모니터링하려는 개발자",
-          "다양한 AI 코딩 도구를 하나의 대시보드에서 통합 관리하려는 엔지니어"
+          "팟캐스트 및 인터뷰 영상의 쇼츠 콘텐츠 자동화",
+          "게임 스트리밍 하이라이트 추출 및 배포"
         ],
         "quickStart": {
-          "installCommand": "brew install --cask t3code",
-          "codeSnippet": "# 데스크톱 앱 실행 후 페어링 코드를 모바일 앱에 입력\nt3code start",
+          "installCommand": "brew install --cask autoclip",
+          "codeSnippet": "autoclip --input video.mp4 --platform tiktok --auto-cover",
           "language": "bash"
         },
         "prosCons": {
           "strengths": [
-            "기존에 구독 중인 AI 계정 및 에이전트를 그대로 연동 가능",
-            "모바일 기기를 통한 뛰어난 접근성과 실시간 작업 승인 편의성"
+            "구독료 없는 완전 무료 오픈소스",
+            "로컬 처리로 인한 데이터 보안성"
           ],
           "considerations": [
-            "로컬 머신이 켜져 있어야 하며 원격 연결을 위한 네트워크 환경 설정 필요"
+            "로컬 GPU 성능에 따른 영상 렌더링 속도 차이"
           ]
         }
       }
@@ -2528,46 +2442,96 @@
       "url": "https://github.com/jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
-      "stars": 26320,
-      "forks": 2542,
+      "stars": 26347,
+      "forks": 2543,
       "starsPeriod": 2440,
       "since": "monthly",
-      "summaryKo": "Apple Silicon 환경에서 고질적인 LLM 추론 속도 저하와 메모리 비효율 문제를 해결하는 메뉴바 기반의 고성능 연속 배치 및 KV 캐싱 추론 서버입니다.",
+      "summaryKo": "Apple Silicon 환경에 최적화된 LLM 추론 서버로, 메뉴 바에서 직접 관리하며 연속 배치와 SSD 캐싱을 통해 로컬 추론 성능을 극대화합니다. 맥 사용자에게 최상의 로컬 AI 경험을 제공하는 고성능 엔진입니다.",
       "keyFeaturesKo": [
-        "Apple Silicon 하드웨어에 최적화된 연속 배치(Continuous batching) 및 계층형 SSD 캐싱 지원",
-        "macOS 메뉴바를 통한 직관적인 서버 상태 모니터링 및 실시간 제어",
-        "Python 3.11~3.13 환경과 원활히 연동되는 가벼운 CLI 및 API 구성"
+        "Apple Silicon(M1/M2/M3) 하드웨어 가속 최적화",
+        "SSD 캐싱을 활용한 대규모 모델의 효율적인 메모리 관리",
+        "메뉴 바 기반의 직관적인 추론 서버 제어 및 모니터링"
       ],
       "tags": [
         "Apple-Silicon",
-        "Inference-Server",
-        "High-Performance",
-        "Python"
+        "LLM-Inference",
+        "Performance",
+        "macOS"
       ],
       "report": {
-        "overview": "Mac 환경에서도 대규모 언어 모델을 고효율로 서비스할 수 있도록 연속 배치와 캐싱 기법을 적용한 Apple Silicon 전용 LLM 추론 서버입니다.",
-        "background": "맥북 등 Apple Silicon 기기에서 로컬 LLM을 구동할 때 발생하는 처리량(Throughput) 한계와 메모리 병목 현상을 극복하기 위해 설계되었습니다.",
+        "overview": "Apple Silicon 맥에서 LLM 추론을 가속화하고 관리하는 고성능 로컬 서버 솔루션입니다.",
+        "background": "맥 환경에서 LLM을 실행할 때 메모리 부족 문제와 추론 속도 저하가 빈번하여, 이를 하드웨어 수준에서 최적화할 수 있는 전용 서버가 필요했습니다.",
         "architecture": [
-          "Apple Silicon 아키텍처에 맞춘 저수준 메모리 및 연산 최적화",
-          "메모리 효율을 극대화하는 계층형(Tiered) KV Caching 및 Continuous Batching 엔진",
-          "macOS 시스템 메뉴바와 직접 연동되는 경량 관리 데몬"
+          "연속 배치(Continuous Batching)를 통한 처리량 증대",
+          "계층형 KV 캐싱 및 SSD 스왑 최적화",
+          "macOS 메뉴 바와 통합된 경량 제어 인터페이스"
         ],
         "useCases": [
-          "Mac을 주력 개발 머신으로 사용하는 온디바이스 AI 개발자 및 엔지니어",
-          "로컬 환경에서 프로덕션 수준의 고성능 LLM API 서버를 구축하고 테스트하려는 실무자"
+          "맥북을 활용한 로컬 LLM 개발 및 테스트",
+          "개인용 AI 비서의 로컬 추론 엔진 구축"
         ],
         "quickStart": {
           "installCommand": "pip install omlx",
-          "codeSnippet": "import omlx\n\nserver = omlx.Server(model=\"unsloth/Qwen2.5-7B-Instruct-GGUF\")\nserver.start()",
-          "language": "python"
+          "codeSnippet": "omlx serve --model llama3 --quantization 4bit",
+          "language": "bash"
         },
         "prosCons": {
           "strengths": [
-            "Apple Silicon의 성능을 극한으로 끌어내는 뛰어난 추론 처리량",
-            "메뉴바를 통한 편리한 제어 및 가벼운 리소스 소모"
+            "애플 실리콘에 최적화된 뛰어난 추론 성능",
+            "메뉴 바를 통한 간편한 서버 관리"
           ],
           "considerations": [
-            "Apple Silicon(M 시리즈 칩셋) 환경에 특화되어 있어 타 OS 환경에서는 사용 불가"
+            "Apple Silicon 전용으로 타 플랫폼 지원 불가"
+          ]
+        }
+      }
+    },
+    {
+      "id": "shanraisshan/claude-code-best-practice",
+      "owner": "shanraisshan",
+      "repo": "claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 76079,
+      "forks": 7349,
+      "starsPeriod": 6725,
+      "since": "monthly",
+      "summaryKo": "바이브 코딩(Vibe Coding)에서 에이전트 엔지니어링으로 나아가기 위한 실무 가이드라인과 오케스트레이션 워크플로우를 제공합니다.",
+      "keyFeaturesKo": [
+        "에이전트 기반 개발을 위한 모범 사례(Best Practice) 집대성",
+        "오케스트레이션 워크플로우 및 구현 가이드 제공",
+        "실무 개발자를 위한 에이전트 활용 팁과 트릭"
+      ],
+      "tags": [
+        "Agentic-Engineering",
+        "Best-Practice",
+        "Claude-Code"
+      ],
+      "report": {
+        "overview": "AI 에이전트를 활용한 소프트웨어 개발의 표준과 방법론을 제시하는 리포지토리입니다.",
+        "background": "단순한 AI 코드 생성을 넘어, 에이전트와 협업하여 실제 프로덕션 수준의 코드를 작성하는 방법론의 부재를 해결합니다.",
+        "architecture": [
+          "에이전트 오케스트레이션 패턴",
+          "실무 적용 가능한 스킬 및 커맨드 구조",
+          "지속 가능한 에이전트 협업 워크플로우"
+        ],
+        "useCases": [
+          "AI 에이전트 도입을 고민하는 개발팀",
+          "에이전트 기반 개발 생산성 극대화"
+        ],
+        "quickStart": {
+          "installCommand": "git clone https://github.com/shanraisshan/claude-code-best-practice",
+          "codeSnippet": "claude-code --workflow orchestration-v1",
+          "language": "bash"
+        },
+        "prosCons": {
+          "strengths": [
+            "실무 중심의 검증된 가이드",
+            "커뮤니티 기반의 지속적 업데이트"
+          ],
+          "considerations": [
+            "빠르게 변하는 AI 도구 생태계에 대한 지속적 학습 필요"
           ]
         }
       }
