@@ -12,7 +12,7 @@ import { GlobalRepoList } from './components/GlobalRepoList';
 import { BookmarkDrawer, BookmarkItem } from './components/BookmarkDrawer';
 import { TechReportModal } from './components/TechReportModal';
 import { FilterState, createDefaultFilterState, TrendItem, GlobalSearchIndexItem } from './types/trend';
-import { AlertCircle, RefreshCw, Sparkles, Flame, Zap, Sun, Trophy, ExternalLink } from 'lucide-react';
+import { AlertCircle, RefreshCw, ExternalLink, ChevronDown } from 'lucide-react';
 import { DateSelector } from './components/DateSelector';
 import { parseRouteFromLocation, buildRouteUrl, updateDocumentMeta } from './utils/routing';
 
@@ -96,20 +96,19 @@ export default function App() {
     }
   }, [selectedDate, filter.selectedPeriod, filter.selectedLanguage, selectedReportItem]);
 
-  // Earliest date recorded in archives (Start Date)
   const archiveStartDate = useMemo(() => {
     if (!availableDates || availableDates.length === 0) return '';
     const sorted = [...availableDates].sort();
     return sorted[0];
   }, [availableDates]);
 
-  // All ranked trending items for the Leaderboard
   const rankedItems = useMemo(() => {
     if (!data?.items || data.items.length === 0) return [];
     return [...data.items]
       .filter((it) => it.since === filter.selectedPeriod)
       .sort((a, b) => (b.starsPeriod || 0) - (a.starsPeriod || 0));
   }, [data, filter.selectedPeriod]);
+
   const availableLanguages = useMemo(() => {
     if (!data?.items) return ['All'];
     const langs = new Set<string>();
@@ -121,15 +120,12 @@ export default function App() {
     return ['All', ...Array.from(langs).sort()];
   }, [data]);
 
-  // Filtered and sorted items
   const filteredItems = useMemo(() => {
     if (!data?.items) return [];
 
-    let result = data.items.filter((item) => {
-      // 1. Period filter
+    const result = data.items.filter((item) => {
       if (item.since !== filter.selectedPeriod) return false;
 
-      // 2. Language filter
       if (
         filter.selectedLanguage !== 'All' &&
         item.language !== filter.selectedLanguage
@@ -137,7 +133,6 @@ export default function App() {
         return false;
       }
 
-      // 3. Search query
       if (filter.search.trim()) {
         const query = filter.search.toLowerCase().trim();
         const matchName = item.repo.toLowerCase().includes(query);
@@ -154,7 +149,6 @@ export default function App() {
       return true;
     });
 
-    // Sort items
     result.sort((a, b) => {
       if (filter.sortBy === 'starsPeriod') {
         return b.starsPeriod - a.starsPeriod;
@@ -171,7 +165,6 @@ export default function App() {
     return result;
   }, [data, filter]);
 
-  // Global search languages
   const globalLanguages = useMemo(() => {
     if (!globalIndex || globalIndex.length === 0) return ['All'];
     const langs = new Set<string>();
@@ -183,7 +176,6 @@ export default function App() {
     return ['All', ...Array.from(langs).sort()];
   }, [globalIndex]);
 
-  // Count items by collection period (daily, weekly, monthly)
   const periodCounts = useMemo(() => {
     if (!data?.items) return { daily: 0, weekly: 0, monthly: 0, total: 0 };
     let daily = 0;
@@ -197,12 +189,10 @@ export default function App() {
     return { daily, weekly, monthly, total: data.items.length };
   }, [data]);
 
-  // Filtered items from Global Search Index
   const filteredGlobalItems = useMemo(() => {
     if (!globalIndex || globalIndex.length === 0) return [];
 
-    let result = globalIndex.filter((item) => {
-      // 1. Language filter
+    const result = globalIndex.filter((item) => {
       if (
         filter.selectedLanguage !== 'All' &&
         item.language !== filter.selectedLanguage
@@ -210,7 +200,6 @@ export default function App() {
         return false;
       }
 
-      // 2. Search query
       if (filter.search.trim()) {
         const query = filter.search.toLowerCase().trim();
         const matchName = item.repo.toLowerCase().includes(query);
@@ -227,10 +216,12 @@ export default function App() {
       return true;
     });
 
-    // Sort items
     result.sort((a, b) => {
       if (filter.sortBy === 'starsPeriod') {
-        return (b.maxStarsPeriod || 0) - (a.maxStarsPeriod || 0) || b.appearedDates.length - a.appearedDates.length;
+        return (
+          (b.maxStarsPeriod || 0) - (a.maxStarsPeriod || 0) ||
+          b.appearedDates.length - a.appearedDates.length
+        );
       }
       if (filter.sortBy === 'starsTotal') {
         return b.stars - a.stars;
@@ -244,7 +235,6 @@ export default function App() {
     return result;
   }, [globalIndex, filter]);
 
-  // Bookmarked items list (resolve from current snapshot, global archive index, or fallback)
   const bookmarkedItems = useMemo<BookmarkItem[]>(() => {
     const currentById = new Map<string, TrendItem>();
     if (data?.items) {
@@ -294,7 +284,6 @@ export default function App() {
     });
   }, [data, globalIndex, bookmarks]);
 
-  // Handle clicking on a tag from any repo card
   const handleTagClick = (tag: string) => {
     setFilter((prev) => ({
       ...prev,
@@ -306,80 +295,32 @@ export default function App() {
     setFilter(createDefaultFilterState());
   };
 
-  // Trend Weather condition calculation based on period stars and item count
-  const weatherStatus = useMemo(() => {
-    if (!data?.items || data.items.length === 0) {
-      return {
-        label: '데이터 준비 중',
-        description: '트렌드 수집 대기 중',
-        topRepo: null,
-        topStars: 0,
-        icon: Sun,
-        colorClass: 'text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 border-slate-200 dark:border-slate-700',
-        badgeClass: 'text-slate-600 dark:text-slate-300',
-      };
-    }
-
-    const totalPeriodStars = data.items.reduce((sum, item) => sum + (item.starsPeriod || 0), 0);
-    const avgPeriodStars = Math.round(totalPeriodStars / data.items.length);
-
-    // Find top trending item
-    let topItem = data.items[0];
-    for (const it of data.items) {
-      if ((it.starsPeriod || 0) > (topItem.starsPeriod || 0)) {
-        topItem = it;
-      }
-    }
-
-    const topInfo = {
-      name: `${topItem.owner}/${topItem.repo}`,
-      stars: topItem.starsPeriod || 0,
-    };
-
-    if (avgPeriodStars >= 400) {
-      return {
-        label: '초열풍 트렌드',
-        description: `평균 +${avgPeriodStars.toLocaleString()} Star`,
-        topRepo: topInfo,
-        icon: Flame,
-        colorClass: 'text-rose-600 dark:text-rose-400 bg-rose-50 dark:bg-rose-950/40 border-rose-200 dark:border-rose-900/60',
-        badgeClass: 'text-rose-600 dark:text-rose-400',
-      };
-    } else if (avgPeriodStars >= 200) {
-      return {
-        label: '활발한 오픈소스',
-        description: `평균 +${avgPeriodStars.toLocaleString()} Star`,
-        topRepo: topInfo,
-        icon: Zap,
-        colorClass: 'text-amber-600 dark:text-amber-400 bg-amber-50 dark:bg-amber-950/40 border-amber-200 dark:border-amber-900/60',
-        badgeClass: 'text-amber-600 dark:text-amber-400',
-      };
-    }
-
-    return {
-      label: '안정적인 성장세',
-      description: '균형 잡힌 트렌드',
-      topRepo: topInfo,
-      icon: Sun,
-      colorClass: 'text-sky-600 dark:text-sky-400 bg-sky-50 dark:bg-sky-950/40 border-sky-200 dark:border-sky-900/60',
-      badgeClass: 'text-sky-600 dark:text-sky-400',
-    };
-  }, [data]);
-
   const handleScrollToCard = (id: string) => {
+    if (filter.searchScope !== 'current') {
+      setFilter((prev) => ({ ...prev, searchScope: 'current' }));
+    }
     const cardId = `repo-card-${id.replace(/[/.]/g, '-')}`;
     const el = document.getElementById(cardId);
     if (el) {
       el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      el.classList.add('ring-2', 'ring-sky-500', 'transition-all');
+      el.classList.add('ring-2', 'ring-[#0969da]', 'dark:ring-[#58a6ff]');
       setTimeout(() => {
-        el.classList.remove('ring-2', 'ring-sky-500');
-      }, 2000);
+        el.classList.remove('ring-2', 'ring-[#0969da]', 'dark:ring-[#58a6ff]');
+      }, 1800);
     }
   };
 
+  const periodLabelKo =
+    filter.selectedPeriod === 'daily'
+      ? '오늘'
+      : filter.selectedPeriod === 'weekly'
+      ? '이번 주'
+      : '이번 달';
+
+  const formattedDate = data?.date ? data.date.replace(/-/g, '.') : '';
+
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-[#0d1117] text-slate-900 dark:text-[#f0f6fc] transition-colors">
+    <div className="min-h-screen flex flex-col bg-[#f8f8f7] dark:bg-[#0e1116] text-[#141413] dark:text-[#eef2f6]">
       <Header
         bookmarkCount={bookmarks.length}
         onOpenBookmarks={() => setIsBookmarkDrawerOpen(true)}
@@ -387,226 +328,60 @@ export default function App() {
         onToggleDarkMode={toggleDarkMode}
       />
 
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6">
-        {/* Hero Banner / Summary info */}
-        <section className="relative overflow-hidden bg-white dark:bg-[#161b22] border border-slate-200 dark:border-[#30363d] rounded-2xl p-3.5 sm:p-4 shadow-sm dark:shadow-lg dark:shadow-black/30 flex flex-col lg:flex-row items-stretch justify-between gap-5">
-          <div className="absolute -top-24 -left-24 w-72 h-72 bg-sky-500/10 rounded-full blur-3xl pointer-events-none" />
-
-          {/* Left Hero Area: Trend Leaderboard Panel */}
-          <div className="relative z-10 flex-1 min-w-0 flex flex-col">
-            {/* Header: Compact single row */}
-            <div className="flex items-center justify-between gap-3 mb-1.5 px-1 shrink-0">
-              <div className="flex items-center gap-2">
-                <div className="w-5 h-5 rounded-md bg-amber-500/10 dark:bg-amber-400/10 border border-amber-500/20 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
-                  <Trophy className="w-3 h-3" />
-                </div>
-                <div className="flex items-baseline gap-2">
-                  <h2 className="text-sm sm:text-base font-extrabold tracking-tight text-slate-900 dark:text-[#f0f6fc]">
-                    급상승 리더보드
-                  </h2>
-                  <span className="text-xs text-slate-500 dark:text-[#8b949e]">
-                    {filter.selectedPeriod === 'daily'
-                      ? '오늘'
-                      : filter.selectedPeriod === 'weekly'
-                      ? '이번 주'
-                      : '이번 달'}{' '}
-                    인기 순위
-                  </span>
-                </div>
-              </div>
-
-              <div className="text-xs text-slate-500 dark:text-[#8b949e] tabular-nums font-medium">
-                총 <strong className="text-slate-900 dark:text-[#f0f6fc]">{rankedItems.length}</strong>개
-              </div>
+      <main className="flex-1 max-w-[1140px] w-full mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-12 sm:pt-7">
+        {/* Compact Editorial Masthead */}
+        <div className="flex items-start justify-between gap-3 pb-4 mb-5 border-b border-[#e6e5e2] dark:border-[#262c36]">
+          <div className="min-w-0 flex-1">
+            <div className="flex items-center gap-2 flex-wrap">
+              <h2 className="text-lg sm:text-xl font-bold tracking-[-0.02em] text-[#141413] dark:text-[#eef2f6]">
+                {formattedDate ? (
+                  <time dateTime={data?.date} className="tabular-nums">
+                    {formattedDate}
+                  </time>
+                ) : (
+                  'GitHub 트렌드'
+                )}
+              </h2>
+              <span
+                className={`text-xs font-medium px-2 py-0.5 rounded-md ${
+                  selectedDate
+                    ? 'bg-amber-500/10 text-amber-800 dark:text-amber-300 border border-amber-500/20'
+                    : 'bg-[#efeeeb] dark:bg-[#1c212b] text-[#52525b] dark:text-[#b4becb]'
+                }`}
+              >
+                {selectedDate ? '아카이브' : '최신 수집'}
+              </span>
             </div>
-
-            {/* Scrollable Leaderboard List - Compact 6 items visible without cutoff */}
-            <div className="space-y-1 h-[200px] overflow-y-auto pr-1">
-              {rankedItems.map((item, idx) => {
-                const rankBadgeClass =
-                  idx === 0
-                    ? 'text-amber-600 dark:text-amber-400 bg-amber-500/15 border-amber-500/30'
-                    : idx === 1
-                    ? 'text-slate-600 dark:text-slate-300 bg-slate-200/60 dark:bg-slate-700/40 border-slate-300 dark:border-slate-600'
-                    : idx === 2
-                    ? 'text-orange-700 dark:text-orange-400 bg-orange-600/15 border-orange-600/30'
-                    : 'text-slate-400 dark:text-[#8b949e] border-transparent';
-
-                return (
-                  <div
-                    key={item.id}
-                    className="h-[30px] shrink-0 group hover:bg-slate-50 dark:hover:bg-[#21262d] rounded-lg px-2 flex items-center justify-between gap-2.5 transition-colors"
-                  >
-                    {/* Left: Rank & Clickable Project Name (Scrolls to card) */}
-                    <button
-                      type="button"
-                      onClick={() => handleScrollToCard(item.id)}
-                      className="flex items-center gap-2 min-w-0 flex-1 text-left focus:outline-none"
-                      title={`${item.repo} 카드로 스크롤`}
-                    >
-                      <span className={`w-4.5 h-4.5 rounded flex items-center justify-center text-[10px] font-bold border shrink-0 tabular-nums ${rankBadgeClass}`}>
-                        {idx + 1}
-                      </span>
-                      <div className="flex items-center gap-2 min-w-0 flex-1">
-                        <span className="text-xs font-bold text-slate-900 dark:text-[#f0f6fc] group-hover:text-sky-600 dark:group-hover:text-sky-400 truncate transition-colors shrink-0">
-                          {item.repo}
-                        </span>
-                        <span className="text-xs text-slate-500 dark:text-[#8b949e] truncate hidden md:inline">
-                          {item.summaryKo || item.description}
-                        </span>
-                      </div>
-                    </button>
-
-                    {/* Right: Stars earned & External Link Button (Opens GitHub) */}
-                    <div className="flex items-center gap-1 shrink-0">
-                      <span className="text-xs font-semibold text-rose-500 dark:text-rose-400 flex items-center gap-0.5 tabular-nums">
-                        <Flame className="w-3 h-3 fill-rose-500 text-rose-500 shrink-0" />
-                        +{item.starsPeriod.toLocaleString()}
-                      </span>
-                      <a
-                        href={item.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="p-0.5 rounded text-slate-400 hover:text-slate-900 dark:text-[#8b949e] dark:hover:text-[#f0f6fc] hover:bg-slate-200/50 dark:hover:bg-[#30363d] transition-colors"
-                        title="GitHub 레포지토리 바로가기"
-                        aria-label={`${item.repo} GitHub 페이지 열기`}
-                      >
-                        <ExternalLink className="w-3.5 h-3.5" />
-                      </a>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
+            {data && (
+              <p className="mt-1 text-[13px] text-[#696973] dark:text-[#8993a1] tabular-nums">
+                일간 {periodCounts.daily} · 주간 {periodCounts.weekly} · 월간 {periodCounts.monthly}개 요약
+              </p>
+            )}
           </div>
 
-          {/* Vertical divider between leaderboard and metrics */}
-          <div className="hidden lg:block w-px self-stretch bg-slate-200/80 dark:bg-[#30363d]" />
-
-          {/* Right Hero Area: Metrics & Calendar (Integrated, borderless) */}
-          {data && (
-            <div className="relative z-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-5 shrink-0">
-              {/* Left Column: Flat Structured Metrics */}
-              <div className="sm:w-56 shrink-0 flex flex-col justify-between self-stretch py-0.5 space-y-2">
-                {/* Status Bar */}
-                <div className="flex items-center justify-between text-xs">
-                  <div className="text-slate-500 dark:text-[#8b949e] font-medium flex items-center gap-1.5">
-                    <Sparkles className="w-3 h-3 text-sky-500" />
-                    <span>데이터 기준일</span>
-                  </div>
-                  {selectedDate ? (
-                    <span className="px-1.5 py-0.2 rounded text-[10px] font-semibold bg-amber-100 dark:bg-amber-950/70 text-amber-700 dark:text-amber-300 border border-amber-200/60 dark:border-amber-800/60">
-                      아카이브
-                    </span>
-                  ) : (
-                    <span className="px-1.5 py-0.2 rounded text-[10px] font-medium bg-slate-100 dark:bg-[#21262d] text-slate-600 dark:text-[#8b949e]">
-                      실시간 최신
-                    </span>
-                  )}
-                </div>
-
-                {/* Date Display */}
-                <div>
-                  <span className="text-[11px] font-medium text-slate-400 dark:text-[#8b949e] block">
-                    수집 일자
-                  </span>
-                  <time
-                    dateTime={data.date}
-                    className="block text-2xl font-black text-slate-900 dark:text-[#f0f6fc] tracking-tight tabular-nums"
-                  >
-                    {data.date}
-                  </time>
-                </div>
-
-                {/* Summary Stat Row */}
-                <div className="grid grid-cols-2 gap-2 py-1.5 border-y border-slate-100 dark:border-[#21262d]">
-                  <div>
-                    <span className="text-[10px] font-medium text-slate-400 dark:text-[#8b949e] block">
-                      트렌드 레포
-                    </span>
-                    <div className="flex items-baseline gap-0.5 mt-0.5">
-                      <span className="text-base font-bold text-slate-900 dark:text-[#f0f6fc] tabular-nums">
-                        {data.items.length}
-                      </span>
-                      <span className="text-xs text-slate-500 dark:text-[#8b949e]">개</span>
-                    </div>
-                    <div className="text-[10px] tabular-nums font-mono flex items-center gap-1 mt-0.5">
-                      <span
-                        className={filter.selectedPeriod === 'daily' ? 'text-sky-600 dark:text-sky-400 font-bold' : 'text-slate-400 dark:text-[#8b949e]'}
-                        title="일간(Daily) 트렌드 수집 개수"
-                      >
-                        D:{periodCounts.daily}
-                      </span>
-                      <span className="text-slate-300 dark:text-[#30363d]">·</span>
-                      <span
-                        className={filter.selectedPeriod === 'weekly' ? 'text-sky-600 dark:text-sky-400 font-bold' : 'text-slate-400 dark:text-[#8b949e]'}
-                        title="주간(Weekly) 트렌드 수집 개수"
-                      >
-                        W:{periodCounts.weekly}
-                      </span>
-                      <span className="text-slate-300 dark:text-[#30363d]">·</span>
-                      <span
-                        className={filter.selectedPeriod === 'monthly' ? 'text-sky-600 dark:text-sky-400 font-bold' : 'text-slate-400 dark:text-[#8b949e]'}
-                        title="월간(Monthly) 트렌드 수집 개수"
-                      >
-                        M:{periodCounts.monthly}
-                      </span>
-                    </div>
-                  </div>
-                  {weatherStatus.topRepo && (
-                    <div>
-                      <span className="text-[10px] font-medium text-slate-400 dark:text-[#8b949e] block">
-                        최고 급상승
-                      </span>
-                      <div className="text-base font-bold text-rose-500 dark:text-rose-400 tabular-nums mt-0.5 truncate">
-                        +{weatherStatus.topRepo.stars >= 1000 ? `${(weatherStatus.topRepo.stars / 1000).toFixed(1)}k` : weatherStatus.topRepo.stars}
-                        <span className="text-[11px] font-normal text-rose-500/80 ml-0.5">Star</span>
-                      </div>
-                      <div className="text-[10px] text-slate-400 dark:text-[#8b949e] truncate mt-0.5 font-mono" title={weatherStatus.topRepo.name}>
-                        {weatherStatus.topRepo.name.split('/')[1] || weatherStatus.topRepo.name}
-                      </div>
-                    </div>
-                  )}
-                </div>
-
-                {/* Weather Indicator Banner */}
-                <div className={`flex items-center justify-between gap-1.5 px-2 py-1 rounded-lg border text-xs font-semibold ${weatherStatus.colorClass}`}>
-                  <div className="flex items-center gap-1.5 shrink-0">
-                    <weatherStatus.icon className="w-3.5 h-3.5 shrink-0" />
-                    <span className="font-bold whitespace-nowrap">{weatherStatus.label}</span>
-                  </div>
-                  <span className="text-[11px] font-medium opacity-90 whitespace-nowrap tabular-nums">
-                    {weatherStatus.description}
-                  </span>
-                </div>
-              </div>
-
-              {/* Divider between info & mini calendar */}
-              <div className="hidden sm:block w-px self-stretch bg-slate-200/80 dark:bg-[#30363d]" />
-
-              {/* Right Column: Inline mini-calendar */}
-              <div className="w-full sm:w-56 shrink-0">
-                <DateSelector
-                  availableDates={availableDates}
-                  selectedDate={selectedDate}
-                  onSelectDate={setSelectedDate}
-                  variant="inline"
-                />
-              </div>
-            </div>
-          )}
-        </section>
+          {/* Mobile/Tablet Date Selector Trigger */}
+          <div className="lg:hidden shrink-0">
+            <DateSelector
+              availableDates={availableDates}
+              selectedDate={selectedDate}
+              onSelectDate={setSelectedDate}
+              variant="popover"
+              align="right"
+            />
+          </div>
+        </div>
 
         {/* Error State */}
         {error && (
-          <div className="p-4 bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-900 rounded-2xl flex items-center justify-between gap-3 text-rose-700 dark:text-rose-300">
-            <div className="flex items-center gap-2 text-sm font-medium">
-              <AlertCircle className="w-5 h-5 shrink-0 text-rose-500" />
+          <div className="mb-5 p-4 bg-rose-50 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-900/60 rounded-xl flex items-center justify-between gap-3 text-rose-800 dark:text-rose-200">
+            <div className="flex items-center gap-2 text-sm">
+              <AlertCircle className="w-4 h-4 shrink-0 text-rose-600 dark:text-rose-400" />
               <span>{error}</span>
             </div>
             <button
+              type="button"
               onClick={reload}
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white dark:bg-slate-900 text-xs font-semibold shadow-sm hover:bg-slate-50 transition-colors"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white dark:bg-[#151921] border border-rose-200 dark:border-rose-800 text-xs font-medium hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors shrink-0"
             >
               <RefreshCw className="w-3.5 h-3.5" />
               다시 시도
@@ -614,70 +389,180 @@ export default function App() {
           </div>
         )}
 
-        {/* Search & Filter Controls */}
-        <section className="space-y-4">
-          <SearchInput
-            value={filter.search}
-            onChange={(val) => setFilter((prev) => ({ ...prev, search: val }))}
-          />
+        {/* Asymmetric 2-Column Reading Layout */}
+        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_272px] gap-6 lg:gap-8 items-start">
+          {/* Primary Reading Column */}
+          <div className="min-w-0 space-y-5">
+            {/* Controls */}
+            <section aria-label="검색 및 필터" className="space-y-3.5">
+              <SearchInput
+                value={filter.search}
+                onChange={(val) => setFilter((prev) => ({ ...prev, search: val }))}
+              />
 
-          <SearchScopeTabs
-            searchScope={filter.searchScope}
-            onScopeChange={(scope) => setFilter((prev) => ({ ...prev, searchScope: scope }))}
-            currentCount={filteredItems.length}
-            globalCount={filteredGlobalItems.length}
-            selectedDate={selectedDate}
-            searchQuery={filter.search}
-          />
+              <SearchScopeTabs
+                searchScope={filter.searchScope}
+                onScopeChange={(scope) => setFilter((prev) => ({ ...prev, searchScope: scope }))}
+                currentCount={filteredItems.length}
+                globalCount={filteredGlobalItems.length}
+                selectedDate={selectedDate}
+                searchQuery={filter.search}
+              />
 
-          <FilterBar
-            filter={filter}
-            languages={filter.searchScope === 'all' ? globalLanguages : availableLanguages}
-            onFilterChange={setFilter}
-            totalCount={
-              filter.searchScope === 'all'
-                ? globalIndex.length
-                : data?.items.filter((i) => i.since === filter.selectedPeriod).length || 0
-            }
-            filteredCount={
-              filter.searchScope === 'all' ? filteredGlobalItems.length : filteredItems.length
-            }
-            hidePeriod={filter.searchScope === 'all'}
-            archiveStartDate={archiveStartDate}
-          />
-        </section>
+              <FilterBar
+                filter={filter}
+                languages={filter.searchScope === 'all' ? globalLanguages : availableLanguages}
+                onFilterChange={setFilter}
+                totalCount={
+                  filter.searchScope === 'all'
+                    ? globalIndex.length
+                    : data?.items.filter((i) => i.since === filter.selectedPeriod).length || 0
+                }
+                filteredCount={
+                  filter.searchScope === 'all' ? filteredGlobalItems.length : filteredItems.length
+                }
+                hidePeriod={filter.searchScope === 'all'}
+                archiveStartDate={archiveStartDate}
+              />
+            </section>
 
-        {/* Repository Cards List */}
-        <section>
-          {filter.searchScope === 'all' ? (
-            <GlobalRepoList
-              items={filteredGlobalItems}
-              isBookmarked={isBookmarked}
-              onToggleBookmark={toggleBookmark}
-              onSelectDate={(date) => {
-                setSelectedDate(date);
-                setFilter((prev) => ({ ...prev, searchScope: 'current' }));
-              }}
-              onTagClick={handleTagClick}
-              isLoading={isGlobalLoading}
-              onResetFilters={handleResetFilters}
-              archiveStartDate={archiveStartDate}
-            />
-          ) : (
-            <RepoList
-              items={filteredItems}
-              isBookmarked={isBookmarked}
-              onToggleBookmark={toggleBookmark}
-              onTagClick={handleTagClick}
-              onOpenReport={setSelectedReportItem}
-              isLoading={isLoading}
-              onResetFilters={handleResetFilters}
-            />
-          )}
-        </section>
+            {/* Mobile Collapsible Quick-Jump Leaderboard */}
+            {filter.searchScope === 'current' && rankedItems.length > 0 && (
+              <details className="lg:hidden group bg-white dark:bg-[#151921] border border-[#e6e5e2] dark:border-[#262c36] rounded-xl">
+                <summary className="list-none cursor-pointer px-4 py-3 flex items-center justify-between text-[13.5px] font-semibold text-[#141413] dark:text-[#eef2f6] select-none">
+                  <span>{periodLabelKo} 급상승 TOP {Math.min(rankedItems.length, 5)} 바로가기</span>
+                  <ChevronDown className="w-4 h-4 text-[#696973] dark:text-[#8993a1] transition-transform group-open:rotate-180" />
+                </summary>
+                <ol className="border-t border-[#e6e5e2] dark:border-[#262c36] divide-y divide-[#f0efec] dark:divide-[#1f2530]">
+                  {rankedItems.slice(0, 5).map((item, idx) => (
+                    <li key={item.id} className="flex items-center justify-between gap-2 px-4 py-2.5">
+                      <button
+                        type="button"
+                        onClick={() => handleScrollToCard(item.id)}
+                        className="flex items-center gap-2.5 min-w-0 flex-1 text-left"
+                      >
+                        <span className="font-mono text-xs text-[#696973] dark:text-[#8993a1] tabular-nums w-5 shrink-0">
+                          {String(idx + 1).padStart(2, '0')}
+                        </span>
+                        <span className="text-[13.5px] font-medium text-[#141413] dark:text-[#eef2f6] truncate">
+                          {item.repo}
+                        </span>
+                      </button>
+                      <span className="font-mono text-xs text-emerald-700 dark:text-emerald-400 tabular-nums shrink-0">
+                        +{item.starsPeriod.toLocaleString()}
+                      </span>
+                    </li>
+                  ))}
+                </ol>
+              </details>
+            )}
+
+            {/* Repository Feed */}
+            <section aria-label="트렌드 프로젝트 목록">
+              {filter.searchScope === 'all' ? (
+                <GlobalRepoList
+                  items={filteredGlobalItems}
+                  isBookmarked={isBookmarked}
+                  onToggleBookmark={toggleBookmark}
+                  onSelectDate={(date) => {
+                    setSelectedDate(date);
+                    setFilter((prev) => ({ ...prev, searchScope: 'current' }));
+                  }}
+                  onTagClick={handleTagClick}
+                  isLoading={isGlobalLoading}
+                  onResetFilters={handleResetFilters}
+                  archiveStartDate={archiveStartDate}
+                />
+              ) : (
+                <RepoList
+                  items={filteredItems}
+                  isBookmarked={isBookmarked}
+                  onToggleBookmark={toggleBookmark}
+                  onTagClick={handleTagClick}
+                  onOpenReport={setSelectedReportItem}
+                  isLoading={isLoading}
+                  onResetFilters={handleResetFilters}
+                />
+              )}
+            </section>
+          </div>
+
+          {/* Desktop Right Sticky Sidebar */}
+          <aside className="hidden lg:flex flex-col gap-5 sticky top-20">
+            {/* Inline Archive Calendar */}
+            {availableDates.length > 0 && (
+              <div className="bg-white dark:bg-[#151921] border border-[#e6e5e2] dark:border-[#262c36] rounded-xl p-4">
+                <DateSelector
+                  availableDates={availableDates}
+                  selectedDate={selectedDate}
+                  onSelectDate={setSelectedDate}
+                  variant="inline"
+                />
+              </div>
+            )}
+
+            {/* Rising Leaderboard */}
+            {rankedItems.length > 0 && (
+              <div className="bg-white dark:bg-[#151921] border border-[#e6e5e2] dark:border-[#262c36] rounded-xl p-4">
+                <div className="flex items-baseline justify-between gap-2 pb-2.5 mb-2 border-b border-[#e6e5e2] dark:border-[#262c36]">
+                  <h3 className="text-[13px] font-semibold text-[#141413] dark:text-[#eef2f6]">
+                    {periodLabelKo} 급상승 순위
+                  </h3>
+                  <span className="font-mono text-xs text-[#696973] dark:text-[#8993a1] tabular-nums">
+                    TOP {Math.min(rankedItems.length, 10)}
+                  </span>
+                </div>
+
+                <ol className="space-y-0.5 max-h-[340px] overflow-y-auto pr-0.5">
+                  {rankedItems.slice(0, 10).map((item, idx) => (
+                    <li
+                      key={item.id}
+                      className="group flex items-center justify-between gap-2 px-1.5 py-1.5 rounded-md hover:bg-[#f3f3f1] dark:hover:bg-[#1c212b] transition-colors"
+                    >
+                      <button
+                        type="button"
+                        onClick={() => handleScrollToCard(item.id)}
+                        className="flex items-center gap-2 min-w-0 flex-1 text-left focus-visible:outline-none"
+                        title={`${item.repo} 카드로 이동`}
+                      >
+                        <span
+                          className={`font-mono text-xs tabular-nums w-4 shrink-0 ${
+                            idx < 3
+                              ? 'font-semibold text-[#141413] dark:text-[#eef2f6]'
+                              : 'text-[#82828a] dark:text-[#6e7785]'
+                          }`}
+                        >
+                          {String(idx + 1).padStart(2, '0')}
+                        </span>
+                        <span className="text-[13px] font-medium text-[#141413] dark:text-[#eef2f6] group-hover:text-[#0969da] dark:group-hover:text-[#58a6ff] truncate transition-colors">
+                          {item.repo}
+                        </span>
+                      </button>
+
+                      <div className="flex items-center gap-1 shrink-0">
+                        <span className="font-mono text-xs text-emerald-700 dark:text-emerald-400 tabular-nums">
+                          +{item.starsPeriod.toLocaleString()}
+                        </span>
+                        <a
+                          href={item.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="p-0.5 rounded text-[#82828a] hover:text-[#141413] dark:text-[#6e7785] dark:hover:text-[#eef2f6] opacity-0 group-hover:opacity-100 focus:opacity-100 transition-opacity"
+                          title="GitHub 레포지토리 바로가기"
+                          aria-label={`${item.repo} GitHub 페이지 열기`}
+                        >
+                          <ExternalLink className="w-3 h-3" />
+                        </a>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            )}
+          </aside>
+        </div>
       </main>
 
-      {/* Bookmarks Drawer */}
       <BookmarkDrawer
         isOpen={isBookmarkDrawerOpen}
         onClose={() => setIsBookmarkDrawerOpen(false)}
@@ -686,29 +571,27 @@ export default function App() {
         onClearAll={clearBookmarks}
       />
 
-      {/* 1-Page Tech Report Modal */}
       <TechReportModal
         item={selectedReportItem}
         isOpen={selectedReportItem !== null}
         onClose={() => setSelectedReportItem(null)}
       />
 
-      {/* Footer */}
-      <footer className="mt-12 border-t border-slate-200 dark:border-[#30363d] bg-white dark:bg-[#0d1117] py-6 text-center text-xs text-slate-500 dark:text-[#8b949e]">
-        <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <footer className="mt-auto border-t border-[#e6e5e2] dark:border-[#262c36] py-6 text-xs text-[#696973] dark:text-[#8993a1]">
+        <div className="max-w-[1140px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2">
           <div className="flex items-center gap-2">
-            <span className="font-bold text-slate-900 dark:text-[#f0f6fc]">mgt</span>
-            <span>•</span>
-            <span>myGitTrend © {new Date().getFullYear()}</span>
+            <span className="font-semibold text-[#141413] dark:text-[#eef2f6]">myGitTrend</span>
+            <span>·</span>
+            <span>© {new Date().getFullYear()}</span>
           </div>
-          <div className="flex items-center gap-4 text-slate-500 dark:text-[#8b949e]">
-            <span>Powered by GitHub Actions & Gemini AI</span>
-            <span>•</span>
+          <div className="flex items-center gap-3">
+            <span>GitHub Actions & Gemini</span>
+            <span>·</span>
             <a
               href="https://github.com/trending"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-slate-900 dark:hover:text-[#f0f6fc] underline transition-colors"
+              className="hover:text-[#141413] dark:hover:text-[#eef2f6] underline underline-offset-2 transition-colors"
             >
               GitHub Trending
             </a>

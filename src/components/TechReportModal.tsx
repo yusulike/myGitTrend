@@ -9,14 +9,6 @@ import {
   ExternalLink,
   Star,
   GitFork,
-  Flame,
-  CheckCircle2,
-  AlertCircle,
-  Terminal,
-  Layers,
-  Lightbulb,
-  Compass,
-  Sparkles,
 } from 'lucide-react';
 
 interface TechReportModalProps {
@@ -27,9 +19,8 @@ interface TechReportModalProps {
 
 export function TechReportModal({ item, isOpen, onClose }: TechReportModalProps) {
   const [copiedReport, setCopiedReport] = useState(false);
-  const [copiedSnippet, setCopiedSnippet] = useState(false);
+  const [copiedKey, setCopiedKey] = useState<'install' | 'snippet' | null>(null);
 
-  // Lock body scroll and handle ESC key
   useEffect(() => {
     if (!isOpen) return;
 
@@ -53,7 +44,6 @@ export function TechReportModal({ item, isOpen, onClose }: TechReportModalProps)
 
   const report = item.report;
 
-  // Format full report into Markdown for easy copying to Notion/Wiki/Slack
   const handleCopyMarkdown = () => {
     if (!report) return;
 
@@ -82,11 +72,15 @@ export function TechReportModal({ item, isOpen, onClose }: TechReportModalProps)
       report.quickStart
         ? [
             `## 5. Quick Start`,
-            report.quickStart.installCommand ? `\`\`\`bash\n${report.quickStart.installCommand}\n\`\`\`` : '',
+            report.quickStart.installCommand
+              ? `\`\`\`bash\n${report.quickStart.installCommand}\n\`\`\``
+              : '',
             report.quickStart.codeSnippet
               ? `\`\`\`${report.quickStart.language || 'typescript'}\n${report.quickStart.codeSnippet}\n\`\`\``
               : '',
-          ].filter(Boolean).join('\n\n')
+          ]
+            .filter(Boolean)
+            .join('\n\n')
         : '',
       ``,
       report.prosCons
@@ -110,10 +104,10 @@ export function TechReportModal({ item, isOpen, onClose }: TechReportModalProps)
     setTimeout(() => setCopiedReport(false), 2000);
   };
 
-  const handleCopySnippet = (text: string) => {
+  const handleCopySnippet = (text: string, key: 'install' | 'snippet') => {
     navigator.clipboard.writeText(text);
-    setCopiedSnippet(true);
-    setTimeout(() => setCopiedSnippet(false), 2000);
+    setCopiedKey(key);
+    setTimeout(() => setCopiedKey(null), 2000);
   };
 
   const handlePrint = () => {
@@ -122,62 +116,63 @@ export function TechReportModal({ item, isOpen, onClose }: TechReportModalProps)
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-slate-900/60 dark:bg-black/80 backdrop-blur-sm animate-in fade-in duration-200"
+      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-5 bg-black/50 dark:bg-black/75 backdrop-blur-[2px]"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
+      aria-label={`${item.owner} / ${item.repo} 한페이지 정리`}
     >
       <div
-        className="tech-report-modal-content bg-white dark:bg-[#161b22] border border-slate-200 dark:border-[#30363d] rounded-2xl w-full max-w-3xl max-h-[92vh] flex flex-col shadow-2xl overflow-hidden text-slate-900 dark:text-[#f0f6fc]"
+        className="tech-report-modal-content bg-white dark:bg-[#151921] border-t sm:border border-[#e6e5e2] dark:border-[#262c36] rounded-t-2xl sm:rounded-2xl w-full max-w-[760px] max-h-[92dvh] sm:max-h-[90vh] flex flex-col shadow-2xl overflow-hidden text-[#141413] dark:text-[#eef2f6]"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header Bar */}
-        <div className="flex items-center justify-between px-6 py-4 border-b border-slate-200 dark:border-[#30363d] bg-slate-50/50 dark:bg-[#0d1117]/50 shrink-0">
-          <div className="flex items-center gap-2.5 min-w-0">
-            <div className="p-2 rounded-lg bg-sky-100 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400 shrink-0">
-              <FileText className="w-5 h-5" />
+        <div className="flex items-start sm:items-center justify-between gap-3 px-5 sm:px-7 py-4 border-b border-[#e6e5e2] dark:border-[#262c36] shrink-0">
+          <div className="min-w-0">
+            <div className="flex items-center gap-2 text-xs text-[#696973] dark:text-[#8993a1] mb-0.5">
+              <span className="font-semibold text-[#141413] dark:text-[#eef2f6]">한페이지 정리</span>
+              {item.language && (
+                <>
+                  <span>·</span>
+                  <span>{item.language}</span>
+                </>
+              )}
             </div>
-            <div className="min-w-0">
-              <div className="flex items-center gap-2 flex-wrap">
-                <span className="text-xs font-semibold text-sky-600 dark:text-sky-400 uppercase tracking-wider">
-                  한페이지 정리
+            <h2 className="text-[17px] sm:text-lg font-bold tracking-[-0.015em] truncate">
+              <a
+                href={item.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-[#0969da] dark:hover:text-[#58a6ff] transition-colors inline-flex items-center gap-1.5"
+              >
+                <span>
+                  {item.owner} / {item.repo}
                 </span>
-                <span className="text-[11px] px-2 py-0.5 rounded-full bg-slate-200/70 dark:bg-[#21262d] text-slate-600 dark:text-[#8b949e] font-medium">
-                  {item.language}
-                </span>
-              </div>
-              <h2 className="text-base sm:text-lg font-bold truncate">
-                <a
-                  href={item.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-sky-600 dark:hover:text-[#58a6ff] transition-colors inline-flex items-center gap-1.5"
-                >
-                  <span>{item.owner} / {item.repo}</span>
-                  <ExternalLink className="w-3.5 h-3.5 opacity-60 hover:opacity-100 shrink-0" />
-                </a>
-              </h2>
-            </div>
+                <ExternalLink className="w-3.5 h-3.5 text-[#82828a] dark:text-[#6e7785] shrink-0" />
+              </a>
+            </h2>
           </div>
 
           {/* Action buttons */}
-          <div className="flex items-center gap-1.5 shrink-0 ml-2">
+          <div className="flex items-center gap-1.5 shrink-0">
             {report && (
               <>
                 <button
                   type="button"
                   onClick={handleCopyMarkdown}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg border border-slate-200 dark:border-[#30363d] bg-white dark:bg-[#21262d] text-slate-700 dark:text-[#c9d1d9] hover:bg-slate-100 dark:hover:bg-[#30363d] transition-colors shadow-xs"
+                  className="inline-flex items-center gap-1.5 h-8 px-2.5 sm:px-3 text-xs font-medium rounded-lg border border-[#e2e1dd] dark:border-[#262c36] bg-[#fafaf9] dark:bg-[#1c212b] text-[#141413] dark:text-[#eef2f6] hover:bg-[#f0efec] dark:hover:bg-[#252c38] transition-colors"
                   title="전체 보고서를 마크다운 형식으로 복사"
                 >
                   {copiedReport ? (
                     <>
-                      <Check className="w-3.5 h-3.5 text-emerald-500" />
-                      <span className="hidden sm:inline text-emerald-600 dark:text-emerald-400 font-semibold">복사됨!</span>
+                      <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
+                      <span className="hidden sm:inline text-emerald-700 dark:text-emerald-400">
+                        복사됨
+                      </span>
                     </>
                   ) : (
                     <>
-                      <Copy className="w-3.5 h-3.5 text-slate-500" />
+                      <Copy className="w-3.5 h-3.5 text-[#696973] dark:text-[#8993a1]" />
                       <span className="hidden sm:inline">마크다운 복사</span>
                     </>
                   )}
@@ -186,10 +181,10 @@ export function TechReportModal({ item, isOpen, onClose }: TechReportModalProps)
                 <button
                   type="button"
                   onClick={handlePrint}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg border border-slate-200 dark:border-[#30363d] bg-white dark:bg-[#21262d] text-slate-700 dark:text-[#c9d1d9] hover:bg-slate-100 dark:hover:bg-[#30363d] transition-colors shadow-xs no-print"
+                  className="inline-flex items-center gap-1.5 h-8 px-2.5 sm:px-3 text-xs font-medium rounded-lg border border-[#e2e1dd] dark:border-[#262c36] bg-[#fafaf9] dark:bg-[#1c212b] text-[#141413] dark:text-[#eef2f6] hover:bg-[#f0efec] dark:hover:bg-[#252c38] transition-colors no-print"
                   title="A4 1페이지 인쇄 또는 PDF 저장"
                 >
-                  <Printer className="w-3.5 h-3.5 text-slate-500" />
+                  <Printer className="w-3.5 h-3.5 text-[#696973] dark:text-[#8993a1]" />
                   <span className="hidden sm:inline">인쇄 / PDF</span>
                 </button>
               </>
@@ -199,178 +194,190 @@ export function TechReportModal({ item, isOpen, onClose }: TechReportModalProps)
               type="button"
               onClick={onClose}
               aria-label="닫기"
-              className="p-1.5 rounded-lg text-slate-500 hover:text-slate-800 dark:text-[#8b949e] dark:hover:text-white hover:bg-slate-100 dark:hover:bg-[#21262d] transition-colors ml-1"
+              className="w-8 h-8 inline-flex items-center justify-center rounded-lg text-[#696973] hover:text-[#141413] dark:text-[#8993a1] dark:hover:text-[#eef2f6] hover:bg-[#f3f3f1] dark:hover:bg-[#1c212b] transition-colors"
             >
               <X className="w-5 h-5" />
             </button>
           </div>
         </div>
 
-        {/* Scrollable Content Body */}
-        <div className="flex-1 overflow-y-auto px-6 py-5 space-y-6 text-sm">
-          {/* Metadata quick stats bar */}
-          <div className="flex flex-wrap items-center gap-3 text-xs text-slate-600 dark:text-[#8b949e] pb-3 border-b border-slate-100 dark:border-[#30363d]/60">
-            <span className="inline-flex items-center gap-1 font-medium text-slate-800 dark:text-[#f0f6fc]">
-              <Star className="w-3.5 h-3.5 text-amber-500 fill-amber-500" />
+        {/* Scrollable Editorial Document Body */}
+        <div className="flex-1 overflow-y-auto px-5 sm:px-7 py-5 sm:py-6">
+          {/* Metadata Line */}
+          <div className="flex flex-wrap items-center gap-x-3.5 gap-y-1.5 text-[13px] text-[#52525b] dark:text-[#8993a1] pb-4 border-b border-[#e6e5e2] dark:border-[#262c36] tabular-nums">
+            <span className="inline-flex items-center gap-1 font-medium text-[#141413] dark:text-[#eef2f6]">
+              <Star className="w-3.5 h-3.5 text-[#82828a] dark:text-[#6e7785]" />
               {item.stars.toLocaleString()} stars
             </span>
-            <span className="inline-flex items-center gap-1 font-medium">
-              <GitFork className="w-3.5 h-3.5" />
+            <span className="inline-flex items-center gap-1">
+              <GitFork className="w-3.5 h-3.5 text-[#82828a] dark:text-[#6e7785]" />
               {item.forks.toLocaleString()} forks
             </span>
             {item.starsPeriod > 0 && (
-              <span className="inline-flex items-center gap-1 font-semibold text-rose-600 dark:text-rose-400 bg-rose-50 dark:bg-rose-950/50 px-2 py-0.5 rounded-full border border-rose-200 dark:border-rose-900/60">
-                <Flame className="w-3 h-3 fill-rose-500 text-rose-500" />
+              <span className="font-medium text-emerald-700 dark:text-emerald-400">
                 +{item.starsPeriod.toLocaleString()} {item.since}
               </span>
             )}
-            <div className="flex flex-wrap gap-1 ml-auto">
-              {item.tags.map((t) => (
-                <span
-                  key={t}
-                  className="px-2 py-0.5 rounded text-[11px] bg-slate-100 dark:bg-[#21262d] text-slate-600 dark:text-[#8b949e]"
-                >
-                  #{t}
-                </span>
-              ))}
-            </div>
+            {item.tags.length > 0 && (
+              <div className="flex flex-wrap gap-1.5 sm:ml-auto">
+                {item.tags.map((t) => (
+                  <span
+                    key={t}
+                    className="px-2 py-0.5 rounded bg-[#f4f3f0] dark:bg-[#1c212b] text-xs text-[#52525b] dark:text-[#9aa4b2]"
+                  >
+                    #{t}
+                  </span>
+                ))}
+              </div>
+            )}
           </div>
 
           {report ? (
-            <>
+            <div className="divide-y divide-[#ecebe8] dark:divide-[#222833]">
               {/* 1. Executive Summary */}
-              <section className="bg-sky-50/70 dark:bg-sky-950/30 border border-sky-200/70 dark:border-sky-900/50 rounded-xl p-4.5 shadow-xs">
-                <div className="flex items-center gap-2 text-xs font-bold text-sky-700 dark:text-sky-300 mb-2">
-                  <Sparkles className="w-4 h-4 text-sky-600 dark:text-sky-400" />
-                  <span>1. Executive Summary</span>
-                </div>
-                <p className="text-sm sm:text-base font-semibold leading-relaxed text-slate-900 dark:text-[#f0f6fc]">
+              <section className="py-5">
+                <h3 className="text-xs font-mono uppercase tracking-wider text-[#696973] dark:text-[#8993a1] mb-2">
+                  01 · Executive Summary
+                </h3>
+                <p className="text-[15.5px] sm:text-base font-medium leading-[1.75] text-[#141413] dark:text-[#eef2f6]">
                   {report.overview}
                 </p>
               </section>
 
-              {/* 2. 등장 배경 & 해결 과제 */}
-              <section className="space-y-2">
-                <div className="flex items-center gap-2 text-xs font-bold text-amber-700 dark:text-amber-400 uppercase tracking-wide">
-                  <Lightbulb className="w-4 h-4 text-amber-600" />
-                  <span>2. 등장 배경 & 해결 과제 (Problem Statement)</span>
-                </div>
-                <p className="text-xs sm:text-sm text-slate-700 dark:text-[#c9d1d9] leading-relaxed bg-amber-50/40 dark:bg-amber-950/20 border border-amber-200/50 dark:border-amber-900/40 rounded-xl p-4">
+              {/* 2. Background */}
+              <section className="py-5">
+                <h3 className="text-xs font-mono uppercase tracking-wider text-[#696973] dark:text-[#8993a1] mb-2">
+                  02 · 등장 배경 및 해결 과제
+                </h3>
+                <p className="text-[14.5px] leading-[1.75] text-[#3f3f46] dark:text-[#c4ccd6]">
                   {report.background}
                 </p>
               </section>
 
-              {/* 3. 핵심 아키텍처 & 기술적 특징 */}
-              <section className="space-y-2.5">
-                <div className="flex items-center gap-2 text-xs font-bold text-slate-800 dark:text-[#f0f6fc] uppercase tracking-wide">
-                  <Layers className="w-4 h-4 text-indigo-500" />
-                  <span>3. 핵심 아키텍처 & 기술적 차별점 (Architecture)</span>
-                </div>
-                <ul className="space-y-2">
+              {/* 3. Architecture */}
+              <section className="py-5">
+                <h3 className="text-xs font-mono uppercase tracking-wider text-[#696973] dark:text-[#8993a1] mb-3">
+                  03 · 핵심 아키텍처 및 기술적 차별점
+                </h3>
+                <ol className="space-y-2.5">
                   {report.architecture.map((arch, idx) => (
                     <li
                       key={idx}
-                      className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700 dark:text-[#c9d1d9] bg-slate-50 dark:bg-[#21262d]/60 border border-slate-200/70 dark:border-[#30363d] rounded-lg p-3"
+                      className="flex items-start gap-3 text-[14px] sm:text-[14.5px] leading-[1.7] text-[#3f3f46] dark:text-[#c4ccd6]"
                     >
-                      <span className="font-bold text-indigo-600 dark:text-indigo-400 shrink-0">
-                        0{idx + 1}.
+                      <span className="font-mono text-xs font-semibold text-[#696973] dark:text-[#8993a1] mt-1 tabular-nums shrink-0">
+                        {String(idx + 1).padStart(2, '0')}.
                       </span>
-                      <span className="leading-relaxed">{arch}</span>
+                      <span>{arch}</span>
+                    </li>
+                  ))}
+                </ol>
+              </section>
+
+              {/* 4. Use Cases */}
+              <section className="py-5">
+                <h3 className="text-xs font-mono uppercase tracking-wider text-[#696973] dark:text-[#8993a1] mb-3">
+                  04 · 추천 도입 대상 및 실무 활용처
+                </h3>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2">
+                  {report.useCases.map((uc, idx) => (
+                    <li
+                      key={idx}
+                      className="flex items-start gap-2 text-[14px] leading-[1.65] text-[#3f3f46] dark:text-[#c4ccd6]"
+                    >
+                      <span className="text-[#82828a] dark:text-[#6e7785] shrink-0">–</span>
+                      <span>{uc}</span>
                     </li>
                   ))}
                 </ul>
               </section>
 
-              {/* 4. 추천 도입 대상 & 실무 활용처 */}
-              <section className="space-y-2.5">
-                <div className="flex items-center gap-2 text-xs font-bold text-slate-800 dark:text-[#f0f6fc] uppercase tracking-wide">
-                  <Compass className="w-4 h-4 text-emerald-500" />
-                  <span>4. 추천 도입 대상 & 실무 활용처 (Use Cases)</span>
-                </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                  {report.useCases.map((uc, idx) => (
-                    <div
-                      key={idx}
-                      className="flex items-start gap-2 text-xs text-slate-700 dark:text-[#c9d1d9] bg-emerald-50/50 dark:bg-emerald-950/20 border border-emerald-200/60 dark:border-emerald-900/40 rounded-lg p-3"
-                    >
-                      <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
-                      <span className="leading-snug">{uc}</span>
-                    </div>
-                  ))}
-                </div>
-              </section>
+              {/* 5. Quick Start */}
+              {report.quickStart &&
+                (report.quickStart.installCommand || report.quickStart.codeSnippet) && (
+                  <section className="py-5 space-y-2.5">
+                    <h3 className="text-xs font-mono uppercase tracking-wider text-[#696973] dark:text-[#8993a1]">
+                      05 · Quick Start
+                    </h3>
 
-              {/* 5. Quick Start & 대표 코드 */}
-              {report.quickStart && (report.quickStart.installCommand || report.quickStart.codeSnippet) && (
-                <section className="space-y-2.5">
-                  <div className="flex items-center gap-2 text-xs font-bold text-slate-800 dark:text-[#f0f6fc] uppercase tracking-wide">
-                    <Terminal className="w-4 h-4 text-sky-500" />
-                    <span>5. Quick Start 가이드</span>
-                  </div>
+                    {report.quickStart.installCommand && (
+                      <div className="rounded-lg bg-[#0e1116] text-[#eef2f6] px-3.5 py-2.5 font-mono text-xs sm:text-[13px] flex items-center justify-between gap-2 border border-[#262c36]">
+                        <code className="overflow-x-auto no-scrollbar whitespace-nowrap">
+                          <span className="text-[#6e7785] select-none">$ </span>
+                          {report.quickStart.installCommand}
+                        </code>
+                        <button
+                          type="button"
+                          onClick={() =>
+                            handleCopySnippet(report.quickStart?.installCommand || '', 'install')
+                          }
+                          className="p-1 text-[#8993a1] hover:text-white transition-colors shrink-0"
+                          title="명령어 복사"
+                          aria-label="명령어 복사"
+                        >
+                          {copiedKey === 'install' ? (
+                            <Check className="w-3.5 h-3.5 text-emerald-400" />
+                          ) : (
+                            <Copy className="w-3.5 h-3.5" />
+                          )}
+                        </button>
+                      </div>
+                    )}
 
-                  {report.quickStart.installCommand && (
-                    <div className="rounded-lg bg-slate-900 text-slate-100 p-3 font-mono text-xs flex items-center justify-between border border-slate-800">
-                      <span className="truncate pr-2">$ {report.quickStart.installCommand}</span>
-                      <button
-                        type="button"
-                        onClick={() => handleCopySnippet(report.quickStart?.installCommand || '')}
-                        className="text-slate-400 hover:text-white transition-colors shrink-0"
-                        title="명령어 복사"
-                      >
-                        {copiedSnippet ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
-                      </button>
-                    </div>
-                  )}
+                    {report.quickStart.codeSnippet && (
+                      <div className="rounded-lg bg-[#0e1116] text-[#d6dde6] p-3.5 font-mono text-xs sm:text-[13px] overflow-x-auto border border-[#262c36] relative">
+                        <button
+                          type="button"
+                          onClick={() =>
+                            handleCopySnippet(report.quickStart?.codeSnippet || '', 'snippet')
+                          }
+                          className="absolute top-2.5 right-2.5 p-1.5 rounded-md bg-[#1c212b] hover:bg-[#2a3241] text-[#8993a1] hover:text-white transition-colors"
+                          title="코드 복사"
+                          aria-label="코드 복사"
+                        >
+                          {copiedKey === 'snippet' ? (
+                            <Check className="w-3.5 h-3.5 text-emerald-400" />
+                          ) : (
+                            <Copy className="w-3.5 h-3.5" />
+                          )}
+                        </button>
+                        <pre className="leading-relaxed whitespace-pre pr-9">
+                          {report.quickStart.codeSnippet}
+                        </pre>
+                      </div>
+                    )}
+                  </section>
+                )}
 
-                  {report.quickStart.codeSnippet && (
-                    <div className="rounded-lg bg-slate-900 text-slate-200 p-3.5 font-mono text-xs overflow-x-auto border border-slate-800 relative group">
-                      <button
-                        type="button"
-                        onClick={() => handleCopySnippet(report.quickStart?.codeSnippet || '')}
-                        className="absolute top-2.5 right-2.5 p-1 rounded bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors"
-                        title="코드 복사"
-                      >
-                        {copiedSnippet ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
-                      </button>
-                      <pre className="leading-relaxed whitespace-pre pr-8">
-                        {report.quickStart.codeSnippet}
-                      </pre>
-                    </div>
-                  )}
-                </section>
-              )}
-
-              {/* 6. 핵심 강점 및 도입 시 고려사항 */}
+              {/* 6. Pros & Cons */}
               {report.prosCons && (
-                <section className="space-y-2.5">
-                  <div className="text-xs font-bold text-slate-800 dark:text-[#f0f6fc] uppercase tracking-wide">
-                    6. 강점 및 도입 전 고려사항
-                  </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
-                    <div className="bg-slate-50 dark:bg-[#21262d]/50 border border-slate-200 dark:border-[#30363d] rounded-lg p-3 space-y-1.5">
-                      <span className="font-bold text-emerald-600 dark:text-emerald-400 flex items-center gap-1.5">
-                        <CheckCircle2 className="w-3.5 h-3.5" />
+                <section className="py-5">
+                  <h3 className="text-xs font-mono uppercase tracking-wider text-[#696973] dark:text-[#8993a1] mb-3">
+                    06 · 강점 및 도입 전 고려사항
+                  </h3>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+                    <div>
+                      <h4 className="text-[13px] font-semibold text-emerald-700 dark:text-emerald-400 mb-2">
                         주요 장점
-                      </span>
-                      <ul className="space-y-1 text-slate-600 dark:text-[#8b949e]">
+                      </h4>
+                      <ul className="space-y-1.5 text-[13.5px] leading-[1.65] text-[#3f3f46] dark:text-[#c4ccd6]">
                         {report.prosCons.strengths.map((s, idx) => (
-                          <li key={idx} className="flex items-start gap-1.5">
-                            <span>•</span>
+                          <li key={idx} className="flex items-start gap-2">
+                            <span className="text-emerald-600 dark:text-emerald-400 shrink-0">+</span>
                             <span>{s}</span>
                           </li>
                         ))}
                       </ul>
                     </div>
 
-                    <div className="bg-slate-50 dark:bg-[#21262d]/50 border border-slate-200 dark:border-[#30363d] rounded-lg p-3 space-y-1.5">
-                      <span className="font-bold text-amber-600 dark:text-amber-400 flex items-center gap-1.5">
-                        <AlertCircle className="w-3.5 h-3.5" />
+                    <div className="pt-3 sm:pt-0 border-t sm:border-t-0 sm:border-l border-[#ecebe8] dark:border-[#222833] sm:pl-6">
+                      <h4 className="text-[13px] font-semibold text-amber-700 dark:text-amber-400 mb-2">
                         도입 시 고려사항
-                      </span>
-                      <ul className="space-y-1 text-slate-600 dark:text-[#8b949e]">
+                      </h4>
+                      <ul className="space-y-1.5 text-[13.5px] leading-[1.65] text-[#3f3f46] dark:text-[#c4ccd6]">
                         {report.prosCons.considerations.map((c, idx) => (
-                          <li key={idx} className="flex items-start gap-1.5">
-                            <span>•</span>
+                          <li key={idx} className="flex items-start gap-2">
+                            <span className="text-amber-600 dark:text-amber-400 shrink-0">!</span>
                             <span>{c}</span>
                           </li>
                         ))}
@@ -379,21 +386,24 @@ export function TechReportModal({ item, isOpen, onClose }: TechReportModalProps)
                   </div>
                 </section>
               )}
-            </>
+            </div>
           ) : (
-            /* Graceful Fallback for Legacy Archives without report field */
-            <div className="py-8 text-center space-y-3">
-              <div className="inline-flex p-3 rounded-full bg-slate-100 dark:bg-[#21262d] text-slate-500">
-                <FileText className="w-6 h-6" />
+            <div className="py-10 text-center space-y-3">
+              <div className="inline-flex p-3 rounded-full bg-[#f3f3f1] dark:bg-[#1c212b] text-[#696973] dark:text-[#8993a1]">
+                <FileText className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-semibold">이전 아카이브 요약 정보</h3>
-              <p className="text-xs text-slate-500 dark:text-[#8b949e] max-w-md mx-auto">
-                해당 저장소는 한페이지 정리 도입 이전 아카이브에 수집된 항목입니다. 기본 AI 요약 정보를 제공합니다.
+              <h3 className="text-[15px] font-semibold">이전 아카이브 요약 정보</h3>
+              <p className="text-[13px] text-[#696973] dark:text-[#8993a1] max-w-md mx-auto">
+                해당 저장소는 한페이지 정리 도입 이전 아카이브에 수집된 항목입니다. 기본 요약 정보를 제공합니다.
               </p>
-              <div className="bg-slate-50 dark:bg-[#21262d] border border-slate-200 dark:border-[#30363d] rounded-xl p-4 text-left max-w-lg mx-auto text-xs space-y-2">
-                <p className="font-semibold text-slate-800 dark:text-[#f0f6fc]">{item.summaryKo}</p>
+              <div className="bg-[#f8f8f7] dark:bg-[#0e1116] border border-[#e6e5e2] dark:border-[#262c36] rounded-xl p-4 text-left max-w-lg mx-auto text-[14px] space-y-2">
+                <p className="font-medium text-[#141413] dark:text-[#eef2f6] leading-relaxed">
+                  {item.summaryKo}
+                </p>
                 {item.keyFeaturesKo?.map((k, i) => (
-                  <p key={i} className="text-slate-600 dark:text-[#8b949e]">• {k}</p>
+                  <p key={i} className="text-[13px] text-[#52525b] dark:text-[#9aa4b2]">
+                    – {k}
+                  </p>
                 ))}
               </div>
             </div>

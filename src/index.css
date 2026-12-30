@@ -3,45 +3,77 @@
 @tailwind utilities;
 
 @layer base {
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  :root {
+    --accent-color: #0969da;
+    --scrollbar-thumb: #8c8c86;
+    --scrollbar-track: transparent;
+    color-scheme: light;
+    caret-color: var(--accent-color);
+    accent-color: var(--accent-color);
   }
 
-  /* Browser Surfaces Polish: Selection, Caret, Scrollbar, Focus outline */
+  :root.dark {
+    --accent-color: #58a6ff;
+    --scrollbar-thumb: #596370;
+    --scrollbar-track: transparent;
+    color-scheme: dark;
+  }
+
+  html {
+    font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+      "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto,
+      sans-serif;
+    text-rendering: optimizeLegibility;
+    -webkit-text-size-adjust: 100%;
+    scrollbar-width: thin;
+    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  }
+
+  body {
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
   ::selection {
-    background-color: #0284c7;
+    background-color: rgba(9, 105, 218, 0.18);
+    color: inherit;
+  }
+
+  .dark ::selection {
+    background-color: rgba(88, 166, 255, 0.28);
     color: #ffffff;
   }
 
-  :root {
-    caret-color: #0284c7;
-  }
+  /* Legacy WebKit fallback only where standard scrollbar-color is unsupported */
+  @supports not (scrollbar-color: auto) {
+    html {
+      scrollbar-width: auto;
+    }
 
-  /* Custom minimal developer scrollbars */
-  ::-webkit-scrollbar {
-    width: 8px;
-    height: 8px;
-  }
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
 
-  ::-webkit-scrollbar-track {
-    background: transparent;
-  }
+    ::-webkit-scrollbar-track {
+      background: var(--scrollbar-track);
+    }
 
-  ::-webkit-scrollbar-thumb {
-    background: #cbd5e1;
-    border-radius: 9999px;
+    ::-webkit-scrollbar-thumb {
+      background: var(--scrollbar-thumb);
+      border-radius: 9999px;
+    }
   }
+}
 
-  .dark ::-webkit-scrollbar-thumb {
-    background: #30363d;
+@layer utilities {
+  /* Hide scrollbar while keeping touch/wheel horizontal scroll for filter chips */
+  .no-scrollbar {
+    scrollbar-width: none;
   }
-
-  ::-webkit-scrollbar-thumb:hover {
-    background: #94a3b8;
-  }
-
-  .dark ::-webkit-scrollbar-thumb:hover {
-    background: #484f58;
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
   }
 }
 
@@ -50,7 +82,10 @@
     background: #ffffff !important;
     color: #000000 !important;
   }
-  header, nav, footer, .no-print {
+  header,
+  nav,
+  footer,
+  .no-print {
     display: none !important;
   }
   .tech-report-modal-content {

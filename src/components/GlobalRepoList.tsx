@@ -1,6 +1,6 @@
 import { GlobalSearchIndexItem } from '../types/trend';
 import { GlobalRepoCard } from './GlobalRepoCard';
-import { SearchX, Loader2, Sparkles, Calendar } from 'lucide-react';
+import { SearchX, Loader2 } from 'lucide-react';
 
 interface GlobalRepoListProps {
   items: GlobalSearchIndexItem[];
@@ -25,8 +25,8 @@ export function GlobalRepoList({
 }: GlobalRepoListProps) {
   if (isLoading) {
     return (
-      <div className="flex flex-col items-center justify-center py-24 text-slate-400">
-        <Loader2 className="w-8 h-8 animate-spin text-sky-500 mb-3" />
+      <div className="flex flex-col items-center justify-center py-20 text-[#696973] dark:text-[#8993a1]">
+        <Loader2 className="w-6 h-6 animate-spin text-[#141413] dark:text-[#eef2f6] mb-3" />
         <p className="text-sm">전체 아카이브 인덱스를 불러오는 중입니다...</p>
       </div>
     );
@@ -34,20 +34,21 @@ export function GlobalRepoList({
 
   if (items.length === 0) {
     return (
-      <div className="flex flex-col items-center justify-center py-20 px-4 text-center bg-white dark:bg-[#161b22] border border-slate-200 dark:border-[#30363d] rounded-2xl shadow-sm dark:shadow-lg dark:shadow-black/20">
-        <div className="w-12 h-12 rounded-full bg-slate-100 dark:bg-[#21262d] flex items-center justify-center text-slate-400 dark:text-[#8b949e] mb-3">
-          <SearchX className="w-6 h-6" />
+      <div className="flex flex-col items-center justify-center py-16 px-4 text-center bg-white dark:bg-[#151921] border border-[#e6e5e2] dark:border-[#262c36] rounded-xl">
+        <div className="w-10 h-10 rounded-full bg-[#f3f3f1] dark:bg-[#1c212b] flex items-center justify-center text-[#696973] dark:text-[#8993a1] mb-3">
+          <SearchX className="w-5 h-5" />
         </div>
-        <h3 className="text-base font-semibold text-slate-900 dark:text-[#f0f6fc] mb-1">
+        <h3 className="text-[15px] font-semibold text-[#141413] dark:text-[#eef2f6] mb-1">
           전체 아카이브에서 일치하는 프로젝트가 없습니다
         </h3>
-        <p className="text-xs text-slate-500 dark:text-[#8b949e] max-w-sm mb-4">
-          검색어 철자를 확인하시거나 언어 필터를 전체(All)로 변경해 보세요.
+        <p className="text-[13px] text-[#696973] dark:text-[#8993a1] max-w-sm mb-4">
+          검색어 철자를 확인하거나 언어 필터를 전체(All)로 변경해 보세요.
         </p>
         {onResetFilters && (
           <button
+            type="button"
             onClick={onResetFilters}
-            className="px-4 py-2 rounded-xl text-xs font-semibold bg-sky-500 hover:bg-sky-600 text-white shadow-md shadow-sky-500/20 transition-colors"
+            className="px-4 py-2 rounded-lg text-[13px] font-medium bg-[#141413] hover:bg-[#2a2a28] dark:bg-[#eef2f6] dark:hover:bg-white text-white dark:text-[#0e1116] transition-colors"
           >
             필터 초기화
           </button>
@@ -57,22 +58,21 @@ export function GlobalRepoList({
   }
 
   return (
-    <div>
-      <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-sky-100 dark:bg-sky-950/50 text-sky-700 dark:text-sky-300 border border-sky-200 dark:border-sky-800">
-            <Sparkles className="w-3.5 h-3.5" />
-            전체 아카이브 통합 검색 결과: {items.length}개 프로젝트
-          </span>
-          {archiveStartDate && (
-            <span className="inline-flex items-center gap-1 text-xs text-slate-500 dark:text-[#8b949e]">
-              <Calendar className="w-3.5 h-3.5 text-slate-400 dark:text-[#8b949e]" />
-              수집 시작일: <strong className="font-mono text-slate-800 dark:text-[#f0f6fc]">{archiveStartDate}</strong>
-            </span>
-          )}
-        </div>
+    <div className="space-y-3.5">
+      <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#696973] dark:text-[#8993a1]">
+        <span>
+          전체 아카이브 검색 결과{' '}
+          <strong className="font-semibold text-[#141413] dark:text-[#eef2f6] tabular-nums">
+            {items.length}
+          </strong>
+          개 프로젝트
+        </span>
+        {archiveStartDate && (
+          <span className="font-mono tabular-nums">수집 시작일 {archiveStartDate}</span>
+        )}
       </div>
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+
+      <div className="space-y-3.5">
         {items.map((item, idx) => (
           <GlobalRepoCard
             key={item.id}

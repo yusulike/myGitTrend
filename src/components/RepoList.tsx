@@ -23,8 +23,8 @@ export function RepoList({
 }: RepoListProps) {
   if (isLoading) {
     return (
-      <div className="flex flex-col items-center justify-center py-24 text-slate-400">
-        <Loader2 className="w-8 h-8 animate-spin text-brand-500 mb-3" />
+      <div className="flex flex-col items-center justify-center py-20 text-[#696973] dark:text-[#8993a1]">
+        <Loader2 className="w-6 h-6 animate-spin text-[#141413] dark:text-[#eef2f6] mb-3" />
         <p className="text-sm">트렌드 데이터를 불러오는 중입니다...</p>
       </div>
     );
@@ -32,20 +32,21 @@ export function RepoList({
 
   if (items.length === 0) {
     return (
-      <div className="flex flex-col items-center justify-center py-20 px-4 text-center bg-white dark:bg-[#161b22] border border-slate-200 dark:border-[#30363d] rounded-2xl shadow-sm dark:shadow-lg dark:shadow-black/20">
-        <div className="w-12 h-12 rounded-full bg-slate-100 dark:bg-[#21262d] flex items-center justify-center text-slate-400 dark:text-[#8b949e] mb-3">
-          <SearchX className="w-6 h-6" />
+      <div className="flex flex-col items-center justify-center py-16 px-4 text-center bg-white dark:bg-[#151921] border border-[#e6e5e2] dark:border-[#262c36] rounded-xl">
+        <div className="w-10 h-10 rounded-full bg-[#f3f3f1] dark:bg-[#1c212b] flex items-center justify-center text-[#696973] dark:text-[#8993a1] mb-3">
+          <SearchX className="w-5 h-5" />
         </div>
-        <h3 className="text-base font-semibold text-slate-900 dark:text-[#f0f6fc] mb-1">
+        <h3 className="text-[15px] font-semibold text-[#141413] dark:text-[#eef2f6] mb-1">
           검색 및 필터 조건에 맞는 프로젝트가 없습니다
         </h3>
-        <p className="text-xs text-slate-500 dark:text-[#8b949e] max-w-sm mb-4">
-          다른 검색어를 입력하시거나 언어/기간 필터를 조정해 보세요.
+        <p className="text-[13px] text-[#696973] dark:text-[#8993a1] max-w-sm mb-4">
+          다른 검색어를 입력하거나 언어·기간 필터를 조정해 보세요.
         </p>
         {onResetFilters && (
           <button
+            type="button"
             onClick={onResetFilters}
-            className="px-4 py-2 rounded-xl text-xs font-semibold bg-sky-500 hover:bg-sky-600 text-white shadow-md shadow-sky-500/20 transition-colors"
+            className="px-4 py-2 rounded-lg text-[13px] font-medium bg-[#141413] hover:bg-[#2a2a28] dark:bg-[#eef2f6] dark:hover:bg-white text-white dark:text-[#0e1116] transition-colors"
           >
             필터 초기화
           </button>
@@ -55,7 +56,7 @@ export function RepoList({
   }
 
   return (
-    <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+    <div className="space-y-3.5">
       {items.map((item, idx) => (
         <RepoCard
           key={item.id}

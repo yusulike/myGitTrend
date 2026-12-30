@@ -24,7 +24,6 @@ export function BookmarkDrawer({
   onToggleBookmark,
   onClearAll,
 }: BookmarkDrawerProps) {
-  // Close on Escape key
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape' && isOpen) onClose();
@@ -36,39 +35,38 @@ export function BookmarkDrawer({
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 overflow-hidden">
+    <div className="fixed inset-0 z-50 overflow-hidden" role="dialog" aria-modal="true" aria-label="저장한 레포지토리">
       {/* Backdrop */}
       <div
-        className="fixed inset-0 bg-slate-900/40 backdrop-blur-sm transition-opacity"
+        className="fixed inset-0 bg-black/45 dark:bg-black/70 backdrop-blur-[2px]"
         onClick={onClose}
       />
 
-      <div className="fixed inset-y-0 right-0 max-w-full flex pl-10">
-        <div className="w-screen max-w-md bg-white dark:bg-[#161b22] shadow-2xl flex flex-col border-l border-slate-200 dark:border-[#30363d]">
+      <div className="fixed inset-y-0 right-0 max-w-full flex pl-8 sm:pl-10">
+        <div className="w-screen max-w-md bg-white dark:bg-[#151921] shadow-2xl flex flex-col border-l border-[#e6e5e2] dark:border-[#262c36]">
           {/* Header */}
-          <div className="p-4 sm:p-5 border-b border-slate-200 dark:border-[#30363d] flex items-center justify-between">
-            <div className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-lg bg-amber-50 dark:bg-amber-950/60 border border-amber-200 dark:border-amber-800/60 flex items-center justify-center text-amber-500 dark:text-amber-400">
-                <Bookmark className="w-4 h-4 fill-amber-500 dark:fill-amber-400" />
-              </div>
-              <h2 className="text-base font-bold text-slate-900 dark:text-[#f0f6fc]">
-                저장한 레포지토리 ({items.length})
-              </h2>
-            </div>
+          <div className="px-5 py-4 border-b border-[#e6e5e2] dark:border-[#262c36] flex items-center justify-between gap-2">
+            <h2 className="text-[15px] font-semibold text-[#141413] dark:text-[#eef2f6]">
+              저장한 레포지토리 ({items.length})
+            </h2>
             <div className="flex items-center gap-1">
               {items.length > 0 && (
                 <button
+                  type="button"
                   onClick={onClearAll}
-                  className="p-1.5 text-slate-400 dark:text-[#8b949e] hover:text-rose-500 dark:hover:text-rose-400 rounded-lg hover:bg-slate-100 dark:hover:bg-[#21262d] transition-colors"
+                  className="w-8 h-8 inline-flex items-center justify-center text-[#696973] dark:text-[#8993a1] hover:text-rose-600 dark:hover:text-rose-400 rounded-lg hover:bg-[#f3f3f1] dark:hover:bg-[#1c212b] transition-colors"
                   title="모두 삭제"
+                  aria-label="모두 삭제"
                 >
                   <Trash2 className="w-4 h-4" />
                 </button>
               )}
               <button
+                type="button"
                 onClick={onClose}
-                className="p-1.5 text-slate-400 dark:text-[#8b949e] hover:text-slate-700 dark:hover:text-[#f0f6fc] rounded-lg hover:bg-slate-100 dark:hover:bg-[#21262d] transition-colors"
+                className="w-8 h-8 inline-flex items-center justify-center text-[#696973] dark:text-[#8993a1] hover:text-[#141413] dark:hover:text-[#eef2f6] rounded-lg hover:bg-[#f3f3f1] dark:hover:bg-[#1c212b] transition-colors"
                 title="닫기"
+                aria-label="닫기"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -76,63 +74,67 @@ export function BookmarkDrawer({
           </div>
 
           {/* Body */}
-          <div className="flex-1 overflow-y-auto p-4 sm:p-5 space-y-3">
+          <div className="flex-1 overflow-y-auto px-5 py-4">
             {items.length === 0 ? (
-              <div className="h-full flex flex-col items-center justify-center text-center py-16 text-slate-400 dark:text-[#8b949e]">
-                <Bookmark className="w-10 h-10 mb-2 stroke-1 text-slate-300 dark:text-[#484f58]" />
-                <p className="text-sm font-medium text-slate-700 dark:text-[#c9d1d9]">
+              <div className="h-full flex flex-col items-center justify-center text-center py-16 text-[#696973] dark:text-[#8993a1]">
+                <Bookmark className="w-8 h-8 mb-3 stroke-[1.5] text-[#c8c7c2] dark:text-[#3b434f]" />
+                <p className="text-sm font-medium text-[#141413] dark:text-[#eef2f6]">
                   아직 북마크한 레포지토리가 없습니다
                 </p>
-                <p className="text-xs text-slate-500 dark:text-[#8b949e] mt-1 max-w-xs">
-                  마음에 드는 프로젝트의 북마크 아이콘을 눌러 저장해보세요.
+                <p className="text-xs text-[#696973] dark:text-[#8993a1] mt-1 max-w-xs">
+                  관심 있는 프로젝트의 북마크 아이콘을 눌러 저장해 보세요.
                 </p>
               </div>
             ) : (
-              items.map((item) => (
-                <div
-                  key={item.id}
-                  className="p-3.5 rounded-xl border border-slate-200 dark:border-[#30363d] bg-slate-50 dark:bg-[#0d1117] hover:border-slate-300 dark:hover:border-[#8b949e] transition-all flex items-start justify-between gap-3 group"
-                >
-                  <div className="min-w-0 flex-1">
-                    <a
-                      href={item.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-sm font-bold text-slate-900 dark:text-[#f0f6fc] hover:text-sky-600 dark:hover:text-[#58a6ff] flex items-center gap-1.5 break-all"
-                    >
-                      <span>{item.id}</span>
-                      <ExternalLink className="w-3 h-3 text-slate-400 dark:text-[#8b949e] opacity-0 group-hover:opacity-100 transition-opacity" />
-                    </a>
-                    <p className="text-xs font-medium text-slate-600 dark:text-[#c9d1d9] mt-1 line-clamp-2">
-                      {item.summaryKo || '현재 트렌드 목록에 없는 저장된 레포지토리입니다.'}
-                    </p>
-                    {(item.language || typeof item.stars === 'number') && (
-                      <div className="flex items-center gap-2 mt-2 text-[11px] text-slate-500 dark:text-[#8b949e]">
-                        {item.language && (
-                          <span className="font-semibold text-slate-700 dark:text-[#f0f6fc]">
-                            {item.language}
-                          </span>
-                        )}
-                        {item.language && typeof item.stars === 'number' && <span>•</span>}
-                        {typeof item.stars === 'number' && (
-                          <span className="flex items-center gap-0.5 font-medium text-slate-600 dark:text-[#c9d1d9]">
-                            <Star className="w-3 h-3 text-amber-500 dark:text-amber-400 fill-amber-500 dark:fill-amber-400" />
-                            {item.stars.toLocaleString()}
-                          </span>
-                        )}
-                      </div>
-                    )}
-                  </div>
-
-                  <button
-                    onClick={() => onToggleBookmark(item.id)}
-                    className="p-1 text-slate-400 dark:text-[#8b949e] hover:text-rose-500 dark:hover:text-rose-400 transition-colors shrink-0"
-                    title="북마크 해제"
+              <div className="divide-y divide-[#ecebe8] dark:divide-[#222833]">
+                {items.map((item) => (
+                  <div
+                    key={item.id}
+                    className="py-3.5 first:pt-0 flex items-start justify-between gap-3 group"
                   >
-                    <X className="w-4 h-4" />
-                  </button>
-                </div>
-              ))
+                    <div className="min-w-0 flex-1">
+                      <a
+                        href={item.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[14px] font-semibold text-[#141413] dark:text-[#eef2f6] hover:text-[#0969da] dark:hover:text-[#58a6ff] inline-flex items-center gap-1 break-all transition-colors"
+                      >
+                        <span>{item.id}</span>
+                        <ExternalLink className="w-3 h-3 text-[#82828a] dark:text-[#6e7785] shrink-0" />
+                      </a>
+                      <p className="text-[13px] leading-relaxed text-[#52525b] dark:text-[#b4becb] mt-1 line-clamp-2">
+                        {item.summaryKo || '현재 트렌드 목록에 없는 저장된 레포지토리입니다.'}
+                      </p>
+                      {(item.language || typeof item.stars === 'number') && (
+                        <div className="flex items-center gap-2 mt-1.5 text-xs text-[#696973] dark:text-[#8993a1] tabular-nums">
+                          {item.language && (
+                            <span className="font-medium text-[#3f3f46] dark:text-[#c4ccd6]">
+                              {item.language}
+                            </span>
+                          )}
+                          {item.language && typeof item.stars === 'number' && <span>·</span>}
+                          {typeof item.stars === 'number' && (
+                            <span className="inline-flex items-center gap-1">
+                              <Star className="w-3 h-3 text-[#82828a] dark:text-[#6e7785]" />
+                              {item.stars.toLocaleString()}
+                            </span>
+                          )}
+                        </div>
+                      )}
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={() => onToggleBookmark(item.id)}
+                      className="w-7 h-7 inline-flex items-center justify-center rounded-md text-[#82828a] dark:text-[#6e7785] hover:text-rose-600 dark:hover:text-rose-400 hover:bg-[#f3f3f1] dark:hover:bg-[#1c212b] transition-colors shrink-0"
+                      title="북마크 해제"
+                      aria-label={`${item.id} 북마크 해제`}
+                    >
+                      <X className="w-4 h-4" />
+                    </button>
+                  </div>
+                ))}
+              </div>
             )}
           </div>
         </div>

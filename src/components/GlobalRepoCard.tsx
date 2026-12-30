@@ -3,15 +3,10 @@ import { GlobalSearchIndexItem } from '../types/trend';
 import {
   Star,
   GitFork,
-  Flame,
   Bookmark,
   Copy,
   Check,
   ExternalLink,
-  Calendar,
-  History,
-  Sparkles,
-  Crown,
 } from 'lucide-react';
 
 interface GlobalRepoCardProps {
@@ -25,17 +20,17 @@ interface GlobalRepoCardProps {
 
 const LANGUAGE_COLORS: Record<string, string> = {
   TypeScript: '#3178c6',
-  JavaScript: '#f1e05a',
+  JavaScript: '#e0c740',
   Python: '#3572A5',
-  Rust: '#dea584',
+  Rust: '#c27a56',
   Go: '#00ADD8',
-  'C++': '#f34b7d',
-  C: '#555555',
+  'C++': '#e04572',
+  C: '#64748b',
   Java: '#b07219',
-  Kotlin: '#A97BFF',
-  Swift: '#F05138',
+  Kotlin: '#8f63e8',
+  Swift: '#e04d34',
   PHP: '#4F5D95',
-  Ruby: '#701516',
+  Ruby: '#9e2627',
 };
 
 export function GlobalRepoCard({
@@ -56,12 +51,12 @@ export function GlobalRepoCard({
     setTimeout(() => setCopied(false), 2000);
   };
 
-  const langColor = LANGUAGE_COLORS[item.language] || '#94a3b8';
+  const langColor = LANGUAGE_COLORS[item.language] || '#8b949e';
   const cardId = `global-repo-card-${item.id.replace(/[/.]/g, '-')}`;
 
   const displayedDates = showAllDates
     ? item.appearedDates
-    : item.appearedDates.slice(0, 4);
+    : item.appearedDates.slice(0, 5);
 
   const firstAppeared =
     item.appearedDates.length > 0
@@ -71,180 +66,153 @@ export function GlobalRepoCard({
   return (
     <article
       id={cardId}
-      className="group bg-white dark:bg-[#161b22] border border-slate-200 dark:border-[#30363d] rounded-2xl p-5 hover:border-sky-500/60 dark:hover:border-[#58a6ff]/60 shadow-sm hover:shadow-md dark:shadow-lg dark:shadow-black/30 dark:hover:shadow-black/50 transition-all flex flex-col justify-between"
+      className="group bg-white dark:bg-[#151921] border border-[#e6e5e2] dark:border-[#262c36] hover:border-[#cfceca] dark:hover:border-[#3a4352] rounded-xl p-4 sm:p-5 transition-colors"
     >
-      <div>
-        {/* Header row: Owner/Repo + Quick Actions */}
-        <div className="flex items-start justify-between gap-3 mb-2.5">
-          <div className="min-w-0 flex-1 flex items-center gap-2 flex-wrap">
-            {/* Crown Badge for Top 1, 2, 3 located to the left of the title */}
-            {rank === 1 && (
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-xs font-black bg-amber-100/90 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 border border-amber-300 dark:border-amber-700/80 shrink-0 shadow-xs">
-                <Crown className="w-3.5 h-3.5 text-amber-500 fill-amber-400 shrink-0" />
-                <span>1위</span>
-              </span>
-            )}
-            {rank === 2 && (
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-xs font-black bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-300 dark:border-slate-600 shrink-0 shadow-xs">
-                <Crown className="w-3.5 h-3.5 text-slate-400 dark:text-slate-300 fill-slate-300 dark:fill-slate-500 shrink-0" />
-                <span>2위</span>
-              </span>
-            )}
-            {rank === 3 && (
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-xs font-black bg-orange-100/90 dark:bg-orange-950/60 text-orange-800 dark:text-orange-300 border border-orange-300/80 dark:border-orange-700/60 shrink-0 shadow-xs">
-                <Crown className="w-3.5 h-3.5 text-orange-600 dark:text-orange-400 fill-orange-500/80 shrink-0" />
-                <span>3위</span>
-              </span>
-            )}
+      {/* Header Row */}
+      <div className="flex items-start justify-between gap-3">
+        <div className="min-w-0 flex-1 flex items-baseline gap-2.5">
+          {typeof rank === 'number' && (
+            <span
+              className={`font-mono text-xs tabular-nums shrink-0 ${
+                rank <= 3
+                  ? 'font-semibold text-[#141413] dark:text-[#eef2f6]'
+                  : 'text-[#82828a] dark:text-[#6e7785]'
+              }`}
+            >
+              {String(rank).padStart(2, '0')}
+            </span>
+          )}
 
+          <h3 className="min-w-0 text-[16px] sm:text-[17px] leading-snug tracking-[-0.015em] break-words">
             <a
               href={item.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group-hover:text-sky-600 dark:group-hover:text-[#58a6ff] font-bold text-base sm:text-lg text-slate-900 dark:text-[#f0f6fc] inline-flex items-center gap-1.5 break-all transition-colors"
+              className="inline-flex items-baseline gap-1 flex-wrap text-[#141413] dark:text-[#eef2f6] hover:text-[#0969da] dark:hover:text-[#58a6ff] transition-colors"
             >
-              <span className="text-slate-500 dark:text-[#8b949e] font-normal">
+              <span className="font-normal text-[#696973] dark:text-[#8993a1]">
                 {item.owner} /
               </span>
-              <span>{item.repo}</span>
-              <ExternalLink className="w-3.5 h-3.5 text-slate-400 dark:text-[#8b949e] opacity-0 group-hover:opacity-100 transition-opacity shrink-0" />
+              <span className="font-semibold">{item.repo}</span>
+              <ExternalLink className="w-3.5 h-3.5 text-[#82828a] dark:text-[#6e7785] self-center shrink-0 opacity-70 group-hover:opacity-100 transition-opacity" />
             </a>
-          </div>
-
-          <div className="flex items-center gap-1.5 shrink-0">
-            {/* Clone URL Copy */}
-            <button
-              onClick={handleCopyClone}
-              className="p-1.5 rounded-lg text-slate-500 dark:text-[#8b949e] hover:text-slate-900 dark:hover:text-[#f0f6fc] hover:bg-slate-100 dark:hover:bg-[#21262d] border border-transparent hover:border-slate-200 dark:hover:border-[#30363d] transition-colors"
-              title="git clone 명령어 복사"
-            >
-              {copied ? (
-                <Check className="w-4 h-4 text-emerald-500 dark:text-emerald-400" />
-              ) : (
-                <Copy className="w-4 h-4" />
-              )}
-            </button>
-
-            {/* Bookmark button */}
-            <button
-              onClick={() => onToggleBookmark(item.id)}
-              className={`p-1.5 rounded-lg border transition-colors ${
-                isBookmarked
-                  ? 'text-amber-500 bg-amber-50 dark:bg-amber-950/30 border-amber-200 dark:border-amber-800'
-                  : 'text-slate-500 dark:text-[#8b949e] hover:text-amber-500 hover:bg-slate-100 dark:hover:bg-[#21262d] border-transparent hover:border-slate-200 dark:hover:border-[#30363d]'
-              }`}
-              title={isBookmarked ? '북마크 해제' : '북마크 추가'}
-            >
-              <Bookmark
-                className={`w-4 h-4 ${isBookmarked ? 'fill-amber-500' : ''}`}
-              />
-            </button>
-          </div>
+          </h3>
         </div>
 
-        {/* Global Archive Appearance Badge */}
-        <div className="flex flex-wrap items-center gap-2 mb-3">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-semibold bg-sky-50 dark:bg-sky-950/40 text-sky-700 dark:text-sky-300 border border-sky-200 dark:border-sky-800">
-            <History className="w-3.5 h-3.5 text-sky-500" />
-            총 {item.appearedDates.length}일간 트렌드 진입
-          </span>
-          <span className="text-xs text-slate-500 dark:text-[#8b949e]">
-            최초: <span className="font-mono text-slate-700 dark:text-[#c9d1d9]">{firstAppeared}</span> · 최근: <span className="font-mono text-slate-700 dark:text-[#c9d1d9]">{item.lastAppeared}</span>
-          </span>
+        <div className="flex items-center gap-1 shrink-0 -mt-1 -mr-1">
+          <button
+            type="button"
+            onClick={handleCopyClone}
+            className="w-8 h-8 inline-flex items-center justify-center rounded-lg text-[#696973] dark:text-[#8993a1] hover:text-[#141413] dark:hover:text-[#eef2f6] hover:bg-[#f3f3f1] dark:hover:bg-[#1c212b] transition-colors"
+            title="git clone 명령어 복사"
+            aria-label="git clone 명령어 복사"
+          >
+            {copied ? (
+              <Check className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
+            ) : (
+              <Copy className="w-4 h-4" />
+            )}
+          </button>
+
+          <button
+            type="button"
+            onClick={() => onToggleBookmark(item.id)}
+            className={`w-8 h-8 inline-flex items-center justify-center rounded-lg transition-colors ${
+              isBookmarked
+                ? 'text-amber-600 dark:text-amber-400 bg-amber-500/10'
+                : 'text-[#696973] dark:text-[#8993a1] hover:text-amber-600 dark:hover:text-amber-400 hover:bg-[#f3f3f1] dark:hover:bg-[#1c212b]'
+            }`}
+            title={isBookmarked ? '북마크 해제' : '북마크 추가'}
+            aria-label={isBookmarked ? '북마크 해제' : '북마크 추가'}
+          >
+            <Bookmark className={`w-4 h-4 ${isBookmarked ? 'fill-current' : ''}`} />
+          </button>
         </div>
-
-        {/* Korean AI Summary */}
-        <div className="mb-3.5 p-3 rounded-xl bg-slate-50 dark:bg-[#0d1117] border border-slate-100 dark:border-[#21262d]">
-          <div className="flex items-center gap-1.5 mb-1.5 text-xs font-semibold text-sky-700 dark:text-[#58a6ff]">
-            <Sparkles className="w-3.5 h-3.5 text-sky-500" />
-            <span>핵심 요약</span>
-          </div>
-          <p className="text-sm text-slate-700 dark:text-[#c9d1d9] leading-relaxed">
-            {item.summaryKo || item.description}
-          </p>
-        </div>
-
-        {/* Appearance History Dates */}
-        {item.appearedDates.length > 0 && (
-          <div className="mb-4">
-            <div className="text-[11px] font-medium text-slate-500 dark:text-[#8b949e] mb-1.5 flex items-center gap-1">
-              <Calendar className="w-3 h-3" />
-              <span>등장 일자 (클릭하여 해당 날짜 트렌드로 이동):</span>
-            </div>
-            <div className="flex flex-wrap items-center gap-1.5">
-              {displayedDates.map((date) => (
-                <button
-                  key={date}
-                  onClick={() => onSelectDate?.(date)}
-                  className="px-2 py-0.5 rounded text-xs font-mono bg-slate-100 dark:bg-[#21262d] text-slate-700 dark:text-[#c9d1d9] hover:bg-sky-100 hover:text-sky-700 dark:hover:bg-sky-950/50 dark:hover:text-sky-300 border border-slate-200 dark:border-[#30363d] transition-colors"
-                  title={`${date} 트렌드 보기`}
-                >
-                  {date}
-                </button>
-              ))}
-              {item.appearedDates.length > 4 && (
-                <button
-                  onClick={() => setShowAllDates(!showAllDates)}
-                  className="text-xs text-sky-600 dark:text-sky-400 hover:underline px-1 py-0.5 font-medium"
-                >
-                  {showAllDates ? '접기' : `+${item.appearedDates.length - 4}개 더보기`}
-                </button>
-              )}
-            </div>
-          </div>
-        )}
-
-        {/* Category Tags */}
-        {item.tags && item.tags.length > 0 && (
-          <div className="flex flex-wrap gap-1.5 mb-4">
-            {item.tags.map((tag) => (
-              <button
-                key={tag}
-                onClick={() => onTagClick?.(tag)}
-                className="px-2 py-0.5 rounded-md text-xs font-medium bg-slate-100 dark:bg-[#21262d] text-slate-600 dark:text-[#8b949e] hover:bg-sky-100 hover:text-sky-700 dark:hover:bg-sky-950/50 dark:hover:text-[#58a6ff] transition-colors"
-              >
-                #{tag}
-              </button>
-            ))}
-          </div>
-        )}
       </div>
 
-      {/* Footer Metrics */}
-      <div className="pt-3 border-t border-slate-100 dark:border-[#21262d] flex items-center justify-between text-xs text-slate-500 dark:text-[#8b949e]">
-        <div className="flex items-center gap-3">
-          {item.language && (
-            <div className="flex items-center gap-1.5 font-medium">
-              <span
-                className="w-2.5 h-2.5 rounded-full shrink-0"
-                style={{ backgroundColor: langColor }}
-              />
-              <span className="text-slate-700 dark:text-[#c9d1d9]">
-                {item.language}
-              </span>
-            </div>
-          )}
+      {/* Inline Metadata Row */}
+      <div className="mt-2 flex flex-wrap items-center gap-x-3.5 gap-y-1 text-[13px] text-[#52525b] dark:text-[#8993a1] tabular-nums">
+        {item.language && (
+          <span className="inline-flex items-center gap-1.5 font-medium text-[#3f3f46] dark:text-[#c4ccd6]">
+            <span
+              className="w-2.5 h-2.5 rounded-full shrink-0"
+              style={{ backgroundColor: langColor }}
+              aria-hidden="true"
+            />
+            {item.language}
+          </span>
+        )}
 
-          <div className="flex items-center gap-1">
-            <Star className="w-3.5 h-3.5 text-amber-500" />
-            <span className="font-semibold text-slate-700 dark:text-[#c9d1d9]">
-              {item.stars.toLocaleString()}
-            </span>
-          </div>
+        <span className="inline-flex items-center gap-1">
+          <Star className="w-3.5 h-3.5 text-[#82828a] dark:text-[#6e7785]" />
+          <span>{item.stars.toLocaleString()}</span>
+        </span>
 
-          <div className="hidden sm:flex items-center gap-1">
-            <GitFork className="w-3.5 h-3.5" />
-            <span>{item.forks.toLocaleString()}</span>
-          </div>
-        </div>
+        <span className="inline-flex items-center gap-1">
+          <GitFork className="w-3.5 h-3.5 text-[#82828a] dark:text-[#6e7785]" />
+          <span>{item.forks.toLocaleString()}</span>
+        </span>
 
         {item.maxStarsPeriod > 0 && (
-          <div className="flex items-center gap-1 text-emerald-600 dark:text-emerald-400 font-semibold bg-emerald-50 dark:bg-emerald-950/30 px-2 py-0.5 rounded-full border border-emerald-100 dark:border-emerald-800">
-            <Flame className="w-3.5 h-3.5 text-emerald-500 fill-emerald-500" />
-            <span>최고 +{item.maxStarsPeriod.toLocaleString()}</span>
-          </div>
+          <span className="font-medium text-emerald-700 dark:text-emerald-400">
+            최고 +{item.maxStarsPeriod.toLocaleString()}
+          </span>
         )}
+
+        <span className="text-[#696973] dark:text-[#8993a1]">
+          · 총 {item.appearedDates.length}일 진입 ({firstAppeared} ~ {item.lastAppeared})
+        </span>
       </div>
+
+      {/* Summary */}
+      <p className="mt-3.5 text-[14.5px] sm:text-[15px] leading-[1.68] text-[#18181b] dark:text-[#eef2f6]">
+        {item.summaryKo || item.description}
+      </p>
+
+      {/* Appearance Dates */}
+      {item.appearedDates.length > 0 && (
+        <div className="mt-3.5 flex flex-wrap items-center gap-1.5">
+          <span className="text-xs text-[#696973] dark:text-[#8993a1] mr-1">
+            등장일
+          </span>
+          {displayedDates.map((date) => (
+            <button
+              key={date}
+              type="button"
+              onClick={() => onSelectDate?.(date)}
+              className="px-2 py-0.5 rounded-md text-xs font-mono tabular-nums bg-[#f4f3f0] dark:bg-[#1c212b] text-[#3f3f46] dark:text-[#c4ccd6] hover:text-[#0969da] dark:hover:text-[#58a6ff] border border-[#e6e5e2] dark:border-[#262c36] transition-colors"
+              title={`${date} 트렌드 보기`}
+            >
+              {date}
+            </button>
+          ))}
+          {item.appearedDates.length > 5 && (
+            <button
+              type="button"
+              onClick={() => setShowAllDates(!showAllDates)}
+              className="text-xs text-[#0969da] dark:text-[#58a6ff] hover:underline px-1 py-0.5 font-medium"
+            >
+              {showAllDates ? '접기' : `+${item.appearedDates.length - 5}개 더보기`}
+            </button>
+          )}
+        </div>
+      )}
+
+      {/* Tags */}
+      {item.tags && item.tags.length > 0 && (
+        <div className="mt-3.5 pt-3 border-t border-[#f0efec] dark:border-[#1f2530] flex flex-wrap gap-1.5">
+          {item.tags.map((tag) => (
+            <button
+              key={tag}
+              type="button"
+              onClick={() => onTagClick?.(tag)}
+              className="text-xs px-2 py-1 rounded-md bg-[#f4f3f0] dark:bg-[#1c212b] text-[#52525b] dark:text-[#9aa4b2] hover:text-[#141413] dark:hover:text-[#eef2f6] hover:bg-[#eae9e5] dark:hover:bg-[#252c38] transition-colors"
+            >
+              #{tag}
+            </button>
+          ))}
+        </div>
+      )}
     </article>
   );
 }

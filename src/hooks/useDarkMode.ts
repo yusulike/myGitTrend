@@ -15,12 +15,15 @@ export function useDarkMode() {
 
   useEffect(() => {
     try {
+      const themeMeta = document.querySelector('meta[name="theme-color"]');
       if (isDark) {
         document.documentElement.classList.add('dark');
         localStorage.setItem(THEME_KEY, 'dark');
+        if (themeMeta) themeMeta.setAttribute('content', '#0e1116');
       } else {
         document.documentElement.classList.remove('dark');
         localStorage.setItem(THEME_KEY, 'light');
+        if (themeMeta) themeMeta.setAttribute('content', '#f8f8f7');
       }
     } catch (e) {
       console.warn('Failed to update theme in localStorage:', e);

@@ -4,7 +4,6 @@ import {
   ChevronLeft,
   ChevronRight,
   ChevronDown,
-  Sparkles,
   Check,
 } from 'lucide-react';
 
@@ -45,17 +44,14 @@ export function DateSelector({
   const [isOpen, setIsOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
 
-  // Available dates set for O(1) lookup
   const availableSet = useMemo(() => new Set(availableDates), [availableDates]);
 
-  // Determine initial calendar month view
   const initialView = useMemo(() => {
     if (selectedDate) {
       const parsed = parseDateStr(selectedDate);
       if (parsed) return { year: parsed.year, month: parsed.month };
     }
     if (availableDates.length > 0) {
-      // Use the latest available date
       const sorted = [...availableDates].sort();
       const latest = sorted[sorted.length - 1];
       const parsed = parseDateStr(latest);
@@ -68,7 +64,6 @@ export function DateSelector({
   const [viewYear, setViewYear] = useState(initialView.year);
   const [viewMonth, setViewMonth] = useState(initialView.month);
 
-  // Selected date formatted for trigger button display
   const triggerLabel = useMemo(() => {
     if (!selectedDate) {
       return '실시간 최신';
@@ -83,7 +78,6 @@ export function DateSelector({
     return formatDateStr(d.getFullYear(), d.getMonth(), d.getDate());
   }, []);
 
-  // Sync view when selectedDate changes from outside
   useEffect(() => {
     if (selectedDate) {
       const parsed = parseDateStr(selectedDate);
@@ -91,24 +85,21 @@ export function DateSelector({
         setViewYear(parsed.year);
         setViewMonth(parsed.month);
       }
-    } else {
-      if (availableDates.length > 0) {
-        const sorted = [...availableDates].sort();
-        const latest = sorted[sorted.length - 1];
-        const parsed = parseDateStr(latest);
-        if (parsed) {
-          setViewYear(parsed.year);
-          setViewMonth(parsed.month);
-        }
-      } else {
-        const now = new Date();
-        setViewYear(now.getFullYear());
-        setViewMonth(now.getMonth());
+    } else if (availableDates.length > 0) {
+      const sorted = [...availableDates].sort();
+      const latest = sorted[sorted.length - 1];
+      const parsed = parseDateStr(latest);
+      if (parsed) {
+        setViewYear(parsed.year);
+        setViewMonth(parsed.month);
       }
+    } else {
+      const now = new Date();
+      setViewYear(now.getFullYear());
+      setViewMonth(now.getMonth());
     }
   }, [selectedDate, availableDates]);
 
-  // Close popover when clicking outside or pressing Escape
   useEffect(() => {
     if (!isOpen) return;
 
@@ -132,12 +123,10 @@ export function DateSelector({
     };
   }, [isOpen]);
 
-  // If no dates are available and no date selected, hide selector safely without breaking hook order
   if (availableDates.length === 0 && !selectedDate) {
     return null;
   }
 
-  // Month navigation handlers
   const handlePrevMonth = (e: React.MouseEvent) => {
     e.stopPropagation();
     if (viewMonth === 0) {
@@ -168,7 +157,6 @@ export function DateSelector({
     setIsOpen(false);
   };
 
-  // Generate calendar days grid
   const firstDayOfWeek = new Date(viewYear, viewMonth, 1).getDay();
   const totalDaysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
   const totalDaysInPrevMonth = new Date(viewYear, viewMonth, 0).getDate();
@@ -182,31 +170,31 @@ export function DateSelector({
           ? 'w-full'
           : `absolute ${
               align === 'left' ? 'left-0' : 'right-0'
-            } top-full mt-2 w-72 sm:w-80 p-4 rounded-2xl bg-white dark:bg-[#161b22] border border-slate-200 dark:border-[#30363d] shadow-xl dark:shadow-2xl dark:shadow-black/70 z-50 animate-in fade-in zoom-in-95 duration-100`
+            } top-full mt-2 w-[min(calc(100vw-2rem),19rem)] p-4 rounded-xl bg-white dark:bg-[#151921] border border-[#e6e5e2] dark:border-[#262c36] shadow-lg dark:shadow-black/60 z-50`
       }
     >
-      {/* Month Header & Controls + Quick Reset Button */}
-      <div className="flex items-center justify-between mb-1 px-0.5">
-        <div className="flex items-center gap-1.5">
-          <h3 className="text-xs font-bold text-slate-900 dark:text-[#f0f6fc] tracking-tight">
+      {/* Month Header & Controls */}
+      <div className="flex items-center justify-between mb-3">
+        <div className="flex items-center gap-1">
+          <h3 className="text-[13px] font-semibold text-[#141413] dark:text-[#eef2f6] tracking-tight tabular-nums">
             {viewYear}년 {viewMonth + 1}월
           </h3>
-          <div className="flex items-center">
+          <div className="flex items-center ml-0.5">
             <button
               type="button"
               onClick={handlePrevMonth}
               aria-label="이전 달"
-              className="p-0.5 rounded text-slate-400 hover:text-slate-800 dark:text-[#8b949e] dark:hover:text-[#f0f6fc] hover:bg-slate-200/50 dark:hover:bg-[#21262d] transition-colors focus-visible:outline-none"
+              className="w-7 h-7 inline-flex items-center justify-center rounded-md text-[#696973] hover:text-[#141413] dark:text-[#8993a1] dark:hover:text-[#eef2f6] hover:bg-[#f3f3f1] dark:hover:bg-[#1c212b] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0969da]"
             >
-              <ChevronLeft className="w-3.5 h-3.5" />
+              <ChevronLeft className="w-4 h-4" />
             </button>
             <button
               type="button"
               onClick={handleNextMonth}
               aria-label="다음 달"
-              className="p-0.5 rounded text-slate-400 hover:text-slate-800 dark:text-[#8b949e] dark:hover:text-[#f0f6fc] hover:bg-slate-200/50 dark:hover:bg-[#21262d] transition-colors focus-visible:outline-none"
+              className="w-7 h-7 inline-flex items-center justify-center rounded-md text-[#696973] hover:text-[#141413] dark:text-[#8993a1] dark:hover:text-[#eef2f6] hover:bg-[#f3f3f1] dark:hover:bg-[#1c212b] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0969da]"
             >
-              <ChevronRight className="w-3.5 h-3.5" />
+              <ChevronRight className="w-4 h-4" />
             </button>
           </div>
         </div>
@@ -214,29 +202,28 @@ export function DateSelector({
         <button
           type="button"
           onClick={handleSelectLatest}
-          className={`flex items-center gap-1 px-1.5 py-0.5 rounded text-xs font-semibold transition-colors focus-visible:outline-none ${
+          className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0969da] ${
             !selectedDate
-              ? 'bg-sky-500 text-white shadow-xs'
-              : 'bg-white dark:bg-[#21262d] text-slate-600 dark:text-[#c9d1d9] hover:bg-slate-100 dark:hover:bg-[#30363d] border border-slate-200 dark:border-[#30363d]'
+              ? 'bg-[#141413] text-white dark:bg-[#eef2f6] dark:text-[#0e1116]'
+              : 'bg-[#f3f3f1] dark:bg-[#1c212b] text-[#3f3f46] dark:text-[#c4ccd6] hover:bg-[#e6e5e2] dark:hover:bg-[#262c36]'
           }`}
         >
-          <Sparkles className="w-2.5 h-2.5 text-current" />
           <span>실시간 최신</span>
-          {!selectedDate && <Check className="w-2.5 h-2.5 text-white ml-0.5" />}
+          {!selectedDate && <Check className="w-3 h-3" />}
         </button>
       </div>
 
       {/* Weekdays Row */}
-      <div className="grid grid-cols-7 gap-0.5 text-center mb-0.5">
+      <div className="grid grid-cols-7 gap-0.5 text-center mb-1">
         {WEEKDAYS.map((day, idx) => (
           <span
             key={day}
-            className={`text-[10px] font-semibold ${
+            className={`text-[11px] font-medium py-1 ${
               idx === 0
-                ? 'text-rose-500/80 dark:text-rose-400/80'
+                ? 'text-rose-600/80 dark:text-rose-400/80'
                 : idx === 6
-                ? 'text-sky-600/80 dark:text-sky-400/80'
-                : 'text-slate-400 dark:text-[#8b949e]'
+                ? 'text-[#0969da]/80 dark:text-[#58a6ff]/80'
+                : 'text-[#696973] dark:text-[#8993a1]'
             }`}
           >
             {day}
@@ -246,20 +233,18 @@ export function DateSelector({
 
       {/* Calendar Days Grid */}
       <div className="grid grid-cols-7 gap-0.5 text-center">
-        {/* Days from previous month */}
         {Array.from({ length: firstDayOfWeek }).map((_, idx) => {
           const dayNum = totalDaysInPrevMonth - firstDayOfWeek + idx + 1;
           return (
             <div
               key={`prev-${idx}`}
-              className="h-6 flex items-center justify-center text-[11px] text-slate-300 dark:text-[#484f58] select-none"
+              className="h-8 flex items-center justify-center text-xs text-[#c8c7c2] dark:text-[#3b434f] select-none tabular-nums"
             >
               {dayNum}
             </div>
           );
         })}
 
-        {/* Days in current month */}
         {Array.from({ length: totalDaysInMonth }).map((_, idx) => {
           const day = idx + 1;
           const dateStr = formatDateStr(viewYear, viewMonth, day);
@@ -273,7 +258,7 @@ export function DateSelector({
                 key={dateStr}
                 aria-disabled="true"
                 title="수집된 트렌드 데이터가 없는 날짜입니다"
-                className="h-6 flex flex-col items-center justify-center text-[11px] text-slate-300 dark:text-[#484f58] rounded select-none cursor-not-allowed"
+                className="h-8 flex items-center justify-center text-xs text-[#c8c7c2] dark:text-[#3b434f] rounded select-none cursor-not-allowed tabular-nums"
               >
                 <span>{day}</span>
               </div>
@@ -286,17 +271,18 @@ export function DateSelector({
               type="button"
               onClick={() => handleSelectDate(dateStr)}
               title={`${dateStr} 트렌드 보기`}
-              className={`relative h-6 flex flex-col items-center justify-center rounded text-[11px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-sky-500 active:scale-95 ${
+              className={`relative h-8 flex flex-col items-center justify-center rounded-md text-xs font-medium transition-colors tabular-nums focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0969da] ${
                 isSelected
-                  ? 'bg-sky-500 text-white font-bold shadow-xs'
-                  : 'text-slate-800 dark:text-[#f0f6fc] hover:bg-sky-50 dark:hover:bg-sky-950/50 hover:text-sky-600 dark:hover:text-sky-400'
-              } ${isToday && !isSelected ? 'ring-1 ring-sky-500/50' : ''}`}
+                  ? 'bg-[#141413] text-white dark:bg-[#eef2f6] dark:text-[#0e1116] font-semibold'
+                  : 'text-[#141413] dark:text-[#eef2f6] hover:bg-[#f3f3f1] dark:hover:bg-[#1c212b]'
+              } ${isToday && !isSelected ? 'ring-1 ring-[#0969da]/50 dark:ring-[#58a6ff]/50' : ''}`}
             >
               <span>{day}</span>
-              {/* Indicator dot showing recorded archive data */}
               <span
-                className={`absolute bottom-0 w-1 h-1 rounded-full ${
-                  isSelected ? 'bg-white' : 'bg-sky-500 dark:bg-sky-400'
+                className={`absolute bottom-1 w-1 h-1 rounded-full ${
+                  isSelected
+                    ? 'bg-white dark:bg-[#0e1116]'
+                    : 'bg-[#0969da] dark:bg-[#58a6ff]'
                 }`}
               />
             </button>
@@ -305,12 +291,12 @@ export function DateSelector({
       </div>
 
       {/* Footer note */}
-      <div className="mt-1 pt-1 border-t border-slate-200 dark:border-[#30363d] flex items-center justify-between text-xs text-slate-500 dark:text-[#8b949e]">
-        <span className="flex items-center gap-1">
-          <span className="w-1.5 h-1.5 rounded-full bg-sky-500 shrink-0" />
+      <div className="mt-3 pt-2.5 border-t border-[#e6e5e2] dark:border-[#262c36] flex items-center justify-between text-xs text-[#696973] dark:text-[#8993a1]">
+        <span className="flex items-center gap-1.5">
+          <span className="w-1.5 h-1.5 rounded-full bg-[#0969da] dark:bg-[#58a6ff] shrink-0" />
           <span>수집 데이터 보유일</span>
         </span>
-        <span className="tabular-nums font-semibold text-slate-700 dark:text-[#c9d1d9]">
+        <span className="tabular-nums font-medium text-[#3f3f46] dark:text-[#c4ccd6]">
           총 {availableDates.length}개 보관 중
         </span>
       </div>
@@ -323,31 +309,29 @@ export function DateSelector({
 
   return (
     <div className={`relative inline-flex items-center ${className}`} ref={containerRef}>
-      {/* Trigger Button */}
       <button
         type="button"
         onClick={() => setIsOpen((prev) => !prev)}
         aria-haspopup="dialog"
         aria-expanded={isOpen}
         aria-label="아카이브 날짜 선택 달력 열기"
-        className={`flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold border transition-colors select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 active:scale-[0.98] ${
+        className={`inline-flex items-center gap-1.5 h-9 px-3 rounded-lg text-[13px] font-medium border transition-colors select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0969da] ${
           isOpen
-            ? 'bg-sky-50 dark:bg-sky-950/40 text-sky-700 dark:text-sky-300 border-sky-300 dark:border-sky-800 shadow-sm'
+            ? 'bg-[#f3f3f1] dark:bg-[#1c212b] text-[#141413] dark:text-[#eef2f6] border-[#cfceca] dark:border-[#3a4352]'
             : selectedDate
-            ? 'bg-amber-50 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 border-amber-200 dark:border-amber-800/60'
-            : 'bg-white hover:bg-slate-50 dark:bg-[#161b22] dark:hover:bg-[#21262d] border-slate-200 dark:border-[#30363d] text-slate-700 dark:text-[#f0f6fc]'
+            ? 'bg-white dark:bg-[#151921] text-[#0969da] dark:text-[#58a6ff] border-[#0969da]/40 dark:border-[#58a6ff]/40'
+            : 'bg-white hover:bg-[#f3f3f1] dark:bg-[#151921] dark:hover:bg-[#1c212b] border-[#e6e5e2] dark:border-[#262c36] text-[#141413] dark:text-[#eef2f6]'
         }`}
       >
-        <CalendarIcon className="w-3.5 h-3.5 text-sky-600 dark:text-sky-400 shrink-0" />
-        <span className="tabular-nums tracking-tight">{triggerLabel}</span>
+        <CalendarIcon className="w-4 h-4 text-[#696973] dark:text-[#8993a1] shrink-0" />
+        <span className="tabular-nums">{triggerLabel}</span>
         <ChevronDown
-          className={`w-3 h-3 text-slate-400 dark:text-[#8b949e] transition-transform duration-150 shrink-0 ${
+          className={`w-3.5 h-3.5 text-[#696973] dark:text-[#8993a1] transition-transform duration-150 shrink-0 ${
             isOpen ? 'rotate-180' : 'rotate-0'
           }`}
         />
       </button>
 
-      {/* Calendar Popover */}
       {isOpen && calendarContent}
     </div>
   );
