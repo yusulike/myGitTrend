@@ -93,16 +93,17 @@
     "url": "https://github.com/cursor/plugins",
     "description": "Cursor plugin specification and official plugins",
     "language": "TypeScript",
-    "stars": 33869,
-    "forks": 3610,
-    "summaryKo": "커서(Cursor) 에디터 환경에서 개발 생산성과 코드 품질을 극대화하기 위해 공식 제공되는 독립형 플러그인 및 확장 스펙 저장소입니다.",
+    "stars": 34009,
+    "forks": 3625,
+    "summaryKo": "Cursor 에디터 환경에서 학습, 코드 리뷰, CI/CD 자동화 등을 수행할 수 있는 공식 플러그인 및 표준 사양을 제공합니다.",
     "tags": [
       "Cursor",
       "Developer-Tools",
-      "AI-Workflow",
-      "Plugin-Architecture"
+      "Code-Review",
+      "AI-Workflow"
     ],
     "appearedDates": [
+      "2027-01-01",
       "2026-12-31",
       "2026-12-30",
       "2026-12-29",
@@ -167,8 +168,8 @@
       "2026-10-17",
       "2026-10-16"
     ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 11475
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 13327
   },
   {
     "id": "anthropics/skills",
@@ -668,16 +669,17 @@
     "url": "https://github.com/mksglu/context-mode",
     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "language": "JavaScript",
-    "stars": 45450,
-    "forks": 2989,
-    "summaryKo": "코딩 에이전트 구동 시 과도한 툴 출력으로 인해 컨텍스트 윈도우가 낭비되는 고질적인 문제를 해결하며, 로컬 SQLite FTS5 샌드박스를 통해 토큰 소비량을 99% 절감합니다.",
+    "stars": 45481,
+    "forks": 2990,
+    "summaryKo": "코딩 에이전트의 컨텍스트 윈도우를 낭비시키는 방대한 툴 실행 출력을 로컬에서 필터링하여 토큰 비용을 99% 절감합니다.",
     "tags": [
       "LLM-Agent",
-      "Context-Optimization",
-      "SQLite",
-      "Zero-Telemetry"
+      "Token-Optimization",
+      "Local-First",
+      "SQLite"
     ],
     "appearedDates": [
+      "2027-01-01",
       "2026-12-31",
       "2026-12-30",
       "2026-12-29",
@@ -722,8 +724,8 @@
       "2026-10-17",
       "2026-10-16"
     ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 11002
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 11107
   },
   {
     "id": "Nutlope/hallmark",
@@ -980,16 +982,16 @@
     "url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "language": "TypeScript",
-    "stars": 228118,
-    "forks": 14917,
-    "summaryKo": "단일 에이전트 환경의 리소스 제약을 해결하기 위해, 사용자가 보유한 구독(Claude Code, Grok, Codex 등)을 기반으로 다중 봇 플릿을 원격 및 데스크톱 환경에서 동시에 구동할 수 있는 툴입니다.",
+    "stars": 228581,
+    "forks": 14961,
+    "summaryKo": "개발자가 기존에 보유한 구독 권한(Claude Code, Grok, Codex 등)을 활용해 여러 대의 AI 봇 함대를 원격 및 로컬 환경에서 동시에 구동할 수 있는 고성능 플랫폼입니다.",
     "tags": [
-      "AI-Fleet",
-      "Multi-Agent",
+      "LLM-Agent",
       "Developer-Tools",
-      "Cross-Platform"
+      "Multi-Runtime"
     ],
     "appearedDates": [
+      "2027-01-01",
       "2026-12-31",
       "2026-12-30",
       "2026-12-29",
@@ -1029,8 +1031,8 @@
       "2026-10-19",
       "2026-10-18"
     ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 81784
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 82420
   },
   {
     "id": "AgriciDaniel/claude-seo",
@@ -1406,6 +1408,57 @@
     "maxStarsPeriod": 6975
   },
   {
+    "id": "mattpocock/skills",
+    "owner": "mattpocock",
+    "repo": "skills",
+    "url": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 363758,
+    "forks": 30760,
+    "summaryKo": "무분별한 바이브 코딩(vibe coding)의 한계를 극복하고 실무 개발자가 실질적으로 제어할 수 있는 작고 조합 가능한 에이전트 스킬 모음입니다. 프로세스 전체를 강제하는 거대 프레임워크와 달리, 엔지니어의 통제력을 유지하면서 일상적인 개발 생산성을 극대화합니다.",
+    "tags": [
+      "LLM-Agent",
+      "Developer-Tools",
+      "Workflow",
+      "Productivity"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-23",
+      "2026-12-22",
+      "2026-12-21",
+      "2026-12-20",
+      "2026-12-19",
+      "2026-12-18",
+      "2026-12-17",
+      "2026-12-16",
+      "2026-12-15",
+      "2026-12-05",
+      "2026-12-04",
+      "2026-11-13",
+      "2026-11-12",
+      "2026-11-11",
+      "2026-11-10",
+      "2026-11-09",
+      "2026-11-08",
+      "2026-11-07",
+      "2026-11-06",
+      "2026-11-05",
+      "2026-11-04",
+      "2026-11-03",
+      "2026-10-31",
+      "2026-10-18",
+      "2026-10-17",
+      "2026-10-16"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 12147
+  },
+  {
     "id": "sherlock-project/sherlock",
     "owner": "sherlock-project",
     "repo": "sherlock",
@@ -1608,24 +1661,31 @@
     "maxStarsPeriod": 8823
   },
   {
-    "id": "mattpocock/skills",
-    "owner": "mattpocock",
-    "repo": "skills",
-    "url": "https://github.com/mattpocock/skills",
-    "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "language": "Shell",
-    "stars": 363455,
-    "forks": 30732,
-    "summaryKo": "실무 엔지니어가 직접 검증하고 사용하는 작고 가독성이 높으며 조합 가능한 AI 에이전트 스킬 모음입니다.",
+    "id": "VoltAgent/awesome-design-md",
+    "owner": "VoltAgent",
+    "repo": "awesome-design-md",
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "language": "Markdown / Other",
+    "stars": 149972,
+    "forks": 15841,
+    "summaryKo": "AI 코딩 에이전트가 브랜드별 디자인 시스템을 정확히 이해하고 일관된 UI를 생성할 수 있도록 분석된 DESIGN.md 파일 모음을 제공합니다.",
     "tags": [
       "LLM-Agent",
-      "Developer-Tools",
-      "Zero-Dependency"
+      "Design-System",
+      "UI-Generation",
+      "Markdown"
     ],
     "appearedDates": [
+      "2027-01-01",
       "2026-12-31",
       "2026-12-30",
       "2026-12-29",
+      "2026-12-28",
+      "2026-12-27",
+      "2026-12-26",
+      "2026-12-25",
+      "2026-12-24",
       "2026-12-23",
       "2026-12-22",
       "2026-12-21",
@@ -1635,26 +1695,19 @@
       "2026-12-17",
       "2026-12-16",
       "2026-12-15",
+      "2026-12-13",
+      "2026-12-12",
+      "2026-12-11",
+      "2026-12-10",
+      "2026-12-09",
+      "2026-12-08",
+      "2026-12-07",
+      "2026-12-06",
       "2026-12-05",
-      "2026-12-04",
-      "2026-11-13",
-      "2026-11-12",
-      "2026-11-11",
-      "2026-11-10",
-      "2026-11-09",
-      "2026-11-08",
-      "2026-11-07",
-      "2026-11-06",
-      "2026-11-05",
-      "2026-11-04",
-      "2026-11-03",
-      "2026-10-31",
-      "2026-10-18",
-      "2026-10-17",
-      "2026-10-16"
+      "2026-12-04"
     ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 12147
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 20367
   },
   {
     "id": "jingyaogong/minimind",
@@ -1752,54 +1805,6 @@
     ],
     "lastAppeared": "2026-12-29",
     "maxStarsPeriod": 7277
-  },
-  {
-    "id": "VoltAgent/awesome-design-md",
-    "owner": "VoltAgent",
-    "repo": "awesome-design-md",
-    "url": "https://github.com/VoltAgent/awesome-design-md",
-    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-    "language": "Markdown / Other",
-    "stars": 149838,
-    "forks": 15832,
-    "summaryKo": "코딩 에이전트가 브랜드 디자인 시스템과 일치하지 않는 UI를 생성하는 문제를 해결하기 위해, 유명 브랜드의 디자인 시스템을 분석한 DESIGN.md 파일을 제공하여 일관된 UI 생성을 유도하는 큐레이션 컬렉션입니다.",
-    "tags": [
-      "Design-System",
-      "UI-UX",
-      "LLM-Agent",
-      "Frontend"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-30",
-      "2026-12-29",
-      "2026-12-28",
-      "2026-12-27",
-      "2026-12-26",
-      "2026-12-25",
-      "2026-12-24",
-      "2026-12-23",
-      "2026-12-22",
-      "2026-12-21",
-      "2026-12-20",
-      "2026-12-19",
-      "2026-12-18",
-      "2026-12-17",
-      "2026-12-16",
-      "2026-12-15",
-      "2026-12-13",
-      "2026-12-12",
-      "2026-12-11",
-      "2026-12-10",
-      "2026-12-09",
-      "2026-12-08",
-      "2026-12-07",
-      "2026-12-06",
-      "2026-12-05",
-      "2026-12-04"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 20045
   },
   {
     "id": "cathrynlavery/diagram-design",
@@ -2123,6 +2128,50 @@
     "maxStarsPeriod": 25494
   },
   {
+    "id": "BitterSecurity/Decepticon",
+    "owner": "BitterSecurity",
+    "repo": "Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars": 33321,
+    "forks": 5889,
+    "summaryKo": "레드 팀(모의 해킹) 작업을 완전 자율적으로 수행하여 웹 취약점을 진단하고 익스플로잇을 검증하는 AI 해킹 에이전트입니다.",
+    "tags": [
+      "Autonomous-Agent",
+      "Cybersecurity",
+      "Red-Team",
+      "Python"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-28",
+      "2026-12-23",
+      "2026-12-22",
+      "2026-12-21",
+      "2026-12-20",
+      "2026-12-19",
+      "2026-12-18",
+      "2026-12-17",
+      "2026-12-16",
+      "2026-12-15",
+      "2026-12-14",
+      "2026-12-13",
+      "2026-12-12",
+      "2026-12-11",
+      "2026-12-10",
+      "2026-12-09",
+      "2026-12-08",
+      "2026-12-07",
+      "2026-12-06"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 26025
+  },
+  {
     "id": "GoogleChrome/modern-web-guidance-src",
     "owner": "GoogleChrome",
     "repo": "modern-web-guidance-src",
@@ -2209,26 +2258,30 @@
     "maxStarsPeriod": 431436
   },
   {
-    "id": "BitterSecurity/Decepticon",
-    "owner": "BitterSecurity",
-    "repo": "Decepticon",
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "description": "Autonomous Hacking Agent for Red Team",
-    "language": "Python",
-    "stars": 33037,
-    "forks": 5822,
-    "summaryKo": "단순한 취약점 스캐너 수준을 넘어, 실제 공격자의 전술과 기법을 모방하여 자율적으로 모의 해킹(Red Teaming)을 수행하고 엔터프라이즈 보안 태세를 검증하는 에이전트입니다.",
+    "id": "BaaRai/ARTEX",
+    "owner": "BaaRai",
+    "repo": "ARTEX",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "language": "Go",
+    "stars": 61140,
+    "forks": 22061,
+    "summaryKo": "AI 모의 해킹 과정에서 발생하는 '근거 부족' 문제를 해결하기 위해, 플래너와 워커 에이전트가 실제 해킹 툴을 실행하고 모든 공격 결과를 HTTP 트래픽과 에셋 증거로 증명하는 자율형 보안 시스템입니다.",
     "tags": [
-      "Security",
       "LLM-Agent",
-      "Red-Teaming",
-      "Automation"
+      "Security",
+      "Autonomous-Testing"
     ],
     "appearedDates": [
+      "2027-01-01",
       "2026-12-31",
       "2026-12-30",
       "2026-12-29",
       "2026-12-28",
+      "2026-12-27",
+      "2026-12-26",
+      "2026-12-25",
+      "2026-12-24",
       "2026-12-23",
       "2026-12-22",
       "2026-12-21",
@@ -2241,15 +2294,10 @@
       "2026-12-14",
       "2026-12-13",
       "2026-12-12",
-      "2026-12-11",
-      "2026-12-10",
-      "2026-12-09",
-      "2026-12-08",
-      "2026-12-07",
-      "2026-12-06"
+      "2026-12-11"
     ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 24528
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 39703
   },
   {
     "id": "zhouxiaoka/autoclip",
@@ -2293,48 +2341,6 @@
     ],
     "lastAppeared": "2026-12-26",
     "maxStarsPeriod": 8714
-  },
-  {
-    "id": "BaaRai/ARTEX",
-    "owner": "BaaRai",
-    "repo": "ARTEX",
-    "url": "https://github.com/BaaRai/ARTEX",
-    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "language": "Go",
-    "stars": 60838,
-    "forks": 21956,
-    "summaryKo": "블랙박스 형태의 불투명한 AI 모의해킹 한계를 극복하고, 자율 플래너와 워커가 실제 공격 도구를 실행한 뒤 모든 발견 사항을 HTTP 트래픽 증거와 함께 검증하는 자체 호스팅 모의해킹 시스템입니다.",
-    "tags": [
-      "Autonomous-Pentesting",
-      "Security",
-      "Multi-Agent",
-      "Self-Hosted"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-30",
-      "2026-12-29",
-      "2026-12-28",
-      "2026-12-27",
-      "2026-12-26",
-      "2026-12-25",
-      "2026-12-24",
-      "2026-12-23",
-      "2026-12-22",
-      "2026-12-21",
-      "2026-12-20",
-      "2026-12-19",
-      "2026-12-18",
-      "2026-12-17",
-      "2026-12-16",
-      "2026-12-15",
-      "2026-12-14",
-      "2026-12-13",
-      "2026-12-12",
-      "2026-12-11"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 39703
   },
   {
     "id": "tashfeenahmed/freellmapi",
@@ -2421,6 +2427,48 @@
     "maxStarsPeriod": 3792
   },
   {
+    "id": "jesdga95/basalt",
+    "owner": "jesdga95",
+    "repo": "basalt",
+    "url": "https://github.com/jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "language": "C++",
+    "stars": 11478,
+    "forks": 2018,
+    "summaryKo": "최신 NVIDIA Blackwell 하드웨어 아키텍처에 완벽 최적화되어, 대형 Mixture-of-Experts(MoE) 모델의 VRAM 용량 한계를 시스템 메모리 분산으로 극복하는 고성능 로컬 추론 엔진입니다.",
+    "tags": [
+      "LLM",
+      "Inference-Engine",
+      "NVIDIA-Blackwell",
+      "High-Performance"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-28",
+      "2026-12-27",
+      "2026-12-26",
+      "2026-12-25",
+      "2026-12-19",
+      "2026-12-18",
+      "2026-12-17",
+      "2026-12-16",
+      "2026-12-15",
+      "2026-12-14",
+      "2026-12-13",
+      "2026-12-12",
+      "2026-12-11",
+      "2026-12-10",
+      "2026-12-09",
+      "2026-12-08",
+      "2026-12-07"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 8937
+  },
+  {
     "id": "dream-num/univer",
     "owner": "dream-num",
     "repo": "univer",
@@ -2462,22 +2510,23 @@
     "maxStarsPeriod": 7539
   },
   {
-    "id": "jesdga95/basalt",
-    "owner": "jesdga95",
-    "repo": "basalt",
-    "url": "https://github.com/jesdga95/basalt",
-    "description": "Local inference engine optimized for NVIDIA Blackwell",
-    "language": "C++",
-    "stars": 11414,
-    "forks": 2004,
-    "summaryKo": "NVIDIA Blackwell 아키텍처에 완벽 최적화되어 막대한 파라미터의 최신 대형 언어 모델을 고속으로 구동하는 로컬 인퍼런스 엔진입니다.",
+    "id": "thesysdev/openui",
+    "owner": "thesysdev",
+    "repo": "openui",
+    "url": "https://github.com/thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "language": "TypeScript",
+    "stars": 29224,
+    "forks": 1881,
+    "summaryKo": "프레임워크에 구애받지 않고 단일 스트리밍 언어로 생성형 UI를 빌드하고 React, Vue, SwiftUI 등 다양한 플랫폼에 렌더링하는 오픈 표준 프레임워크입니다.",
     "tags": [
-      "LLM",
-      "Inference-Engine",
-      "NVIDIA-Blackwell",
-      "High-Performance"
+      "Generative-UI",
+      "Full-Stack",
+      "Multi-Platform",
+      "Streaming"
     ],
     "appearedDates": [
+      "2027-01-01",
       "2026-12-31",
       "2026-12-30",
       "2026-12-29",
@@ -2485,6 +2534,49 @@
       "2026-12-27",
       "2026-12-26",
       "2026-12-25",
+      "2026-12-24",
+      "2026-12-14",
+      "2026-12-13",
+      "2026-12-12",
+      "2026-12-11",
+      "2026-12-10",
+      "2026-12-09",
+      "2026-12-08",
+      "2026-12-07",
+      "2026-12-06",
+      "2026-12-05",
+      "2026-12-04"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 13544
+  },
+  {
+    "id": "langbot-app/LangBot",
+    "owner": "langbot-app",
+    "repo": "LangBot",
+    "url": "https://github.com/langbot-app/LangBot",
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "language": "Python",
+    "stars": 28322,
+    "forks": 2656,
+    "summaryKo": "Slack, Discord, 텔레그램, 카카오페이/위챗 등 전 세계 주요 채팅 앱에 ChatGPT, DeepSeek 등 최신 AI 에이전트를 원클릭으로 투입하여 실무 반복 업무와 커뮤니티 응대를 자동화하는 통합 봇 플랫폼입니다.",
+    "tags": [
+      "LLM-Agent",
+      "ChatOps",
+      "Workflow",
+      "Automation"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-28",
+      "2026-12-27",
+      "2026-12-26",
+      "2026-12-25",
+      "2026-12-24",
+      "2026-12-20",
       "2026-12-19",
       "2026-12-18",
       "2026-12-17",
@@ -2494,13 +2586,50 @@
       "2026-12-13",
       "2026-12-12",
       "2026-12-11",
+      "2026-12-10"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 9119
+  },
+  {
+    "id": "unslothai/unsloth",
+    "owner": "unslothai",
+    "repo": "unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "language": "Python",
+    "stars": 86283,
+    "forks": 8105,
+    "summaryKo": "복잡한 설정과 높은 사양의 클라우드 인프라 없이도 로컬 환경에서 대형 언어 모델(LLM)과 확산 모델을 쉽고 빠르게 실행 및 파인튜닝할 수 있는 데스크톱 애플리케이션입니다.",
+    "tags": [
+      "LLM",
+      "Desktop-App",
+      "Fine-Tuning",
+      "High-Performance"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-28",
+      "2026-12-27",
+      "2026-12-26",
+      "2026-12-25",
+      "2026-12-15",
+      "2026-12-14",
+      "2026-12-13",
+      "2026-12-12",
+      "2026-12-11",
       "2026-12-10",
       "2026-12-09",
       "2026-12-08",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-06",
+      "2026-12-05"
     ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 8831
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 5869
   },
   {
     "id": "ruvnet/ruflo",
@@ -2543,86 +2672,6 @@
     "maxStarsPeriod": 3708
   },
   {
-    "id": "thesysdev/openui",
-    "owner": "thesysdev",
-    "repo": "openui",
-    "url": "https://github.com/thesysdev/openui",
-    "description": "The Open Standard for Generative UI",
-    "language": "TypeScript",
-    "stars": 29093,
-    "forks": 1876,
-    "summaryKo": "프레임워크에 구애받지 않고 컴팩트하고 스트리밍에 최적화된 언어를 통해 생성형 UI(Generative UI)를 구현할 수 있는 풀스택 표준 오픈소스 프레임워크입니다.",
-    "tags": [
-      "Generative-UI",
-      "Framework-Agnostic",
-      "Streaming",
-      "Full-Stack"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-30",
-      "2026-12-29",
-      "2026-12-28",
-      "2026-12-27",
-      "2026-12-26",
-      "2026-12-25",
-      "2026-12-24",
-      "2026-12-14",
-      "2026-12-13",
-      "2026-12-12",
-      "2026-12-11",
-      "2026-12-10",
-      "2026-12-09",
-      "2026-12-08",
-      "2026-12-07",
-      "2026-12-06",
-      "2026-12-05",
-      "2026-12-04"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 13209
-  },
-  {
-    "id": "langbot-app/LangBot",
-    "owner": "langbot-app",
-    "repo": "LangBot",
-    "url": "https://github.com/langbot-app/LangBot",
-    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-    "language": "Python",
-    "stars": 28272,
-    "forks": 2650,
-    "summaryKo": "Slack, Discord, Telegram, 카카오톡/위챗 등 전 세계 주요 메신저에 AI 에이전트를 원클릭으로 배치하여 커뮤니티 관리와 고객 응대를 자동화합니다.",
-    "tags": [
-      "LLM-Agent",
-      "ChatOps",
-      "Workflow",
-      "Python"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-30",
-      "2026-12-29",
-      "2026-12-28",
-      "2026-12-27",
-      "2026-12-26",
-      "2026-12-25",
-      "2026-12-24",
-      "2026-12-20",
-      "2026-12-19",
-      "2026-12-18",
-      "2026-12-17",
-      "2026-12-16",
-      "2026-12-15",
-      "2026-12-14",
-      "2026-12-13",
-      "2026-12-12",
-      "2026-12-11",
-      "2026-12-10"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 8916
-  },
-  {
     "id": "earthtojake/text-to-cad",
     "owner": "earthtojake",
     "repo": "text-to-cad",
@@ -2663,53 +2712,14 @@
     "maxStarsPeriod": 8831
   },
   {
-    "id": "unslothai/unsloth",
-    "owner": "unslothai",
-    "repo": "unsloth",
-    "url": "https://github.com/unslothai/unsloth",
-    "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-    "language": "Python",
-    "stars": 86229,
-    "forks": 8096,
-    "summaryKo": "복잡한 클라우드 설정과 높은 VRAM 요구량으로 인해 로컬 환경에서 대형 언어 모델(LLM) 파인튜닝과 실행이 어려웠던 고질적 한계를 극복한 데스크톱 앱입니다. 직관적인 네이티브 앱 환경에서 GGUF, MLX, DeepSeek 등 최신 모델을 최적화된 성능으로 가동할 수 있다는 점에서 차별화됩니다.",
-    "tags": [
-      "LLM-Agent",
-      "High-Performance",
-      "Local-AI",
-      "Fine-Tuning"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-30",
-      "2026-12-29",
-      "2026-12-28",
-      "2026-12-27",
-      "2026-12-26",
-      "2026-12-25",
-      "2026-12-15",
-      "2026-12-14",
-      "2026-12-13",
-      "2026-12-12",
-      "2026-12-11",
-      "2026-12-10",
-      "2026-12-09",
-      "2026-12-08",
-      "2026-12-07",
-      "2026-12-06",
-      "2026-12-05"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 5623
-  },
-  {
     "id": "firecrawl/firecrawl",
     "owner": "firecrawl",
     "repo": "firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "language": "TypeScript",
-    "stars": 227209,
-    "forks": 11845,
+    "stars": 227522,
+    "forks": 11864,
     "summaryKo": "웹사이트를 AI 에이전트가 즉시 활용할 수 있는 깔끔한 마크다운 및 지식 인프라 데이터로 변환해 주는 웹 크롤링/스크래핑 엔진입니다.",
     "tags": [
       "Web-Scraping",
@@ -2717,6 +2727,7 @@
       "Knowledge-Base"
     ],
     "appearedDates": [
+      "2027-01-01",
       "2026-12-31",
       "2026-12-30",
       "2026-12-03",
@@ -2735,8 +2746,84 @@
       "2026-11-20",
       "2026-11-19"
     ],
-    "lastAppeared": "2026-12-31",
+    "lastAppeared": "2027-01-01",
     "maxStarsPeriod": 1226
+  },
+  {
+    "id": "openai/plugins",
+    "owner": "openai",
+    "repo": "plugins",
+    "url": "https://github.com/openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "stars": 13766,
+    "forks": 1591,
+    "summaryKo": "AI 에이전트가 Figma, Notion, iOS/Web 빌드 등 실제 개발 워크플로우에 직접 개입하여 리서치부터 배포까지 완결할 수 있도록 돕는 코덱스 플러그인 모음입니다.",
+    "tags": [
+      "LLM-Agent",
+      "Plugins",
+      "Workflow-Automation"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-28",
+      "2026-12-27",
+      "2026-12-26",
+      "2026-12-25",
+      "2026-12-24",
+      "2026-12-23",
+      "2026-12-22",
+      "2026-12-21",
+      "2026-12-20",
+      "2026-12-19",
+      "2026-12-18",
+      "2026-12-17",
+      "2026-12-16",
+      "2026-12-15"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 5392
+  },
+  {
+    "id": "shanraisshan/claude-code-best-practice",
+    "owner": "shanraisshan",
+    "repo": "claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "stars": 77417,
+    "forks": 7428,
+    "summaryKo": "단순 프롬프트 입력 방식을 넘어선 체계적인 '바이브 코딩' 및 에이전틱 엔지니어링 방법론과 오케스트레이션 워크플로우를 제공하여 Claude Code의 생산성을 극대화합니다.",
+    "tags": [
+      "LLM-Agent",
+      "Claude-Code",
+      "Agentic-Engineering",
+      "Best-Practices"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-28",
+      "2026-12-27",
+      "2026-12-26",
+      "2026-12-25",
+      "2026-12-24",
+      "2026-12-23",
+      "2026-12-22",
+      "2026-12-21",
+      "2026-12-20",
+      "2026-12-19",
+      "2026-12-18",
+      "2026-12-17",
+      "2026-12-16"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 8042
   },
   {
     "id": "LadybirdBrowser/ladybird",
@@ -2814,44 +2901,6 @@
     "maxStarsPeriod": 6663
   },
   {
-    "id": "openai/plugins",
-    "owner": "openai",
-    "repo": "plugins",
-    "url": "https://github.com/openai/plugins",
-    "description": "OpenAI Plugins",
-    "language": "JavaScript",
-    "stars": 13725,
-    "forks": 1586,
-    "summaryKo": "에이전트 통합의 파편화 문제를 해결하기 위해, Figma, Notion, Expo 등 실무 필수 플랫폼과 연동되는 스킬 및 MCP 매니페스트 표준을 제공하는 플러그인 레퍼토리입니다.",
-    "tags": [
-      "LLM-Agent",
-      "MCP",
-      "Plugins",
-      "Codex"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-30",
-      "2026-12-29",
-      "2026-12-28",
-      "2026-12-27",
-      "2026-12-26",
-      "2026-12-25",
-      "2026-12-24",
-      "2026-12-23",
-      "2026-12-22",
-      "2026-12-21",
-      "2026-12-20",
-      "2026-12-19",
-      "2026-12-18",
-      "2026-12-17",
-      "2026-12-16",
-      "2026-12-15"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 5336
-  },
-  {
     "id": "toeverything/AFFiNE",
     "owner": "toeverything",
     "repo": "AFFiNE",
@@ -2889,22 +2938,23 @@
     "maxStarsPeriod": 3284
   },
   {
-    "id": "shanraisshan/claude-code-best-practice",
-    "owner": "shanraisshan",
-    "repo": "claude-code-best-practice",
-    "url": "https://github.com/shanraisshan/claude-code-best-practice",
-    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "id": "MengTo/Skills",
+    "owner": "MengTo",
+    "repo": "Skills",
+    "url": "https://github.com/MengTo/Skills",
+    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
     "language": "HTML",
-    "stars": 77354,
-    "forks": 7425,
-    "summaryKo": "단순한 호기심 위주의 바이브 코딩(Vibe Coding) 단계를 넘어, Claude Code를 극한으로 활용해 체계적인 에이전틱 엔지니어링을 수행하기 위한 실무 모범 사례 저장소입니다.",
+    "stars": 14866,
+    "forks": 1503,
+    "summaryKo": "디자이너와 빌더가 3D 인터페이스, 애니메이션, 마이크로 인터랙션을 AI 코딩 에이전트를 통해 손쉽게 구현할 수 있는 UI 스킬 세트입니다.",
     "tags": [
-      "Claude-Code",
-      "Agentic-Engineering",
-      "Best-Practice",
-      "Orchestration"
+      "UI-UX",
+      "LLM-Agent",
+      "Web-Design",
+      "Interactive-UI"
     ],
     "appearedDates": [
+      "2027-01-01",
       "2026-12-31",
       "2026-12-30",
       "2026-12-29",
@@ -2919,11 +2969,10 @@
       "2026-12-20",
       "2026-12-19",
       "2026-12-18",
-      "2026-12-17",
       "2026-12-16"
     ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 7784
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 6176
   },
   {
     "id": "openvinotoolkit/openvino",
@@ -2998,6 +3047,42 @@
     ],
     "lastAppeared": "2026-12-05",
     "maxStarsPeriod": 3284
+  },
+  {
+    "id": "google-gemini/gemini-skills",
+    "owner": "google-gemini",
+    "repo": "gemini-skills",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "stars": 8903,
+    "forks": 863,
+    "summaryKo": "LLM 학습 시점 이후 변경된 최신 SDK와 모범 사례(Thought Circulation 등)를 반영하여, Gemini API 연동 코드 생성 정확도를 최대 96%까지 끌어올리는 경량 스킬 라이브러리입니다.",
+    "tags": [
+      "LLM-Agent",
+      "Gemini-API",
+      "SDK-Integration"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-28",
+      "2026-12-27",
+      "2026-12-26",
+      "2026-12-25",
+      "2026-12-24",
+      "2026-12-23",
+      "2026-12-22",
+      "2026-12-21",
+      "2026-12-20",
+      "2026-12-19",
+      "2026-12-18",
+      "2026-12-17"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 3932
   },
   {
     "id": "pookjw/HermesEnabler",
@@ -3210,22 +3295,23 @@
     "maxStarsPeriod": 465
   },
   {
-    "id": "MengTo/Skills",
-    "owner": "MengTo",
-    "repo": "Skills",
-    "url": "https://github.com/MengTo/Skills",
-    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-    "language": "HTML",
-    "stars": 14835,
-    "forks": 1502,
-    "summaryKo": "디자이너와 풀스택 빌더가 랜딩 페이지, 3D 게임, 애니메이션 UI 등 고도화된 인터랙티브 웹 요소를 AI 코딩 에이전트로 손쉽게 구현할 수 있도록 오픈소스화한 전문 스킬셋입니다.",
+    "id": "Leonxlnx/cinetic",
+    "owner": "Leonxlnx",
+    "repo": "cinetic",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "stars": 17026,
+    "forks": 1103,
+    "summaryKo": "개발자용 AI 코딩 에이전트가 직접 기획서부터 스크립트 작성, 모션 그래픽 애니메이션, 음악 싱크까지 수행하여 코드로 시네마틱 런칭 영상을 제작해주는 모션 디자인 스킬셋입니다.",
     "tags": [
-      "Generative-UI",
-      "Frontend",
-      "AI-Design",
-      "Agent-Skills"
+      "Motion-Design",
+      "AI-Agent",
+      "TypeScript",
+      "Video-Generation"
     ],
     "appearedDates": [
+      "2027-01-01",
       "2026-12-31",
       "2026-12-30",
       "2026-12-29",
@@ -3239,11 +3325,10 @@
       "2026-12-21",
       "2026-12-20",
       "2026-12-19",
-      "2026-12-18",
-      "2026-12-16"
+      "2026-12-18"
     ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 6176
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 15206
   },
   {
     "id": "Jakeschincariol/instagram-agent-skill",
@@ -3278,42 +3363,6 @@
     ],
     "lastAppeared": "2026-12-03",
     "maxStarsPeriod": 6818
-  },
-  {
-    "id": "google-gemini/gemini-skills",
-    "owner": "google-gemini",
-    "repo": "gemini-skills",
-    "url": "https://github.com/google-gemini/gemini-skills",
-    "description": "Skills for the Gemini API, SDK and model/agent interactions",
-    "language": "Python",
-    "stars": 8860,
-    "forks": 863,
-    "summaryKo": "LLM의 고정된 학습 시점으로 인한 최신 SDK 및 API 베스트 prácticas 지식 공백 문제를 해결하기 위해, 에이전트가 실시간 최신 정보와 사고 회로(Thought Circulation)를 주입받도록 돕는 스킬 라이브러리입니다.",
-    "tags": [
-      "LLM-Agent",
-      "Gemini-API",
-      "Prompt-Engineering",
-      "SDK"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-30",
-      "2026-12-29",
-      "2026-12-28",
-      "2026-12-27",
-      "2026-12-26",
-      "2026-12-25",
-      "2026-12-24",
-      "2026-12-23",
-      "2026-12-22",
-      "2026-12-21",
-      "2026-12-20",
-      "2026-12-19",
-      "2026-12-18",
-      "2026-12-17"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 3922
   },
   {
     "id": "rohitg00/ai-engineering-from-scratch",
@@ -3417,41 +3466,6 @@
     ],
     "lastAppeared": "2026-10-29",
     "maxStarsPeriod": 11650
-  },
-  {
-    "id": "Leonxlnx/cinetic",
-    "owner": "Leonxlnx",
-    "repo": "cinetic",
-    "url": "https://github.com/Leonxlnx/cinetic",
-    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-    "language": "TypeScript",
-    "stars": 16860,
-    "forks": 1087,
-    "summaryKo": "코딩 에이전트의 지휘 아래 코드 기반으로 고품질의 시네마틱 런칭 필름과 모션 디자인 영상을 자동으로 제작해 주는 전문 툴킷입니다.",
-    "tags": [
-      "Motion-Design",
-      "TypeScript",
-      "AI-Agent",
-      "Generative-Video"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-30",
-      "2026-12-29",
-      "2026-12-28",
-      "2026-12-27",
-      "2026-12-26",
-      "2026-12-25",
-      "2026-12-24",
-      "2026-12-23",
-      "2026-12-22",
-      "2026-12-21",
-      "2026-12-20",
-      "2026-12-19",
-      "2026-12-18"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 14739
   },
   {
     "id": "android/skills",
@@ -3784,6 +3798,38 @@
     "maxStarsPeriod": 1938
   },
   {
+    "id": "Panniantong/Agent-Reach",
+    "owner": "Panniantong",
+    "repo": "Agent-Reach",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "language": "Python",
+    "stars": 131844,
+    "forks": 11837,
+    "summaryKo": "AI 에이전트가 트위터, 레딧, 유튜브, 깃허브 등 전 세계 주요 플랫폼의 콘텐츠를 API 수수료 없이 직접 읽고 검색할 수 있도록 시각 및 탐색 역량을 부여하는 CLI 도구입니다.",
+    "tags": [
+      "LLM-Agent",
+      "Web-Scraping",
+      "Zero-API-Fees",
+      "CLI"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-28",
+      "2026-12-27",
+      "2026-10-31",
+      "2026-10-30",
+      "2026-10-29",
+      "2026-10-28",
+      "2026-10-27"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 21207
+  },
+  {
     "id": "TauricResearch/TradingAgents",
     "owner": "TauricResearch",
     "repo": "TradingAgents",
@@ -4070,35 +4116,35 @@
     "maxStarsPeriod": 5760
   },
   {
-    "id": "Panniantong/Agent-Reach",
-    "owner": "Panniantong",
-    "repo": "Agent-Reach",
-    "url": "https://github.com/Panniantong/Agent-Reach",
-    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "owner": "nextlevelbuilder",
+    "repo": "ui-ux-pro-max-skill",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
     "language": "Python",
-    "stars": 131722,
-    "forks": 11820,
-    "summaryKo": "AI 에이전트가 트위터, 레딧, 유튜브 등 거대한 인터넷 생태계의 실시간 데이터를 고비용의 공식 API 없이도 직접 탐색하고 수집할 수 있도록 시각 및 검색 능력을 부여합니다.",
+    "stars": 177457,
+    "forks": 18318,
+    "summaryKo": "다양한 플랫폼에서 전문가 수준의 UI/UX 디자인 인텔리전스를 제공하여 AI가 고품질 디자인 시스템과 화면을 구축하도록 돕는 AI 스킬 패키지입니다.",
     "tags": [
-      "LLM-Agent",
-      "Web-Scraping",
-      "Data-Extraction",
-      "CLI"
+      "UI-UX",
+      "Design-System",
+      "LLM-Skill",
+      "Frontend"
     ],
     "appearedDates": [
+      "2027-01-01",
       "2026-12-31",
       "2026-12-30",
       "2026-12-29",
       "2026-12-28",
-      "2026-12-27",
-      "2026-10-31",
-      "2026-10-30",
-      "2026-10-29",
-      "2026-10-28",
-      "2026-10-27"
+      "2026-12-26",
+      "2026-12-25",
+      "2026-12-24",
+      "2026-12-23",
+      "2026-12-22"
     ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 21207
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 8920
   },
   {
     "id": "D4Vinci/Scrapling",
@@ -4160,6 +4206,37 @@
     ],
     "lastAppeared": "2026-12-13",
     "maxStarsPeriod": 1566
+  },
+  {
+    "id": "sickn33/agentic-awesome-skills",
+    "owner": "sickn33",
+    "repo": "agentic-awesome-skills",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "description": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "language": "Python",
+    "stars": 56186,
+    "forks": 8063,
+    "summaryKo": "Claude Code, Cursor, Gemini CLI 등 다양한 AI 에이전트에서 즉시 활용할 수 있는 4,000개 이상의 재사용 가능한 AI 스킬 라이브러리와 로컬 카탈로그 탐색 기능을 제공합니다.",
+    "tags": [
+      "LLM-Agent",
+      "MCP",
+      "Developer-Tools",
+      "Productivity"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-27",
+      "2026-12-26",
+      "2026-12-25",
+      "2026-12-24",
+      "2026-12-20",
+      "2026-12-19",
+      "2026-10-21"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 5710
   },
   {
     "id": "HKUDS/Vibe-Trading",
@@ -4314,34 +4391,35 @@
     "maxStarsPeriod": 15608
   },
   {
-    "id": "nextlevelbuilder/ui-ux-pro-max-skill",
-    "owner": "nextlevelbuilder",
-    "repo": "ui-ux-pro-max-skill",
-    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "id": "kalil0321/reverse-api-engineer",
+    "owner": "kalil0321",
+    "repo": "reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
     "language": "Python",
-    "stars": 177269,
-    "forks": 18303,
-    "summaryKo": "멀티 플랫폼 환경에서 일관되고 전문적인 디자인 시스템을 구축할 수 있도록 AI에게 고도화된 UI/UX 디자인 지능과 가이드라인을 제공하는 전문 스킬셋입니다.",
+    "stars": 17477,
+    "forks": 1617,
+    "summaryKo": "공식 API가 없는 웹사이트를 사용자가 브라우징하거나 에이전트를 통해 분석하여, 네트워크 요청을 역설계하고 정형화된 타이핑 API 클라이언트를 자동으로 생성해 주는 도구입니다.",
     "tags": [
-      "UI-UX",
-      "Design-System",
-      "LLM-Skill",
-      "Frontend"
+      "LLM-Agent",
+      "Reverse-Engineering",
+      "API-Client",
+      "Automation"
     ],
     "appearedDates": [
+      "2027-01-01",
       "2026-12-31",
       "2026-12-30",
       "2026-12-29",
       "2026-12-28",
+      "2026-12-27",
       "2026-12-26",
       "2026-12-25",
       "2026-12-24",
-      "2026-12-23",
       "2026-12-22"
     ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 8920
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 12054
   },
   {
     "id": "Comfy-Org/ComfyUI",
@@ -4463,36 +4541,6 @@
     "maxStarsPeriod": 9831
   },
   {
-    "id": "sickn33/agentic-awesome-skills",
-    "owner": "sickn33",
-    "repo": "agentic-awesome-skills",
-    "url": "https://github.com/sickn33/agentic-awesome-skills",
-    "description": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "language": "Python",
-    "stars": 56136,
-    "forks": 8057,
-    "summaryKo": "AI 코딩 에이전트(Claude Code, Cursor, Gemini CLI 등)를 사용할 때 일일이 프롬프트를 작성하거나 컨텍스트를 수동으로 주입해야 했던 번거로움을 해결합니다. 4,000개 이상의 재사용 가능한 에이전트 스킬과 AAS Core 카탈로그 검색 기능을 통해 AI 에이전트의 자율성과 작업 범위를 극대화합니다.",
-    "tags": [
-      "LLM-Agent",
-      "CLI",
-      "Productivity",
-      "MCP"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-30",
-      "2026-12-27",
-      "2026-12-26",
-      "2026-12-25",
-      "2026-12-24",
-      "2026-12-20",
-      "2026-12-19",
-      "2026-10-21"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 5614
-  },
-  {
     "id": "storytold/artcraft",
     "owner": "storytold",
     "repo": "artcraft",
@@ -4521,6 +4569,36 @@
     ],
     "lastAppeared": "2026-11-09",
     "maxStarsPeriod": 36600
+  },
+  {
+    "id": "Thysrael/Horizon",
+    "owner": "Thysrael",
+    "repo": "Horizon",
+    "url": "https://github.com/Thysrael/Horizon",
+    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "language": "Python",
+    "stars": 25024,
+    "forks": 3203,
+    "summaryKo": "AI를 활용하여 뉴스 정보의 노이즈를 대폭 줄이고 사용자가 원하는 핵심 인사이트와 시그널만 정확하게 전달해 주는 개인화 뉴스 레이더입니다.",
+    "tags": [
+      "Python",
+      "AI-News",
+      "Personalization",
+      "Information-Radar"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-28",
+      "2026-12-27",
+      "2026-12-26",
+      "2026-12-24",
+      "2026-11-05"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 9553
   },
   {
     "id": "vercel-labs/agent-desktop",
@@ -4580,36 +4658,6 @@
     ],
     "lastAppeared": "2026-11-16",
     "maxStarsPeriod": 1922
-  },
-  {
-    "id": "kalil0321/reverse-api-engineer",
-    "owner": "kalil0321",
-    "repo": "reverse-api-engineer",
-    "url": "https://github.com/kalil0321/reverse-api-engineer",
-    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-    "language": "Python",
-    "stars": 17097,
-    "forks": 1572,
-    "summaryKo": "공식 API가 없는 웹사이트와 상호작용할 때 발생하는 수동 크롤링과 엔드포인트 분석의 번거로움을 해결하며, AI 에이전트와 연동해 네트워크 요청을 자동 역공학하여 타입이 지정된 API 클라이언트를 실시간으로 생성합니다.",
-    "tags": [
-      "LLM-Agent",
-      "Reverse-Engineering",
-      "API-Client",
-      "Automation"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-30",
-      "2026-12-29",
-      "2026-12-28",
-      "2026-12-27",
-      "2026-12-26",
-      "2026-12-25",
-      "2026-12-24",
-      "2026-12-22"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 11142
   },
   {
     "id": "akitaonrails/ai-memory",
@@ -4701,6 +4749,36 @@
     "maxStarsPeriod": 2709
   },
   {
+    "id": "wondelai/skills",
+    "owner": "wondelai",
+    "repo": "skills",
+    "url": "https://github.com/wondelai/skills",
+    "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+    "language": "Shell",
+    "stars": 4974,
+    "forks": 447,
+    "summaryKo": "베스트셀러 도서와 검증된 업계 프레임워크를 기반으로 비즈니스, 디자인, 코딩 문제를 해결하는 67개의 에이전트 스킬 컬렉션입니다.",
+    "tags": [
+      "LLM-Agent",
+      "AI-Skills",
+      "Prompt-Engineering",
+      "Frameworks"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-28",
+      "2026-12-27",
+      "2026-12-26",
+      "2026-12-25",
+      "2026-12-24"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 2060
+  },
+  {
     "id": "Graphify-Labs/graphify",
     "owner": "Graphify-Labs",
     "repo": "graphify",
@@ -4756,6 +4834,35 @@
     ],
     "lastAppeared": "2026-12-30",
     "maxStarsPeriod": 2978
+  },
+  {
+    "id": "ccch1mneyyy/dsh-Go",
+    "owner": "ccch1mneyyy",
+    "repo": "dsh-Go",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "language": "Dart",
+    "stars": 87619,
+    "forks": 3611,
+    "summaryKo": "모바일 및 데스크톱 환경에서 DeepSeek, Claude Code 등 다양한 코딩 에이전트를 내 손안에서 직접 구동하고 원격 PC까지 제어할 수 있는 크로스플랫폼 클라이언트입니다.",
+    "tags": [
+      "LLM-Agent",
+      "Mobile",
+      "Cross-Platform",
+      "Remote-Control"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-28",
+      "2026-12-27",
+      "2026-12-26",
+      "2026-12-25"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 54433
   },
   {
     "id": "K-Dense-AI/scientific-agent-skills",
@@ -4844,33 +4951,33 @@
     "maxStarsPeriod": 4054
   },
   {
-    "id": "Thysrael/Horizon",
-    "owner": "Thysrael",
-    "repo": "Horizon",
-    "url": "https://github.com/Thysrael/Horizon",
-    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "id": "0x0funky/agent-sprite-forge",
+    "owner": "0x0funky",
+    "repo": "agent-sprite-forge",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "language": "Python",
-    "stars": 24912,
-    "forks": 3198,
-    "summaryKo": "AI 기술을 활용해 방대한 뉴스 피드 속 노이즈를 제거하고 사용자의 관심사에 맞춘 고순도 뉴스 레이더를 구축해 주는 지능형 큐레이션 서비스입니다.",
+    "stars": 16118,
+    "forks": 1307,
+    "summaryKo": "사용자의 단순 요청만으로 브라우저에서 구동 가능한 2D 게임 아트와 전체 게임 에셋을 자동 생성해주는 AI 에이전트 스킬 세트입니다. 복잡한 API 키 발급 없이 기존 AI 구독만으로 8가지 다양한 스타일의 캐릭터, 맵, 애니메이션을 즉시 구현할 수 있습니다.",
     "tags": [
-      "Python",
-      "AI-Curation",
-      "News-Radar",
-      "Information-Filtering"
+      "LLM-Agent",
+      "Game-Dev",
+      "AI-Art",
+      "Browser-Game"
     ],
     "appearedDates": [
+      "2027-01-01",
       "2026-12-31",
       "2026-12-30",
       "2026-12-29",
       "2026-12-28",
       "2026-12-27",
       "2026-12-26",
-      "2026-12-24",
-      "2026-11-05"
+      "2026-12-25"
     ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 9290
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 9413
   },
   {
     "id": "NVIDIA/garak",
@@ -4957,6 +5064,34 @@
     "maxStarsPeriod": 2395
   },
   {
+    "id": "google-gemini/demolab",
+    "owner": "google-gemini",
+    "repo": "demolab",
+    "url": "https://github.com/google-gemini/demolab",
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "language": "JavaScript",
+    "stars": 12310,
+    "forks": 760,
+    "summaryKo": "복잡한 프롬프트 비대화 문제를 해결하기 위해, 코딩 에이전트에 가볍고 재사용 가능한 전문 기술(Skill)과 디자인 워크플로우 가이드를 주입하는 실험적 라이브러리입니다.",
+    "tags": [
+      "LLM-Agent",
+      "Frontend-Design",
+      "Automation"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-27",
+      "2026-12-26",
+      "2026-12-25",
+      "2026-12-24"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 9950
+  },
+  {
     "id": "ranxianglei/billion-context",
     "owner": "ranxianglei",
     "repo": "billion-context",
@@ -4984,35 +5119,6 @@
     ],
     "lastAppeared": "2026-11-10",
     "maxStarsPeriod": 5243
-  },
-  {
-    "id": "wondelai/skills",
-    "owner": "wondelai",
-    "repo": "skills",
-    "url": "https://github.com/wondelai/skills",
-    "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
-    "language": "Shell",
-    "stars": 4916,
-    "forks": 446,
-    "summaryKo": "베스트셀러 도서와 검증된 업계 프레임워크를 기반으로 AI 에이전트가 비즈니스, 마케팅, UX, 코딩 문제를 해결하도록 돕는 67개의 전문 에이전트 스킬 집합입니다.",
-    "tags": [
-      "LLM-Agent",
-      "Prompt-Engineering",
-      "Framework",
-      "Product-Strategy"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-30",
-      "2026-12-29",
-      "2026-12-28",
-      "2026-12-27",
-      "2026-12-26",
-      "2026-12-25",
-      "2026-12-24"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 1922
   },
   {
     "id": "ArnasDon/wacrm",
@@ -5044,32 +5150,32 @@
     "maxStarsPeriod": 1497
   },
   {
-    "id": "ccch1mneyyy/dsh-Go",
-    "owner": "ccch1mneyyy",
-    "repo": "dsh-Go",
-    "url": "https://github.com/ccch1mneyyy/dsh-Go",
-    "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-    "language": "Dart",
-    "stars": 87227,
-    "forks": 3594,
-    "summaryKo": "DeepSeek, Claude Code 등 고성능 코딩 에이전트를 모바일 기기(Android/iOS/HarmonyOS)와 데스크톱에서 직접 구동하거나 원격으로 제어할 수 있는 통합 클라이언트입니다.",
+    "id": "opendatalab/MinerU",
+    "owner": "opendatalab",
+    "repo": "MinerU",
+    "url": "https://github.com/opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "language": "Python",
+    "stars": 90716,
+    "forks": 7279,
+    "summaryKo": "PDF, Office, 낙서가 포함된 스캔 문서 등 복잡한 문서 구조를 LLM 에이전트 워크플로우에 최적화된 마크다운 및 구조화된 JSON으로 변환해주는 문서 파싱 솔루션입니다. 본문 텍스트뿐만 아니라 표, 수식, 이미지까지 정교하게 추출하여 원본 페이지와 블록을 정확히 인용합니다.",
     "tags": [
-      "LLM-Agent",
-      "Mobile",
-      "Cross-Platform",
-      "AI-Client"
+      "PDF-Parser",
+      "LLM-RAG",
+      "OCR",
+      "Document-AI"
     ],
     "appearedDates": [
+      "2027-01-01",
       "2026-12-31",
       "2026-12-30",
       "2026-12-29",
       "2026-12-28",
       "2026-12-27",
-      "2026-12-26",
-      "2026-12-25"
+      "2026-12-26"
     ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 53636
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 4706
   },
   {
     "id": "hindsightai/hindsight",
@@ -5209,33 +5315,6 @@
     "maxStarsPeriod": 5476
   },
   {
-    "id": "0x0funky/agent-sprite-forge",
-    "owner": "0x0funky",
-    "repo": "agent-sprite-forge",
-    "url": "https://github.com/0x0funky/agent-sprite-forge",
-    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-    "language": "Python",
-    "stars": 15818,
-    "forks": 1284,
-    "summaryKo": "사용자의 자연어 요청만으로 2D 게임 에셋부터 브라우저에서 바로 플레이 가능한 전체 게임까지 제작해 주는 AI 에이전트 스킬셋입니다.",
-    "tags": [
-      "LLM-Agent",
-      "Game-Dev",
-      "AI-Tools"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-30",
-      "2026-12-29",
-      "2026-12-28",
-      "2026-12-27",
-      "2026-12-26",
-      "2026-12-25"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 8223
-  },
-  {
     "id": "RinDig/icm-architect",
     "owner": "RinDig",
     "repo": "icm-architect",
@@ -5263,32 +5342,32 @@
     "maxStarsPeriod": 5251
   },
   {
-    "id": "google-gemini/demolab",
-    "owner": "google-gemini",
-    "repo": "demolab",
-    "url": "https://github.com/google-gemini/demolab",
-    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-    "language": "JavaScript",
-    "stars": 12256,
-    "forks": 760,
-    "summaryKo": "복잡한 프롬프트 비대화 문제를 해결하기 위해, 코딩 에이전트에 필요한 전문 스킬과 워크플로우 가이드를 모듈화하여 주입하는 오픈소스 라이브러리입니다.",
+    "id": "sergebulaev/linkedin-skills",
+    "owner": "sergebulaev",
+    "repo": "linkedin-skills",
+    "url": "https://github.com/sergebulaev/linkedin-skills",
+    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "language": "Python",
+    "stars": 9816,
+    "forks": 1243,
+    "summaryKo": "터미널 환경에서 Claude Code와 Codex를 활용해 사람처럼 자연스러운 링크드인 게시물을 작성하고, 피드를 분석하며 마케팅 콘텐츠 발행 주기를 관리해 주는 12개의 스킬 모음입니다.",
     "tags": [
-      "LLM-Agent",
-      "Frontend-Design",
-      "Multi-Agent",
-      "Automation"
+      "LinkedIn",
+      "Content-Marketing",
+      "LLM-Skill",
+      "Claude-Code"
     ],
     "appearedDates": [
+      "2027-01-01",
       "2026-12-31",
       "2026-12-30",
       "2026-12-29",
+      "2026-12-28",
       "2026-12-27",
-      "2026-12-26",
-      "2026-12-25",
-      "2026-12-24"
+      "2026-12-26"
     ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 9950
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 2947
   },
   {
     "id": "anthropics/formal-math",
@@ -5371,32 +5450,6 @@
     ],
     "lastAppeared": "2026-12-27",
     "maxStarsPeriod": 2331
-  },
-  {
-    "id": "opendatalab/MinerU",
-    "owner": "opendatalab",
-    "repo": "MinerU",
-    "url": "https://github.com/opendatalab/MinerU",
-    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-    "language": "Python",
-    "stars": 90437,
-    "forks": 7266,
-    "summaryKo": "복잡한 PDF, 문서, 표, 수식을 LLM이 즉시 활용할 수 있는 마크다운 및 구조화된 JSON으로 고속 변환해 주는 문서 파싱 엔진입니다.",
-    "tags": [
-      "PDF-Parsing",
-      "LLM-Data",
-      "OCR"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-30",
-      "2026-12-29",
-      "2026-12-28",
-      "2026-12-27",
-      "2026-12-26"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 3770
   },
   {
     "id": "commaai/openpilot",
@@ -5531,6 +5584,60 @@
     "maxStarsPeriod": 13409
   },
   {
+    "id": "Wan-Video/Wan2.2",
+    "owner": "Wan-Video",
+    "repo": "Wan2.2",
+    "url": "https://github.com/Wan-Video/Wan2.2",
+    "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+    "language": "Python",
+    "stars": 21829,
+    "forks": 3120,
+    "summaryKo": "대규모 비디오 생성 모델에 혁신적인 Mixture-of-Experts(MoE) 아키텍처를 도입하여 고품질의 비디오를 효율적이고 대규모로 생성할 수 있는 오픈소스 파운데이션 모델입니다.",
+    "tags": [
+      "Video-Generation",
+      "MoE",
+      "Diffusion-Models",
+      "AI-Art"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-28",
+      "2026-12-27"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 2760
+  },
+  {
+    "id": "google/or-tools",
+    "owner": "google",
+    "repo": "or-tools",
+    "url": "https://github.com/google/or-tools",
+    "description": "Google's Operations Research tools:",
+    "language": "C++",
+    "stars": 17056,
+    "forks": 2823,
+    "summaryKo": "대규모 복잡성으로 인해 전통적인 방식으로 해결하기 어려운 조합 최적화 및 물류 경로, 자원 배분 문제를 고성능으로 풀어내는 구글의 범용 최적화 소프트웨어 스위트입니다.",
+    "tags": [
+      "Optimization",
+      "Algorithms",
+      "Operations-Research",
+      "High-Performance"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-29",
+      "2026-12-28",
+      "2026-12-27",
+      "2026-12-26"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 2299
+  },
+  {
     "id": "horizon-rust/horizon",
     "owner": "horizon-rust",
     "repo": "horizon",
@@ -5638,33 +5745,6 @@
     "maxStarsPeriod": 2531
   },
   {
-    "id": "sergebulaev/linkedin-skills",
-    "owner": "sergebulaev",
-    "repo": "linkedin-skills",
-    "url": "https://github.com/sergebulaev/linkedin-skills",
-    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-    "language": "Python",
-    "stars": 9753,
-    "forks": 1238,
-    "summaryKo": "링크드인 마케팅 콘텐츠 작성 시 AI 특유의 뻔한 문 말투(AI tells)로 인해 주목받지 못하는 문제를 해결하며, 터미널에서 Claude Code와 Codex를 통해 자연스럽고 인간미 넘치는 포스팅과 댓글을 자동 생성합니다.",
-    "tags": [
-      "LLM-Skill",
-      "LinkedIn",
-      "Marketing",
-      "Content-Engineering"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-30",
-      "2026-12-29",
-      "2026-12-28",
-      "2026-12-27",
-      "2026-12-26"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 2790
-  },
-  {
     "id": "PurpleDoubleD/locally-uncensored",
     "owner": "PurpleDoubleD",
     "repo": "locally-uncensored",
@@ -5770,6 +5850,33 @@
     "maxStarsPeriod": 3659
   },
   {
+    "id": "Gamer92000/echo-dot-assist",
+    "owner": "Gamer92000",
+    "repo": "echo-dot-assist",
+    "url": "https://github.com/Gamer92000/echo-dot-assist",
+    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "language": "C",
+    "stars": 4850,
+    "forks": 431,
+    "summaryKo": "구형 아마존 에코(Echo Dot) 기기의 클라우드 종속성과 프라이버시 침해 문제를 해결하며, 알렉사 대신 가벼운 C 데몬을 올려 로컬 홈 어시스턴트 음성 위성으로 완벽히 변환합니다.",
+    "tags": [
+      "IoT",
+      "Home-Assistant",
+      "Embedded",
+      "Zero-Cloud"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-28",
+      "2026-12-25"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 1662
+  },
+  {
     "id": "forcedotcom/sf-skills",
     "owner": "forcedotcom",
     "repo": "sf-skills",
@@ -5872,32 +5979,6 @@
     "maxStarsPeriod": 1402
   },
   {
-    "id": "Wan-Video/Wan2.2",
-    "owner": "Wan-Video",
-    "repo": "Wan2.2",
-    "url": "https://github.com/Wan-Video/Wan2.2",
-    "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
-    "language": "Python",
-    "stars": 21775,
-    "forks": 3115,
-    "summaryKo": "기존 대규모 비디오 생성 모델들이 지닌 막대한 연산 비용과 저해상도·짧은 재생 시간의 한계를 해결한 최신 오픈 소스 비디오 생성 모델입니다. 효율적인 MoE(Mixture-of-Experts) 아키텍처를 도입하여 고품질의 롱폼 및 고해상도 비디오를 고속으로 생성할 수 있습니다.",
-    "tags": [
-      "Video-Generation",
-      "MoE",
-      "Deep-Learning",
-      "High-Performance"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-30",
-      "2026-12-29",
-      "2026-12-28",
-      "2026-12-27"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 2611
-  },
-  {
     "id": "anthropics/claude-quickstarts",
     "owner": "anthropics",
     "repo": "claude-quickstarts",
@@ -5948,32 +6029,6 @@
     ],
     "lastAppeared": "2026-10-20",
     "maxStarsPeriod": 3797
-  },
-  {
-    "id": "google/or-tools",
-    "owner": "google",
-    "repo": "or-tools",
-    "url": "https://github.com/google/or-tools",
-    "description": "Google's Operations Research tools:",
-    "language": "C++",
-    "stars": 17019,
-    "forks": 2819,
-    "summaryKo": "복잡한 제약 조건과 대규모 조합 최적화 문제를 초고속으로 해결하기 위한 구글의 범용 최적화 소프트웨어 스위트입니다.",
-    "tags": [
-      "Optimization",
-      "Algorithms",
-      "C++",
-      "Operations-Research"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-29",
-      "2026-12-28",
-      "2026-12-27",
-      "2026-12-26"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 2273
   },
   {
     "id": "0x4m4/hexstrike-ai",
@@ -6181,32 +6236,6 @@
     ],
     "lastAppeared": "2026-11-10",
     "maxStarsPeriod": 2031
-  },
-  {
-    "id": "Gamer92000/echo-dot-assist",
-    "owner": "Gamer92000",
-    "repo": "echo-dot-assist",
-    "url": "https://github.com/Gamer92000/echo-dot-assist",
-    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-    "language": "C",
-    "stars": 4804,
-    "forks": 429,
-    "summaryKo": "오래된 아마존 에코 기기를 아마존 클라우드와 단절시키고, 홈 어시스턴트(Home Assistant) 전용 로컬 음성 위성(Voice Satellite)으로 개조하여 프라이버시를 완벽히 보호합니다.",
-    "tags": [
-      "Smart-Home",
-      "Home-Assistant",
-      "Local-First",
-      "IoT"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-30",
-      "2026-12-29",
-      "2026-12-28",
-      "2026-12-25"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 1662
   },
   {
     "id": "danieldaeschle/rusty-teams",
@@ -6814,6 +6843,30 @@
     "maxStarsPeriod": 325
   },
   {
+    "id": "KeygraphHQ/shannon",
+    "owner": "KeygraphHQ",
+    "repo": "shannon",
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "language": "TypeScript",
+    "stars": 56080,
+    "forks": 6622,
+    "summaryKo": "웹 애플리케이션과 API의 소스코드를 분석하여 공격 경로를 식별하고, 프로덕션 배포 전 실제 익스플로잇을 수행해 취약점을 증명하는 자율형 AI 모의해킹(Pentester) 도구입니다. '실제 익스플로잇 성공 없이는 보고하지 않는다'는 원칙으로 오탐을 최소화합니다.",
+    "tags": [
+      "AI-Pentester",
+      "Security",
+      "LLM-Agent",
+      "DevSecOps"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-14"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 672
+  },
+  {
     "id": "wshobson/agents",
     "owner": "wshobson",
     "repo": "agents",
@@ -7098,6 +7151,30 @@
     "maxStarsPeriod": 6644
   },
   {
+    "id": "anhao/ai-pose-gallery-zh",
+    "owner": "anhao",
+    "repo": "ai-pose-gallery-zh",
+    "url": "https://github.com/anhao/ai-pose-gallery-zh",
+    "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+    "language": "TypeScript",
+    "stars": 13782,
+    "forks": 3454,
+    "summaryKo": "오리지널 캐릭터 삼면도, 3D 포즈 Depth 맵, 다양한 복장 및 인물 레퍼런스를 통합 제공하는 4-in-1 AI 캐릭터 레퍼런스 워크벤치 및 ComfyUI 플러그인입니다.",
+    "tags": [
+      "ComfyUI",
+      "AI-Art",
+      "Character-Studio",
+      "MCP"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 2643
+  },
+  {
     "id": "tester-army/e2e",
     "owner": "tester-army",
     "repo": "e2e",
@@ -7215,6 +7292,30 @@
     "maxStarsPeriod": 2271
   },
   {
+    "id": "shinyobjectz/raea",
+    "owner": "shinyobjectz",
+    "repo": "raea",
+    "url": "https://github.com/shinyobjectz/raea",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "language": "TypeScript",
+    "stars": 9767,
+    "forks": 697,
+    "summaryKo": "로컬 GPU를 활용하여 Solid와 Three.js 기반의 영상, 3D, 모션 그래픽을 AI 에이전트 명령 한 줄로 초고속 렌더링하는 오픈소스 엔진입니다.",
+    "tags": [
+      "TypeScript",
+      "LLM-Agent",
+      "Three.js",
+      "GPU-Rendering"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-29"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 2488
+  },
+  {
     "id": "getarcaneapp/arcane",
     "owner": "getarcaneapp",
     "repo": "arcane",
@@ -7236,6 +7337,30 @@
     ],
     "lastAppeared": "2026-11-18",
     "maxStarsPeriod": 654
+  },
+  {
+    "id": "physicsdolphin/nv-uefi-unlocker",
+    "owner": "physicsdolphin",
+    "repo": "nv-uefi-unlocker",
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "language": "Rust",
+    "stars": 8015,
+    "forks": 563,
+    "summaryKo": "드라이버 로딩 전 UEFI 단계에서 NVIDIA GPU의 인위적 성능 제한(텐서 코어, TPC 등)을 해제하여 하드웨어 성능을 극대화하는 시스템 유틸리티입니다.",
+    "tags": [
+      "Rust",
+      "GPU-Optimization",
+      "UEFI",
+      "Hardware-Hacking"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31",
+      "2026-12-30"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 1777
   },
   {
     "id": "xerj-org/xerj",
@@ -7632,6 +7757,29 @@
     "maxStarsPeriod": 432
   },
   {
+    "id": "bytedance/deer-flow",
+    "owner": "bytedance",
+    "repo": "deer-flow",
+    "url": "https://github.com/bytedance/deer-flow",
+    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+    "language": "Python",
+    "stars": 88386,
+    "forks": 12660,
+    "summaryKo": "서브 에이전트, 메모리, 샌드박스를 유기적으로 오케스트레이션하여 수 분에서 수 시간이 소요되는 복잡한 장기 연구 및 코딩 작업을 수행하는 슈퍼 에이전트 하네스입니다.",
+    "tags": [
+      "LLM-Agent",
+      "Python",
+      "Super-Agent",
+      "Automation"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 403
+  },
+  {
     "id": "vitejs/vite",
     "owner": "vitejs",
     "repo": "vite",
@@ -7675,28 +7823,6 @@
     ],
     "lastAppeared": "2026-12-25",
     "maxStarsPeriod": 267
-  },
-  {
-    "id": "KeygraphHQ/shannon",
-    "owner": "KeygraphHQ",
-    "repo": "shannon",
-    "url": "https://github.com/KeygraphHQ/shannon",
-    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-    "language": "TypeScript",
-    "stars": 55912,
-    "forks": 6603,
-    "summaryKo": "웹 애플리케이션과 API의 소스코드를 분석해 공격 벡터를 찾고 실제 익스플로잇까지 수행하여 취약점을 증명하는 자율형 AI 펜테스터입니다.",
-    "tags": [
-      "Security",
-      "AI-Agent",
-      "Pentest"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-14"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 672
   },
   {
     "id": "prettier/prettier",
@@ -7789,6 +7915,29 @@
     ],
     "lastAppeared": "2026-10-25",
     "maxStarsPeriod": 392
+  },
+  {
+    "id": "soxoj/maigret",
+    "owner": "soxoj",
+    "repo": "maigret",
+    "url": "https://github.com/soxoj/maigret",
+    "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+    "language": "Python",
+    "stars": 43073,
+    "forks": 3584,
+    "summaryKo": "3만 개가 넘는 웹사이트에서 사용자 이름 하나만으로 타겟의 계정 정보와 디지털 발자취를 추적하여 종합적인 프로필 서류(Dossier)를 수집하는 OSINT 도구입니다. 복잡한 소셜 미디어와 플랫폼 네트워크 전반에서 강력한 검색 및 상관관계 분석을 수행합니다.",
+    "tags": [
+      "OSINT",
+      "Security",
+      "Python",
+      "Data-Scraping"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 152
   },
   {
     "id": "gofiber/fiber",
@@ -7928,6 +8077,29 @@
     "maxStarsPeriod": 29
   },
   {
+    "id": "OpenBMB/MiniCPM-o",
+    "owner": "OpenBMB",
+    "repo": "MiniCPM-o",
+    "url": "https://github.com/OpenBMB/MiniCPM-o",
+    "description": "See, listen, and speak while thinking and acting.",
+    "language": "Python",
+    "stars": 28117,
+    "forks": 2214,
+    "summaryKo": "시각, 청각, 음성을 동시에 실시간으로 처리하면서 추론하고 행동하는 네이티브 풀두께 옴니모달(Omni-modal) 에이전트 모델입니다.",
+    "tags": [
+      "Python",
+      "LLM-Agent",
+      "Omni-modal",
+      "MoE"
+    ],
+    "appearedDates": [
+      "2027-01-01",
+      "2026-12-31"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 213
+  },
+  {
     "id": "antirez/ds4",
     "owner": "antirez",
     "repo": "ds4",
@@ -8063,29 +8235,6 @@
     "maxStarsPeriod": 3444
   },
   {
-    "id": "anhao/ai-pose-gallery-zh",
-    "owner": "anhao",
-    "repo": "ai-pose-gallery-zh",
-    "url": "https://github.com/anhao/ai-pose-gallery-zh",
-    "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
-    "language": "TypeScript",
-    "stars": 13687,
-    "forks": 3442,
-    "summaryKo": "AI 캐릭터 생성 시 레퍼런스 부족으로 겪는 시각적 불일치 문제를 해결하며, 1만 장 이상의 고화질 캐릭터 시트, 포즈, 복장 데이터와 ComfyUI 플러그인 및 Remote MCP를 통합 제공합니다.",
-    "tags": [
-      "ComfyUI",
-      "AI-Generative",
-      "Character-Design",
-      "MCP"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-30"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 2377
-  },
-  {
     "id": "SnailSploit/Claude-Red",
     "owner": "SnailSploit",
     "repo": "Claude-Red",
@@ -8177,27 +8326,27 @@
     "maxStarsPeriod": 54
   },
   {
-    "id": "shinyobjectz/raea",
-    "owner": "shinyobjectz",
-    "repo": "raea",
-    "url": "https://github.com/shinyobjectz/raea",
-    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-    "language": "TypeScript",
-    "stars": 9333,
-    "forks": 678,
-    "summaryKo": "복잡한 동영상 및 3D 그래픽 제작 과정을 AI 에이전트와 로컬 GPU 기반으로 자동화하여, 단일 코드 파일만으로 고성능 렌더링을 수행할 수 있는 차세대 엔진입니다.",
+    "id": "hatchet-dev/hatchet",
+    "owner": "hatchet-dev",
+    "repo": "hatchet",
+    "url": "https://github.com/hatchet-dev/hatchet",
+    "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "language": "Go",
+    "stars": 8821,
+    "forks": 601,
+    "summaryKo": "복잡한 백그라운드 작업, AI 에이전트 제어, 분산 내구성 워크플로우를 안정적으로 오케스트레이션하기 위한 고성능 분산 엔진입니다.",
     "tags": [
-      "TypeScript",
-      "AI-Agent",
-      "GPU-Rendering",
-      "Three.js"
+      "Go",
+      "Workflow-Orchestration",
+      "AI-Agents",
+      "Distributed-Systems"
     ],
     "appearedDates": [
-      "2026-12-31",
-      "2026-12-29"
+      "2027-01-01",
+      "2026-12-31"
     ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 2202
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 35
   },
   {
     "id": "fluxcd/flux2",
@@ -8308,29 +8457,6 @@
     ],
     "lastAppeared": "2026-11-18",
     "maxStarsPeriod": 285
-  },
-  {
-    "id": "physicsdolphin/nv-uefi-unlocker",
-    "owner": "physicsdolphin",
-    "repo": "nv-uefi-unlocker",
-    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-    "language": "Rust",
-    "stars": 7544,
-    "forks": 539,
-    "summaryKo": "드라이버 로딩 이전에 UEFI 단계에서 엔비디아 GPU의 하드웨어 제한(SM, Tensor 코어 등)을 해제하여 숨겨진 연산 성능을 온전하게 끌어내는 Rust 기반 툴킷입니다.",
-    "tags": [
-      "Rust",
-      "GPU-Unlock",
-      "UEFI",
-      "Hardware-Optimization"
-    ],
-    "appearedDates": [
-      "2026-12-31",
-      "2026-12-30"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 1777
   },
   {
     "id": "JiaFeiMiao-K-Cat/DiscImageStudio",
@@ -8959,28 +9085,6 @@
     "maxStarsPeriod": 260
   },
   {
-    "id": "bytedance/deer-flow",
-    "owner": "bytedance",
-    "repo": "deer-flow",
-    "url": "https://github.com/bytedance/deer-flow",
-    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-    "language": "Python",
-    "stars": 88187,
-    "forks": 12639,
-    "summaryKo": "샌드박스, 메모리, 서브에이전트 구조를 결합하여 수 분에서 수 시간이 소요되는 복잡한 장기 연구 및 코딩 작업을 자율적으로 수행하는 오픈소스 슈퍼 에이전트 하네스입니다.",
-    "tags": [
-      "Python",
-      "LLM-Agent",
-      "Autonomous-Research",
-      "Super-Agent"
-    ],
-    "appearedDates": [
-      "2026-12-31"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 403
-  },
-  {
     "id": "lobehub/lobehub",
     "owner": "lobehub",
     "repo": "lobehub",
@@ -9261,27 +9365,6 @@
     "maxStarsPeriod": 2196
   },
   {
-    "id": "soxoj/maigret",
-    "owner": "soxoj",
-    "repo": "maigret",
-    "url": "https://github.com/soxoj/maigret",
-    "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-    "language": "Python",
-    "stars": 42810,
-    "forks": 3570,
-    "summaryKo": "사용자 이름 하나만으로 3만 개 이상의 웹사이트를 탐색하여 대상의 디지털 도서관(프로필 및 계정 정보)을 수집하는 OSINT 도구입니다.",
-    "tags": [
-      "OSINT",
-      "Security",
-      "Python"
-    ],
-    "appearedDates": [
-      "2026-12-31"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 134
-  },
-  {
     "id": "qbittorrent/qBittorrent",
     "owner": "qbittorrent",
     "repo": "qBittorrent",
@@ -9455,28 +9538,6 @@
     ],
     "lastAppeared": "2026-12-14",
     "maxStarsPeriod": 185
-  },
-  {
-    "id": "OpenBMB/MiniCPM-o",
-    "owner": "OpenBMB",
-    "repo": "MiniCPM-o",
-    "url": "https://github.com/OpenBMB/MiniCPM-o",
-    "description": "See, listen, and speak while thinking and acting.",
-    "language": "Python",
-    "stars": 27978,
-    "forks": 2200,
-    "summaryKo": "시각, 청각, 음성 상호작용을 동시에 수행하면서 스스로 사고하고 행동하는 네이티브 풀듀플렉스 옴니모달 AI 에이전트 모델입니다.",
-    "tags": [
-      "Python",
-      "Omni-Modal",
-      "LLM-Agent",
-      "MoE"
-    ],
-    "appearedDates": [
-      "2026-12-31"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 208
   },
   {
     "id": "alchaincyf/huashu-design",
@@ -9872,28 +9933,6 @@
     "maxStarsPeriod": 119
   },
   {
-    "id": "hatchet-dev/hatchet",
-    "owner": "hatchet-dev",
-    "repo": "hatchet",
-    "url": "https://github.com/hatchet-dev/hatchet",
-    "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-    "language": "Go",
-    "stars": 8697,
-    "forks": 594,
-    "summaryKo": "복잡하고 신뢰성이 요구되는 백그라운드 작업과 AI 에이전트 워크플로우를 안정적으로 조율하기 위한 고성능 분산 오케스트레이션 엔진입니다.",
-    "tags": [
-      "Go",
-      "Workflow-Orchestration",
-      "Distributed-Systems",
-      "Background-Tasks"
-    ],
-    "appearedDates": [
-      "2026-12-31"
-    ],
-    "lastAppeared": "2026-12-31",
-    "maxStarsPeriod": 22
-  },
-  {
     "id": "mvschwarz/openrig",
     "owner": "mvschwarz",
     "repo": "openrig",
@@ -10063,6 +10102,27 @@
     ],
     "lastAppeared": "2026-10-24",
     "maxStarsPeriod": 1094
+  },
+  {
+    "id": "artemnovitckii/claude-animation-skills",
+    "owner": "artemnovitckii",
+    "repo": "claude-animation-skills",
+    "url": "https://github.com/artemnovitckii/claude-animation-skills",
+    "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
+    "language": "HTML",
+    "stars": 4795,
+    "forks": 761,
+    "summaryKo": "별도의 영상 편집 앱이나 풋리지 없이, 간단한 텍스트 명령어만으로 PS2, 심즈, 마인크래프트 등 다양한 레트로/애니메이션 스타일의 릴스 영상을 로컬에서 즉시 렌더링합니다.",
+    "tags": [
+      "LLM-Agent",
+      "Animation",
+      "Content-Creation"
+    ],
+    "appearedDates": [
+      "2027-01-01"
+    ],
+    "lastAppeared": "2027-01-01",
+    "maxStarsPeriod": 3224
   },
   {
     "id": "flectar/mail",
